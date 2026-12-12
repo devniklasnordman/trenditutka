@@ -384,8 +384,8 @@
   </main>
 
   <footer class="foot">
-    <span class="label">Data: Google Trends RSS + Wikimedia pageviews</span>
-    <span class="label">Status labels are placeholders (traffic tier + new flag). Scoring comes later.</span>
+    <span class="label">Data: Google Trends RSS + Google News RSS + Wikimedia pageviews</span>
+    <span class="label">Status: news articles in 24 h (under 10 emerging, 50+ mainstream). Seen on 3+ of the last 7 days: one step up.</span>
   </footer>
 </div>
 
@@ -450,12 +450,14 @@
   const compact = n => new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(n);
   const trafficOf = t => Number(String(t.traffic || "").replace(/\D/g, "")) || 0;
 
-  /* Placeholder until real scoring: traffic tier and the is_new flag. */
+  /* news24 = Google News articles in the last 24 h. Seen on 3+ of the last 7 days bumps one step.
+     Snapshots without news24 (or a failed lookup) get no status. */
+  const STATUSES = ["EMERGING", "GROWING", "MAINSTREAM"];
   function statusOf(t) {
-    const n = trafficOf(t);
-    if (t.is_new === true) return n >= 500 ? "GROWING" : "EMERGING";
-    if (t.is_new === false) return n >= 500 ? "MAINSTREAM" : "GROWING";
-    return n >= 500 ? "MAINSTREAM" : n >= 200 ? "GROWING" : "EMERGING";
+    if (typeof t.news24 !== "number") return null;
+    let step = t.news24 >= 50 ? 2 : t.news24 >= 10 ? 1 : 0;
+    if (t.days7 >= 3) step = Math.min(step + 1, STATUSES.length - 1);
+    return STATUSES[step];
   }
   const levelOf = n => [0, 1, 50, 100, 150, 200, 300, 500, 700, 1000, 2000].filter(min => n >= min).length - 1;
 
@@ -463,7 +465,7 @@
     const out = [];
     if (t.is_new === true) out.push(el("span", "chip chip--new", "NEW"));
     const status = statusOf(t);
-    out.push(el("span", "chip chip--" + status.toLowerCase(), status));
+    if (status) out.push(el("span", "chip chip--" + status.toLowerCase(), status));
     return out;
   }
 
