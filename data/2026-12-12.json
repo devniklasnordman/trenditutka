@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "fetched_at": "2026-12-12T06:25:32+00:00",
+ "fetched_at": "2026-12-12T06:26:23+00:00",
  "geos": {
   "FI": {
    "trends": [
@@ -20,9 +20,9 @@
        "url": "https://www.verkkouutiset.fi/a/kokoomuksesta-hammastellaan-tytti-tuppuraisen-haastattelua-surullinen-tapa-tehda-politiikkaa/"
       },
       {
-       "title": "Selitämme | Miksi Orpo sai tehdä vaalirahoittajaansa hyödyttäviä päätöksiä?",
-       "source": "HS.fi",
-       "url": "https://www.hs.fi/paivanlehti/11122026/art-2000012470977.html"
+       "title": "\"Pääministerin kohtalo suomalaisessa poliittisessa järjestelmässä on kova\" | Jälkiviisaat",
+       "source": "Yle Arenan",
+       "url": "https://arenan.yle.fi/1-78928530"
       }
      ],
      "is_new": null
@@ -148,19 +148,19 @@
      "traffic": "500+",
      "news": [
       {
-       "title": "Kashmir temperatures rise after wet spell, Gulmarg shivers at minus 7.4°C",
-       "source": "Rising Kashmir",
-       "url": "https://risingkashmir.com/weather/kashmirtemperaturewetspellgulmarg-12901131"
-      },
-      {
-       "title": "Licensable picture: India: Heavy Snowfall In Srinagar",
+       "title": "Tourists Enjoy Fresh Snowfall in Gulmarg, Urge Visitors Worldwide to Explore Kashmir’s Winter Paradise",
        "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/india-heavy-snowfall-in-srinagar/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxMkhBM0I"
+       "url": "https://www.reutersconnect.com/item/tourists-enjoy-fresh-snowfall-in-gulmarg-urge-visitors-worldwide-to-explore-kashmirs-winter-paradise/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxNDVIR00"
       },
       {
-       "title": "Winter makes its presence felt across Ladakh",
-       "source": "Greater Kashmir",
-       "url": "https://www.greaterkashmir.com/ladakh/winter-makes-its-presence-felt-across-ladakh-12900842"
+       "title": "Mostly Dry Conditions Expected in J&K Till December 18, Rain and Snow Forecast from December 19",
+       "source": "Kashmir Indepth",
+       "url": "https://www.kashmirindepth.com/2026/12/12/mostly-dry-conditions-expected-in-jk-till-december-18-rain-and-snow-forecast-from-december-19/"
+      },
+      {
+       "title": "Weather in Kashmir Set To Improve from Tomorrow",
+       "source": "Kashmir Observer",
+       "url": "https://kashmirobserver.net/2026/12/11/weather-in-kashmir-set-to-improve-from-tomorrow/"
       }
      ],
      "is_new": null
@@ -176,14 +176,14 @@
        "url": "https://www.is.fi/maastohiihto/art-2000012474065.html"
       },
       {
+       "title": "Norjan hiihtomaajoukkueessa kuohuu – nuorelta tähdeltä suoraa puhetta",
+       "source": "SuomiUrheilu",
+       "url": "https://www.suomiurheilu.com/2026/12/norjan-hiihtomaajoukkueessa-kuohuu-nuorelta-tahdelta-suoraa-puhetta/"
+      },
+      {
        "title": "Norjan hiihtomaajoukkue täysin sekaisin – asiantuntijalta murskaava arvio",
        "source": "Ilta-Sanomat",
        "url": "https://www.is.fi/hiihtolajit/art-2000012456446.html"
-      },
-      {
-       "title": "Oftebro voittaa, suomalaiset eivät onnistuneet varakisassa",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20259582/64-3-314421"
       }
      ],
      "is_new": null
@@ -397,14 +397,14 @@
      "traffic": "200+",
      "news": [
       {
+       "title": "Solo Leveling: Ragnarok Unveils Earth's New Strongest Fighting Duo",
+       "source": "IMDb",
+       "url": "https://www.imdb.com/news/ni66143148/?ref_=ttnw_art_perm"
+      },
+      {
        "title": "Solo Leveling: Ragnarok Confirms Cha Haein's Replacement for Season 3",
        "source": "Comic Book Resources",
        "url": "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/"
-      },
-      {
-       "title": "Solo Leveling: Ragnarok Season 3 Gives New Look At Sung Jinwoo",
-       "source": "GameRant",
-       "url": "https://gamerant.com/solo-leveling-ragnarok-season-3-sung-jinwoo-chapter-75/"
       },
       {
        "title": "Solo Leveling Ragnarok Introduces Baek Miho as Suho's Love Interest",
@@ -443,6 +443,11 @@
      "traffic": "200+",
      "news": [
       {
+       "title": "Arch Manning Makes Honest Admission After Texas’ SEC Championship Loss to Georgia",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-honest-admission-155600068.html"
+      },
+      {
        "title": "Pro Football Focus (PFF) grades and snap counts for Texas in a 34-17 loss to No. 1 Georgia in SEC title game",
        "source": "247Sports",
        "url": "https://247sports.com/college/texas/article/pro-football-focus-pff-grades-and-snap-counts-for-texas-in-a-34-17-loss-to-no-1-georgia-in-sec-title-game-294087626/"
@@ -451,11 +456,6 @@
        "title": "Steve Sarkisian urges Texas to 'flush' SEC title loss, shift focus to CFP",
        "source": "ESPN",
        "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
-      },
-      {
-       "title": "Arch Manning, Texas Longhorns get low grades in loss to Georgia",
-       "source": "Austin American-Statesman",
-       "url": "https://www.statesman.com/sports/longhorns/football/article/texas-football-georgia-sec-arch-manning-22556605.php"
       }
      ],
      "is_new": null
@@ -467,8 +467,8 @@
      "news": [
       {
        "title": "Toys for Tots aims to collect 140K gifts for children in Horry and Georgetown counties",
-       "source": "WPDE",
-       "url": "https://wpde.com/news/local/toys-for-tots-aims-to-collect-140k-gifts-for-children-in-horry-and-georgetown-counties"
+       "source": "WCIV",
+       "url": "https://abcnews4.com/news/state/toys-for-tots-aims-to-collect-140k-gifts-for-children-in-horry-and-georgetown-counties"
       },
       {
        "title": "Holiday toy drive needs community donations to reach local kids",
@@ -494,14 +494,14 @@
        "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
       },
       {
-       "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-       "source": "AP News",
-       "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
-      },
-      {
        "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
        "source": "Reuters",
        "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/"
+      },
+      {
+       "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+       "source": "AP News",
+       "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
       }
      ],
      "is_new": null
@@ -535,9 +535,9 @@
        "url": "https://tasteofcountry.com/tulsa-king-review-season-4-episode-9-ending-explained/"
       },
       {
-       "title": "How many episodes are in ‘Tulsa King’ Season 4? Release schedule, Season 5 info",
-       "source": "Decider",
-       "url": "https://decider.com/2026/12/11/tulsa-king-season-4-how-many-episodes-release-schedule-finale-season-5/"
+       "title": "Tulsa King Officially Has Taylor Sheridan's Gnarliest Death Scene Yet",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/tulsa-king-officially-taylor-sheridans-164620091.html"
       }
      ],
      "is_new": null
