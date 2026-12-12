@@ -1,13 +1,108 @@
 {
  "date": "2026-12-12",
- "fetched_at": "2026-12-12T06:26:23+00:00",
+ "fetched_at": "2026-12-12T08:09:23+00:00",
  "geos": {
   "FI": {
    "trends": [
     {
      "rank": 1,
+     "term": "airbus a350",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "How Much More Fuel Efficient Is The Airbus A350-900 Vs. The Boeing 777-200LR?",
+       "source": "Simple Flying",
+       "url": "https://simpleflying.com/how-much-more-fuel-efficient-airbus-a350-900-vs-boeing-777-200lr/"
+      },
+      {
+       "title": "American Air Eyes First Airbus A350 Deal in Split Widebody Order",
+       "source": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-11/american-air-eyes-first-airbus-a350-deal-in-split-widebody-order"
+      },
+      {
+       "title": "American weighs mixed Airbus and Boeing widebody order",
+       "source": "www.insideflyer.com",
+       "url": "https://www.insideflyer.com/posts/american-weighs-mixed-airbus-and-boeing-widebody-order/"
+      }
+     ],
+     "news24": 3,
+     "is_new": null,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "serbia",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Massive blast at Serbian explosives factory near Belgrade as residents urged to evacuate",
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/live/cv5y1kekj08jt"
+      },
+      {
+       "title": "Powerful explosion rips through industrial area in Serbia",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"
+      },
+      {
+       "title": "Licensable picture: Explosion at an area housing a chemical industrial compound in Baric",
+       "source": "Reuters Connect",
+       "url": "https://www.reutersconnect.com/item/explosion-at-an-area-housing-a-chemical-industrial-compound-in-baric/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjY2UEE4N1hYRw"
+      }
+     ],
+     "news24": 9,
+     "is_new": null,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "irtisanominen",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Oikeus kumosi Kaisa Lepolan irtisanomisen | Paikalliset",
+       "source": "Hämeen Sanomat",
+       "url": "https://www.hameensanomat.fi/paikalliset/10037327"
+      },
+      {
+       "title": "Valtion lastensuojeluyksiköiden entisen johtajan irtisanominen kumottiin hallinto-oikeudessa",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20262024"
+      },
+      {
+       "title": "Hallinto-oikeus kumosi valtion lastensuojeluyksiköiden johtajan irtisanomisen menettelyvirheen vuoksi",
+       "source": "Traders Union",
+       "url": "https://tradersunion.com/fi/news/regulators/show/4674055-administrative-court-overturns-dismissal-procedural-error/"
+      }
+     ],
+     "news24": 4,
+     "is_new": null,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "jussi halla-aho",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Halla-aho tutustui GTA VI:een – tällainen oli vastaanotto",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/politiikka/art-2000012474628.html"
+      },
+      {
+       "title": "Vallan huipulla poikkeustilanne, kun puhemies, pääministeri ja pääsihteeri ovat oikeudellisen arvioinnin kohteena",
+       "source": "Kaleva",
+       "url": "https://www.kaleva.fi/vallan-huipulla-poikkeustilanne-kun-puhemies-paami/13774126"
+      }
+     ],
+     "news24": 4,
+     "is_new": null,
+     "days7": 1
+    },
+    {
+     "rank": 5,
      "term": "politiikka",
-     "traffic": "500+",
+     "traffic": "2000+",
      "news": [
       {
        "title": "”Läpeensä mautonta” – kokoomus loukkaantui Tytti Tuppuraiselle",
@@ -25,12 +120,14 @@
        "url": "https://arenan.yle.fi/1-78928530"
       }
      ],
-     "is_new": null
+     "news24": 100,
+     "is_new": null,
+     "days7": 1
     },
     {
-     "rank": 2,
+     "rank": 6,
      "term": "reetta hurske",
-     "traffic": "100+",
+     "traffic": "200+",
      "news": [
       {
        "title": "Pika-aituri Reetta Hurske ja koripalloilija Topias Palmi ovat pitäneet yhtä pitkään – suhde alkoi sokkotreffeiltä | Teemat",
@@ -48,191 +145,109 @@
        "url": "https://www.ess.fi/paakirjoitus-mielipide/10032463"
       }
      ],
-     "is_new": null
+     "news24": 6,
+     "is_new": null,
+     "days7": 1
     },
     {
-     "rank": 3,
+     "rank": 7,
      "term": "kaleva",
      "traffic": "200+",
      "news": [
-      {
-       "title": "Poliisi takavarikoi huumeita Oulun vankilasta",
-       "source": "Kaleva",
-       "url": "https://www.kaleva.fi/poliisi-takavarikoi-huumeita-oulun-vankilasta/13804244"
-      },
       {
        "title": "Pariskunta osti tunturimökin Isolta-Syötteeltä kalusteineen päivineen",
        "source": "Kaleva",
        "url": "https://www.kaleva.fi/galleriat/pariskunta-osti-tunturimokin-isolta-syotteelta-kal/13802289"
       },
       {
-       "title": "Silta romahti Turussa, kun jäteauto törmäsi siihen – kuljettajaa epäillään rikoksesta",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20261913"
+       "title": "Poliisi takavarikoi huumeita Oulun vankilasta",
+       "source": "Kaleva",
+       "url": "https://www.kaleva.fi/poliisi-takavarikoi-huumeita-oulun-vankilasta/13804244"
+      },
+      {
+       "title": "Long covid vei iiläisen Marja Paanasen tyttären sporttimimmistä vuodepotilaaksi",
+       "source": "Kaleva",
+       "url": "https://www.kaleva.fi/long-covid-vei-iilaisen-marja-paanasen-tyttaren-sp/13752818"
       }
      ],
-     "is_new": null
+     "news24": 44,
+     "is_new": null,
+     "days7": 1
     },
     {
-     "rank": 4,
+     "rank": 8,
      "term": "sebastian aho",
-     "traffic": "200+",
+     "traffic": "1000+",
      "news": [
-      {
-       "title": "Sebastian Aho jätti Jari Kurrin maaliennätyksen taakseen – Carolinan tutkapari kiusasi 19-vuotiasta huippupakkia",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20262044"
-      },
       {
        "title": "Sebastian Ahon temppu häikäisee NHL:ssä – antoi 19-vuotiaalle sensaatiopakille tylyn oppitunnin",
        "source": "Ilta-Sanomat",
        "url": "https://www.is.fi/nhl/art-2000012474982.html"
       },
       {
+       "title": "Sebastian Aho jätti Jari Kurrin maaliennätyksen taakseen – Carolinan tutkapari kiusasi 19-vuotiasta huippupakkia",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20262044"
+      },
+      {
        "title": "Aho laukoo ratkaisumaalin jatkoajalla",
        "source": "NHL.com",
-       "url": "https://www.nhl.com/fi/video/topic/highlights/nyi-car-aho-scores-goal-against-semyon-varlamov-6409599439112"
+       "url": "https://www.nhl.com/fi/video/nyi-car-aho-scores-goal-against-semyon-varlamov-6409599439112"
       }
      ],
-     "is_new": null
-    },
-    {
-     "rank": 5,
-     "term": "salibandy",
-     "traffic": "100+",
-     "news": [
-      {
-       "title": "Fischerin pomo avaa suksimarkkinan dramaattista muutosta",
-       "source": "Yle",
-       "url": "https://yle.fi/urheilu/lyhyesti/74-20260665"
-      },
-      {
-       "title": "Dramaattinen käänne Suomen MM-joukkueessa: pelaaja ulos!",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/salibandy/art-2000012474950.html"
-      },
-      {
-       "title": "Dramaattinen käänne: Suomen MM-pelaaja ulos kisoista",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/muutlajit/a/2bd637e2-8f41-48e9-8bfc-dc21c74546d7"
-      }
-     ],
-     "is_new": null
-    },
-    {
-     "rank": 6,
-     "term": "juuso kallio",
-     "traffic": "500+",
-     "news": [
-      {
-       "title": "Köpi Kallio puhuu harvinaisesti vauvastaan Ylellä: ”Itku tuli”",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/viihde/art-2000012472703.html"
-      },
-      {
-       "title": "Viki Eerikkilä sai kesken lähetyksen pysäyttävän puhelun vaimoltaan – Kiirehti heti kotiin",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/tv-ja-leffat/a/4ba5fb54-59f8-4dd3-bd05-cd5e4c935b20"
-      },
-      {
-       "title": "Viki Eerikkilä sai dramaattisen puhelun kotoa kesken suoran lähetyksen – ”Ei ollut muuta vaihtoehtoa”",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/tv-ja-elokuvat/art-2000012454383.html"
-      }
-     ],
-     "is_new": null
-    },
-    {
-     "rank": 7,
-     "term": "weather",
-     "traffic": "500+",
-     "news": [
-      {
-       "title": "Tourists Enjoy Fresh Snowfall in Gulmarg, Urge Visitors Worldwide to Explore Kashmir’s Winter Paradise",
-       "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/tourists-enjoy-fresh-snowfall-in-gulmarg-urge-visitors-worldwide-to-explore-kashmirs-winter-paradise/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxNDVIR00"
-      },
-      {
-       "title": "Mostly Dry Conditions Expected in J&K Till December 18, Rain and Snow Forecast from December 19",
-       "source": "Kashmir Indepth",
-       "url": "https://www.kashmirindepth.com/2026/12/12/mostly-dry-conditions-expected-in-jk-till-december-18-rain-and-snow-forecast-from-december-19/"
-      },
-      {
-       "title": "Weather in Kashmir Set To Improve from Tomorrow",
-       "source": "Kashmir Observer",
-       "url": "https://kashmirobserver.net/2026/12/11/weather-in-kashmir-set-to-improve-from-tomorrow/"
-      }
-     ],
-     "is_new": null
-    },
-    {
-     "rank": 8,
-     "term": "heidi weng",
-     "traffic": "100+",
-     "news": [
-      {
-       "title": "VG: Norjan hiihtojoukkueen mitta täyttyi",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/maastohiihto/art-2000012474065.html"
-      },
-      {
-       "title": "Norjan hiihtomaajoukkueessa kuohuu – nuorelta tähdeltä suoraa puhetta",
-       "source": "SuomiUrheilu",
-       "url": "https://www.suomiurheilu.com/2026/12/norjan-hiihtomaajoukkueessa-kuohuu-nuorelta-tahdelta-suoraa-puhetta/"
-      },
-      {
-       "title": "Norjan hiihtomaajoukkue täysin sekaisin – asiantuntijalta murskaava arvio",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/hiihtolajit/art-2000012456446.html"
-      }
-     ],
-     "is_new": null
+     "news24": 17,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 9,
-     "term": "kyberturvallisuus",
-     "traffic": "5000+",
+     "term": "polttoaine",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Suomen viranomainen: Keltainen varoitus – Välittömiä toimenpiteitä vaaditaan",
+       "title": "Juuso ei ollut uskoa silmiään, kun näki polttoaineen hinnat Nesteen kylmäasemalla",
        "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/digiuutiset/a/c9c7aa32-8aee-4bb7-be98-5665c3a8da1f"
+       "url": "https://www.iltalehti.fi/autouutiset/a/c0660747-be93-4938-8d1c-53ec41878e3f"
       },
       {
-       "title": "NemesIIS-tietoturvakaaos alkoi: Yli 625 000 hyväksikäyttöyritystä, 220 000 ensimmäisen 12 tunnin aikana",
-       "source": "Tivi",
-       "url": "https://www.tivi.fi/uutiset/a/6b1dd648-ea01-4910-b1d6-25fa4895b362"
+       "title": "Ruotsissa valtava bensaryntäys – Pahin pelko toteutui",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ulkomaat/a/b8e5d10f-020b-46c0-b094-a9cb677cf7f1"
       },
       {
-       "title": "Microsoftilla vakava haavoittuvuus: Hätäpäivitys julki, uhreja myös Suomessa",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/digitoday/art-2000012472470.html"
+       "title": "Ruotsissa hätähuuto bensapulasta – Asiantuntija: Näin käy Suomen",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/autouutiset/a/80ef9ff9-ab8c-4678-9d03-d8b3ecef52b4"
       }
      ],
-     "is_new": null
+     "news24": 4,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 10,
-     "term": "martin bakole",
-     "traffic": "100+",
+     "term": "sää",
+     "traffic": "10000+",
      "news": [
       {
-       "title": "Boxe: \"L'année prochaine sera une grande année. Je veux être champion du monde\" (Martin Bakole après sa victoire sur Deontay Wilder)",
-       "source": "Actualite.cd",
-       "url": "https://actualite.cd/2026/12/12/boxe-lannee-prochaine-sera-une-grande-annee-je-veux-etre-champion-du-monde-martin-bakole"
+       "title": "Ensin lumikaaos, sitten täyskäännös – näin käy joululumille",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/kotimaa/art-2000012474827.html"
       },
       {
-       "title": "BOXE : 38 kg séparent Martin Bakole de Deontay Wilder à la pesée",
-       "source": "7Sur7.cd",
-       "url": "https://7sur7.cd/2026/12/11/boxe-38-kg-separent-martin-bakole-de-deontay-wilder-la-pesee"
+       "title": "Yksittäisiä vuoroja peruttu joukkoliikenteessä pääkaupunkiseudulla",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20261834/64-3-315851"
       },
       {
-       "title": "Bakole bat Wilder par K.-O. : le récit du combat · SNA",
-       "source": "Sport News Africa",
-       "url": "https://sportnewsafrica.com/actualites/martin-bakole-deontay-wilder-ko-troisieme-round-cardiff/"
+       "title": "Ole tarkkana liikenteessä tänään – Tämän takia",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/saauutiset/a/f698ff97-9b06-42bd-a4f9-855b0557b790"
       }
      ],
-     "is_new": null
+     "news24": 28,
+     "is_new": null,
+     "days7": 1
     }
    ],
    "wiki": [
@@ -334,213 +349,253 @@
    "trends": [
     {
      "rank": 1,
-     "term": "julia louis-dreyfus",
-     "traffic": "200+",
+     "term": "real",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Quote Of The Day By Julia Louis-Dreyfus: 'I Try To Push The Worry Down And...'",
-       "source": "Women.com",
-       "url": "https://www.women.com/2340352/quote-of-the-day-julia-louis-dreyfus-push-the-worry-down-pull-spanx-up/"
+       "title": "Arsenal 2-4 Real Madrid: Kylian Mbappé downs Gunners with thrilling performance - as it happened",
+       "source": "ESPN",
+       "url": "https://www.espn.com/football/story/_/id/50732730/arsenal-real-madrid-live-champions-league-updates"
+      },
+      {
+       "title": "⏪ Real Madrid thrash Arsenal; Liverpool collapse; Dortmund win late & more",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/como-real-betis-shakhtar-face-172800406.html"
+      },
+      {
+       "title": "Europe knows Real Madrid’s back",
+       "source": "Diario AS",
+       "url": "https://en.as.com/soccer/europe-knows-real-madrids-back-f202612-n/"
       }
      ],
-     "is_new": null
+     "news24": 100,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 2,
-     "term": "ivar stenberg",
-     "traffic": "200+",
+     "term": "andrew garfield",
+     "traffic": "100+",
      "news": [
       {
-       "title": "How the Sharks’ Ivar Stenberg is playing his way into the Calder Trophy conversation",
-       "source": "The New York Times",
-       "url": "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/"
+       "title": "Andrew Garfield thinks OpenAI CEO Sam Altman response to ‘Artificial’ is ‘none of my business’",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/movies/articles/andrew-garfield-thinks-openai-ceo-171500805.html"
       },
       {
-       "title": "Stenberg's power-play tally",
-       "source": "NHL.com",
-       "url": "https://www.nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112"
+       "title": "Andrew Garfield Refuses to Call OpenAI CEO Sam Altman a ‘Villain’ After Playing Him in New Movie (Exclusive)",
+       "source": "People.com",
+       "url": "https://people.com/andrew-garfield-refuses-to-call-openai-sam-altman-a-villain-exclusive-12367477"
       },
       {
-       "title": "Ivar Stenberg finds back of net in Wednesday's loss to Kings",
-       "source": "FantasyPros",
-       "url": "https://www.fantasypros.com/nhl/news/625948/ivar-stenberg-finds-back-net-wednesdays-loss-to-kings.php"
+       "title": "Jesse Eisenberg gives his potential AI replacement a bad dialogue review",
+       "source": "Digg",
+       "url": "https://digg.com/entertainment/jwz5g1wv"
       }
      ],
-     "is_new": null
+     "news24": 25,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 3,
-     "term": "chase hooper",
+     "term": "covid symptoms 2026",
      "traffic": "200+",
      "news": [
       {
-       "title": "Chris Padilla | Ready To Steal The Show",
-       "source": "UFC.com",
-       "url": "https://www.ufc.com/news/chris-padilla-ready-to-steal-the-show-ufc-335"
+       "title": "‘Razor-Blade’ Sore Throat Cases Spike as Perijove COVID Variant Spreads, Experts Warn",
+       "source": "People.com",
+       "url": "https://people.com/razor-blade-sore-throat-cases-spike-as-perijove-variant-spreads-experts-warn-12367224"
       },
       {
-       "title": "Chris Padilla vs. Chase Hooper prediction, odds, pick for UFC 335",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/mma/articles/chris-padilla-vs-chase-hooper-142348231.html"
+       "title": "What to know about the new fast-spreading COVID variant ‘Perijove’ — and how to stay safe during the holidays",
+       "source": "The Boston Globe",
+       "url": "https://www.bostonglobe.com/2026/12/10/metro/covid-perijove-what-to-know/"
       },
       {
-       "title": "Chris Padilla Will Finish Chase Hooper at UFC 335: Breakdown, Odds and Picks",
-       "source": "TWSN",
-       "url": "https://twsn.net/2026/12/10/chris-padilla-will-finish-chase-hooper-at-ufc-335-breakdown-odds-and-picks"
+       "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+       "source": "NewYork-Presbyterian",
+       "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21"
       }
      ],
-     "is_new": null
+     "news24": 0,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 4,
-     "term": "solo leveling season 3 release date",
-     "traffic": "200+",
+     "term": "mavericks vs spurs",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Solo Leveling: Ragnarok Unveils Earth's New Strongest Fighting Duo",
-       "source": "IMDb",
-       "url": "https://www.imdb.com/news/ni66143148/?ref_=ttnw_art_perm"
+       "title": "Spurs 109-91 Grizzlies (Dec 8, 2026) Final Score",
+       "source": "ESPN",
+       "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies"
       },
       {
-       "title": "Solo Leveling: Ragnarok Confirms Cha Haein's Replacement for Season 3",
-       "source": "Comic Book Resources",
-       "url": "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/"
+       "title": "2026 NCAA Women's Volleyball Tournament Bracket",
+       "source": "ESPN",
+       "url": "http://www.espn.com/womens-college-volleyball/playoff-bracket"
       },
       {
-       "title": "Solo Leveling Ragnarok Introduces Baek Miho as Suho's Love Interest",
-       "source": "Limapagi",
-       "url": "https://www.limapagi.id/en/baek-miho-suho-love-interest"
+       "title": "South Dakota vs. Tarleton State (Dec 12, 2026) Live Score",
+       "source": "ESPN",
+       "url": "https://www.espn.com/college-football/game/_/gameId/401934113/south-dakota-tarleton-st"
       }
      ],
-     "is_new": null
+     "news24": 0,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 5,
-     "term": "cloud gaming",
-     "traffic": "200+",
+     "term": "nasa artemis",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Grand Theft Auto VI Now Playable on Samsung Smart TVs – No Console Required",
-       "source": "samsung.com",
-       "url": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required"
+       "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+       "source": "NASA (.gov)",
+       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
       },
       {
-       "title": "Video Xbox unveiling alternative way to play 'GTA VI' without a console",
-       "source": "ABC News - Breaking News, Latest News and Videos",
-       "url": "https://abcnews.com/video/138811887/"
+       "title": "Artemis III mission set to pave way for moon landing",
+       "source": "Fox News",
+       "url": "https://www.foxnews.com/video/6409469595112"
       },
       {
-       "title": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
-       "source": "XBOX Wire",
-       "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+       "title": "NASA leaders outline next steps in Alabama for Artemis III: ‘We’re doing this now’",
+       "source": "AL.com",
+       "url": "https://www.al.com/news/2026/12/nasa-leaders-outline-next-steps-in-alabama-for-artemis-iii-were-doing-this-now.html"
       }
      ],
-     "is_new": null
+     "news24": 8,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 6,
-     "term": "cam newton",
-     "traffic": "200+",
+     "term": "india",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Arch Manning Makes Honest Admission After Texas’ SEC Championship Loss to Georgia",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-honest-admission-155600068.html"
+       "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
       },
       {
-       "title": "Pro Football Focus (PFF) grades and snap counts for Texas in a 34-17 loss to No. 1 Georgia in SEC title game",
-       "source": "247Sports",
-       "url": "https://247sports.com/college/texas/article/pro-football-focus-pff-grades-and-snap-counts-for-texas-in-a-34-17-loss-to-no-1-georgia-in-sec-title-game-294087626/"
+       "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
+       "source": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on"
       },
       {
-       "title": "Steve Sarkisian urges Texas to 'flush' SEC title loss, shift focus to CFP",
-       "source": "ESPN",
-       "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+       "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+       "source": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
       }
      ],
-     "is_new": null
+     "news24": 100,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 7,
-     "term": "toys",
-     "traffic": "200+",
+     "term": "vinícius júnior",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Toys for Tots aims to collect 140K gifts for children in Horry and Georgetown counties",
-       "source": "WCIV",
-       "url": "https://abcnews4.com/news/state/toys-for-tots-aims-to-collect-140k-gifts-for-children-in-horry-and-georgetown-counties"
+       "title": "Transfer Rumors: Arsenal Ready Shock Vinicius Jr Offer; Haaland’s Barcelona Blow",
+       "source": "Sports Illustrated",
+       "url": "https://www.si.com/soccer/transfer-rumors-arsenal-shock-vinicius-jr-offer-haaland-barcelona-blow"
       },
       {
-       "title": "Holiday toy drive needs community donations to reach local kids",
-       "source": "crossroadstoday.com",
-       "url": "https://www.crossroadstoday.com/video/holiday-toy-drive-needs-community-donations-to-reach-local-kids/video_ce193169-7a64-5cf3-b699-0712b6780a51.html"
+       "title": "ESPN ScoutCenter: Who's the left winger Arsenal need instead of Vinícius Júnior?",
+       "source": "ESPN",
+       "url": "https://www.espn.com/football/story/_/id/50713708/scoutcenter-arsenal-left-winger-transfer-options-vini-jr"
       },
       {
-       "title": "Marine Corps Toys for Tots distributes Christmas gifts to Santa Maria Families Friday | Photos",
-       "source": "Santa Maria Times",
-       "url": "https://santamariatimes.com/marine-corps-toys-for-tots-distributes-christmas-gifts-to-santa-maria-families-friday-photos/collection_299106a8-65b1-4ebe-9357-6728deedc5e4.html"
+       "title": "Gossip: Arsenal no longer considering move for Vinicius",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/gossip-arsenal-no-longer-considering-071634855.html"
       }
      ],
-     "is_new": null
+     "news24": 39,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 8,
-     "term": "port",
-     "traffic": "200+",
+     "term": "claudia sheinbaum",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+       "title": "Inicia arribo de empresarios para reunirse con la presidenta Claudia Sheinbaum",
+       "source": "La Jornada",
+       "url": "https://www.jornada.com.mx/noticia/2026/12/10/economia/inicia-arribo-de-empresarios-para-reunirse-con-la-presidenta-claudia-sheinbaum"
       },
       {
-       "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
-       "source": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/"
+       "title": "Empresarios del CMN acuerdan coordinación con Sheinbaum",
+       "source": "Yahoo Finanzas",
+       "url": "https://es-us.finanzas.yahoo.com/noticias/empresarios-cmn-acuerdan-coordinaci%C3%B3n-sheinbaum-192716703.html"
       },
       {
-       "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-       "source": "AP News",
-       "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
+       "title": "A la cúpula empresarial del país, 2027 le parece “muy prometedor”",
+       "source": "La Jornada Zacatecas",
+       "url": "https://ljz.mx/11/12/2026/a-la-cupula-empresarial-del-pais-2027-le-parece-muy-prometedor/"
       }
      ],
-     "is_new": null
+     "news24": 23,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 9,
-     "term": "izzy moreno",
+     "term": "walmart stock",
      "traffic": "200+",
      "news": [
       {
-       "title": "Izzy Moreno (Bayley Superfan) Putting Wrestling Career On The Line",
-       "source": "NewsBreak: Local News & Alerts",
-       "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5057285513752-izzy-moreno-bayley-superfan-putting-wrestling-career-on-the-line"
+       "title": "Here's Why DoorDash, Inc. (DASH) is a Strong Growth Stock",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/articles/heres-why-doordash-inc-dash-strong-growth-stock"
+      },
+      {
+       "title": "Walmart (WMT) Just Gave Investors Something To Think About",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html"
+      },
+      {
+       "title": "Walmart (WMT) Stock Looks Reasonable On Fresh Automation Expansion News",
+       "source": "Simply Wall St",
+       "url": "https://simplywall.st/stocks/us/consumer-retailing/nasdaq-wmt/walmart/news/walmart-wmt-stock-looks-reasonable-on-fresh-automation-expan"
       }
      ],
-     "is_new": null
+     "news24": 7,
+     "is_new": null,
+     "days7": 1
     },
     {
      "rank": 10,
-     "term": "tulsa king season 4",
-     "traffic": "2000+",
+     "term": "baltimore weather",
+     "traffic": "100+",
      "news": [
       {
-       "title": "‘Tulsa King’ Season 4 Episode 9 Recap & Ending Explained: Is Ray Dead?",
-       "source": "IMDb",
-       "url": "https://www.imdb.com/news/ni66150232/?ref_=int_nwr_1"
+       "title": "Sunshine and lighter winds on Saturday in Maryland",
+       "source": "WBAL-TV",
+       "url": "https://www.wbaltv.com/article/baltimore-weather-friday-december-11-2026-showers-gusty-winds/74670741"
       },
       {
-       "title": "‘Tulsa King’ Episode 9 Ending Explained: Who Can Dwight Really Trust?",
-       "source": "Taste of Country",
-       "url": "https://tasteofcountry.com/tulsa-king-review-season-4-episode-9-ending-explained/"
+       "title": "Rain chances before and after the weekend in Baltimore",
+       "source": "WBFF",
+       "url": "https://foxbaltimore.com/news/local/rain-chances-before-and-after-the-weekend-in-baltimore"
       },
       {
-       "title": "Tulsa King Officially Has Taylor Sheridan's Gnarliest Death Scene Yet",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/tulsa-king-officially-taylor-sheridans-164620091.html"
+       "title": "Maryland faces heavy rain, possible thunderstorms before temps plunge into the 20s",
+       "source": "The Baltimore Banner",
+       "url": "https://www.thebanner.com/community/climate-environment/weather/maryland-rain-forecast-possible-thunderstorms-temps-plunge-GISLVXOHKBBVXOVGTM3CTMEF2Q/"
       }
      ],
-     "is_new": null
+     "news24": 5,
+     "is_new": null,
+     "days7": 1
     }
    ],
    "wiki": [
