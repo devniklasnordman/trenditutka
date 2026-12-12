@@ -1,0 +1,902 @@
+{
+ "date": "2026-12-12",
+ "fetched_at": "2026-12-12T06:25:32+00:00",
+ "geos": {
+  "FI": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "politiikka",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "”Läpeensä mautonta” – kokoomus loukkaantui Tytti Tuppuraiselle",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/politiikka/art-2000012473093.html"
+      },
+      {
+       "title": "Kokoomuksesta hämmästellään Tytti Tuppuraisen haastattelua: \"Surullinen tapa tehdä politiikkaa\"",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/kokoomuksesta-hammastellaan-tytti-tuppuraisen-haastattelua-surullinen-tapa-tehda-politiikkaa/"
+      },
+      {
+       "title": "Selitämme | Miksi Orpo sai tehdä vaalirahoittajaansa hyödyttäviä päätöksiä?",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/paivanlehti/11122026/art-2000012470977.html"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 2,
+     "term": "reetta hurske",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Pika-aituri Reetta Hurske ja koripalloilija Topias Palmi ovat pitäneet yhtä pitkään – suhde alkoi sokkotreffeiltä | Teemat",
+       "source": "Etelä-Suomen Sanomat",
+       "url": "https://www.ess.fi/teemat/10037552"
+      },
+      {
+       "title": "Bomban hotellinjohtaja vaihtuu",
+       "source": "Ylä-Karjala",
+       "url": "https://www.ylakarjala.fi/paikalliset/10034639"
+      },
+      {
+       "title": "Lukijalta | Lahti voisi Ruolassa näyttää tietä koko maan ostareiden päivittämiselle",
+       "source": "Etelä-Suomen Sanomat",
+       "url": "https://www.ess.fi/paakirjoitus-mielipide/10032463"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 3,
+     "term": "kaleva",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Poliisi takavarikoi huumeita Oulun vankilasta",
+       "source": "Kaleva",
+       "url": "https://www.kaleva.fi/poliisi-takavarikoi-huumeita-oulun-vankilasta/13804244"
+      },
+      {
+       "title": "Pariskunta osti tunturimökin Isolta-Syötteeltä kalusteineen päivineen",
+       "source": "Kaleva",
+       "url": "https://www.kaleva.fi/galleriat/pariskunta-osti-tunturimokin-isolta-syotteelta-kal/13802289"
+      },
+      {
+       "title": "Silta romahti Turussa, kun jäteauto törmäsi siihen – kuljettajaa epäillään rikoksesta",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20261913"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 4,
+     "term": "sebastian aho",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Sebastian Aho jätti Jari Kurrin maaliennätyksen taakseen – Carolinan tutkapari kiusasi 19-vuotiasta huippupakkia",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20262044"
+      },
+      {
+       "title": "Sebastian Ahon temppu häikäisee NHL:ssä – antoi 19-vuotiaalle sensaatiopakille tylyn oppitunnin",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/nhl/art-2000012474982.html"
+      },
+      {
+       "title": "Aho laukoo ratkaisumaalin jatkoajalla",
+       "source": "NHL.com",
+       "url": "https://www.nhl.com/fi/video/topic/highlights/nyi-car-aho-scores-goal-against-semyon-varlamov-6409599439112"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 5,
+     "term": "salibandy",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Fischerin pomo avaa suksimarkkinan dramaattista muutosta",
+       "source": "Yle",
+       "url": "https://yle.fi/urheilu/lyhyesti/74-20260665"
+      },
+      {
+       "title": "Dramaattinen käänne Suomen MM-joukkueessa: pelaaja ulos!",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/salibandy/art-2000012474950.html"
+      },
+      {
+       "title": "Dramaattinen käänne: Suomen MM-pelaaja ulos kisoista",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/muutlajit/a/2bd637e2-8f41-48e9-8bfc-dc21c74546d7"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 6,
+     "term": "juuso kallio",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Köpi Kallio puhuu harvinaisesti vauvastaan Ylellä: ”Itku tuli”",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/viihde/art-2000012472703.html"
+      },
+      {
+       "title": "Viki Eerikkilä sai kesken lähetyksen pysäyttävän puhelun vaimoltaan – Kiirehti heti kotiin",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/tv-ja-leffat/a/4ba5fb54-59f8-4dd3-bd05-cd5e4c935b20"
+      },
+      {
+       "title": "Viki Eerikkilä sai dramaattisen puhelun kotoa kesken suoran lähetyksen – ”Ei ollut muuta vaihtoehtoa”",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/tv-ja-elokuvat/art-2000012454383.html"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 7,
+     "term": "weather",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Kashmir temperatures rise after wet spell, Gulmarg shivers at minus 7.4°C",
+       "source": "Rising Kashmir",
+       "url": "https://risingkashmir.com/weather/kashmirtemperaturewetspellgulmarg-12901131"
+      },
+      {
+       "title": "Licensable picture: India: Heavy Snowfall In Srinagar",
+       "source": "Reuters Connect",
+       "url": "https://www.reutersconnect.com/item/india-heavy-snowfall-in-srinagar/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxMkhBM0I"
+      },
+      {
+       "title": "Winter makes its presence felt across Ladakh",
+       "source": "Greater Kashmir",
+       "url": "https://www.greaterkashmir.com/ladakh/winter-makes-its-presence-felt-across-ladakh-12900842"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 8,
+     "term": "heidi weng",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "VG: Norjan hiihtojoukkueen mitta täyttyi",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/maastohiihto/art-2000012474065.html"
+      },
+      {
+       "title": "Norjan hiihtomaajoukkue täysin sekaisin – asiantuntijalta murskaava arvio",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/hiihtolajit/art-2000012456446.html"
+      },
+      {
+       "title": "Oftebro voittaa, suomalaiset eivät onnistuneet varakisassa",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20259582/64-3-314421"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 9,
+     "term": "kyberturvallisuus",
+     "traffic": "5000+",
+     "news": [
+      {
+       "title": "Suomen viranomainen: Keltainen varoitus – Välittömiä toimenpiteitä vaaditaan",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/digiuutiset/a/c9c7aa32-8aee-4bb7-be98-5665c3a8da1f"
+      },
+      {
+       "title": "NemesIIS-tietoturvakaaos alkoi: Yli 625 000 hyväksikäyttöyritystä, 220 000 ensimmäisen 12 tunnin aikana",
+       "source": "Tivi",
+       "url": "https://www.tivi.fi/uutiset/a/6b1dd648-ea01-4910-b1d6-25fa4895b362"
+      },
+      {
+       "title": "Microsoftilla vakava haavoittuvuus: Hätäpäivitys julki, uhreja myös Suomessa",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/digitoday/art-2000012472470.html"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 10,
+     "term": "martin bakole",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Boxe: \"L'année prochaine sera une grande année. Je veux être champion du monde\" (Martin Bakole après sa victoire sur Deontay Wilder)",
+       "source": "Actualite.cd",
+       "url": "https://actualite.cd/2026/12/12/boxe-lannee-prochaine-sera-une-grande-annee-je-veux-etre-champion-du-monde-martin-bakole"
+      },
+      {
+       "title": "BOXE : 38 kg séparent Martin Bakole de Deontay Wilder à la pesée",
+       "source": "7Sur7.cd",
+       "url": "https://7sur7.cd/2026/12/11/boxe-38-kg-separent-martin-bakole-de-deontay-wilder-la-pesee"
+      },
+      {
+       "title": "Bakole bat Wilder par K.-O. : le récit du combat · SNA",
+       "source": "Sport News Africa",
+       "url": "https://sportnewsafrica.com/actualites/martin-bakole-deontay-wilder-ko-troisieme-round-cardiff/"
+      }
+     ],
+     "is_new": null
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Ossi Ketola",
+     "project": "fi.wikipedia",
+     "views": 8100,
+     "is_new": null
+    },
+    {
+     "rank": 2,
+     "title": "The Game Awards 2026",
+     "project": "en.wikipedia",
+     "views": 4500,
+     "is_new": null
+    },
+    {
+     "rank": 3,
+     "title": "Niskavuori taistelee",
+     "project": "fi.wikipedia",
+     "views": 4300,
+     "is_new": null
+    },
+    {
+     "rank": 4,
+     "title": "Gadi Eisenkot",
+     "project": "fi.wikipedia",
+     "views": 3500,
+     "is_new": null
+    },
+    {
+     "rank": 5,
+     "title": "Niki Helenius",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": null
+    },
+    {
+     "rank": 6,
+     "title": "Don McLean",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": null
+    },
+    {
+     "rank": 7,
+     "title": "Sture Bergwall",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": null
+    },
+    {
+     "rank": 8,
+     "title": "JonBenét Ramsey",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": null
+    },
+    {
+     "rank": 9,
+     "title": "Punch (monkey)",
+     "project": "en.wikipedia",
+     "views": 1500,
+     "is_new": null
+    },
+    {
+     "rank": 10,
+     "title": "Matti Leino (näyttelijä)",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": null
+    },
+    {
+     "rank": 11,
+     "title": "Pähkinäsaaren rauha",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": null
+    },
+    {
+     "rank": 12,
+     "title": "Turun isku 2017",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": null
+    },
+    {
+     "rank": 13,
+     "title": "Manni L. Perez",
+     "project": "en.wikipedia",
+     "views": 1200,
+     "is_new": null
+    }
+   ],
+   "wiki_date": "2026-12-11"
+  },
+  "US": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "julia louis-dreyfus",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Quote Of The Day By Julia Louis-Dreyfus: 'I Try To Push The Worry Down And...'",
+       "source": "Women.com",
+       "url": "https://www.women.com/2340352/quote-of-the-day-julia-louis-dreyfus-push-the-worry-down-pull-spanx-up/"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 2,
+     "term": "ivar stenberg",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "How the Sharks’ Ivar Stenberg is playing his way into the Calder Trophy conversation",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/"
+      },
+      {
+       "title": "Stenberg's power-play tally",
+       "source": "NHL.com",
+       "url": "https://www.nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112"
+      },
+      {
+       "title": "Ivar Stenberg finds back of net in Wednesday's loss to Kings",
+       "source": "FantasyPros",
+       "url": "https://www.fantasypros.com/nhl/news/625948/ivar-stenberg-finds-back-net-wednesdays-loss-to-kings.php"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 3,
+     "term": "chase hooper",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Chris Padilla | Ready To Steal The Show",
+       "source": "UFC.com",
+       "url": "https://www.ufc.com/news/chris-padilla-ready-to-steal-the-show-ufc-335"
+      },
+      {
+       "title": "Chris Padilla vs. Chase Hooper prediction, odds, pick for UFC 335",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/mma/articles/chris-padilla-vs-chase-hooper-142348231.html"
+      },
+      {
+       "title": "Chris Padilla Will Finish Chase Hooper at UFC 335: Breakdown, Odds and Picks",
+       "source": "TWSN",
+       "url": "https://twsn.net/2026/12/10/chris-padilla-will-finish-chase-hooper-at-ufc-335-breakdown-odds-and-picks"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 4,
+     "term": "solo leveling season 3 release date",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Solo Leveling: Ragnarok Confirms Cha Haein's Replacement for Season 3",
+       "source": "Comic Book Resources",
+       "url": "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/"
+      },
+      {
+       "title": "Solo Leveling: Ragnarok Season 3 Gives New Look At Sung Jinwoo",
+       "source": "GameRant",
+       "url": "https://gamerant.com/solo-leveling-ragnarok-season-3-sung-jinwoo-chapter-75/"
+      },
+      {
+       "title": "Solo Leveling Ragnarok Introduces Baek Miho as Suho's Love Interest",
+       "source": "Limapagi",
+       "url": "https://www.limapagi.id/en/baek-miho-suho-love-interest"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 5,
+     "term": "cloud gaming",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Grand Theft Auto VI Now Playable on Samsung Smart TVs – No Console Required",
+       "source": "samsung.com",
+       "url": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required"
+      },
+      {
+       "title": "Video Xbox unveiling alternative way to play 'GTA VI' without a console",
+       "source": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://abcnews.com/video/138811887/"
+      },
+      {
+       "title": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
+       "source": "XBOX Wire",
+       "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 6,
+     "term": "cam newton",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Pro Football Focus (PFF) grades and snap counts for Texas in a 34-17 loss to No. 1 Georgia in SEC title game",
+       "source": "247Sports",
+       "url": "https://247sports.com/college/texas/article/pro-football-focus-pff-grades-and-snap-counts-for-texas-in-a-34-17-loss-to-no-1-georgia-in-sec-title-game-294087626/"
+      },
+      {
+       "title": "Steve Sarkisian urges Texas to 'flush' SEC title loss, shift focus to CFP",
+       "source": "ESPN",
+       "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+      },
+      {
+       "title": "Arch Manning, Texas Longhorns get low grades in loss to Georgia",
+       "source": "Austin American-Statesman",
+       "url": "https://www.statesman.com/sports/longhorns/football/article/texas-football-georgia-sec-arch-manning-22556605.php"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 7,
+     "term": "toys",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Toys for Tots aims to collect 140K gifts for children in Horry and Georgetown counties",
+       "source": "WPDE",
+       "url": "https://wpde.com/news/local/toys-for-tots-aims-to-collect-140k-gifts-for-children-in-horry-and-georgetown-counties"
+      },
+      {
+       "title": "Holiday toy drive needs community donations to reach local kids",
+       "source": "crossroadstoday.com",
+       "url": "https://www.crossroadstoday.com/video/holiday-toy-drive-needs-community-donations-to-reach-local-kids/video_ce193169-7a64-5cf3-b699-0712b6780a51.html"
+      },
+      {
+       "title": "Marine Corps Toys for Tots distributes Christmas gifts to Santa Maria Families Friday | Photos",
+       "source": "Santa Maria Times",
+       "url": "https://santamariatimes.com/marine-corps-toys-for-tots-distributes-christmas-gifts-to-santa-maria-families-friday-photos/collection_299106a8-65b1-4ebe-9357-6728deedc5e4.html"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 8,
+     "term": "port",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+      },
+      {
+       "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+       "source": "AP News",
+       "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
+      },
+      {
+       "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 9,
+     "term": "izzy moreno",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Izzy Moreno (Bayley Superfan) Putting Wrestling Career On The Line",
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5057285513752-izzy-moreno-bayley-superfan-putting-wrestling-career-on-the-line"
+      }
+     ],
+     "is_new": null
+    },
+    {
+     "rank": 10,
+     "term": "tulsa king season 4",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "‘Tulsa King’ Season 4 Episode 9 Recap & Ending Explained: Is Ray Dead?",
+       "source": "IMDb",
+       "url": "https://www.imdb.com/news/ni66150232/?ref_=int_nwr_1"
+      },
+      {
+       "title": "‘Tulsa King’ Episode 9 Ending Explained: Who Can Dwight Really Trust?",
+       "source": "Taste of Country",
+       "url": "https://tasteofcountry.com/tulsa-king-review-season-4-episode-9-ending-explained/"
+      },
+      {
+       "title": "How many episodes are in ‘Tulsa King’ Season 4? Release schedule, Season 5 info",
+       "source": "Decider",
+       "url": "https://decider.com/2026/12/11/tulsa-king-season-4-how-many-episodes-release-schedule-finale-season-5/"
+      }
+     ],
+     "is_new": null
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Don McLean",
+     "project": "en.wikipedia",
+     "views": 194600,
+     "is_new": null
+    },
+    {
+     "rank": 2,
+     "title": "The Game Awards 2026",
+     "project": "en.wikipedia",
+     "views": 158000,
+     "is_new": null
+    },
+    {
+     "rank": 3,
+     "title": "Gadi Eisenkot",
+     "project": "en.wikipedia",
+     "views": 146800,
+     "is_new": null
+    },
+    {
+     "rank": 4,
+     "title": "Jake Dickert",
+     "project": "en.wikipedia",
+     "views": 124700,
+     "is_new": null
+    },
+    {
+     "rank": 5,
+     "title": "Benjamin Netanyahu",
+     "project": "en.wikipedia",
+     "views": 92000,
+     "is_new": null
+    },
+    {
+     "rank": 6,
+     "title": "Jeff Bezos",
+     "project": "en.wikipedia",
+     "views": 80700,
+     "is_new": null
+    },
+    {
+     "rank": 7,
+     "title": "Killing of JonBenét Ramsey",
+     "project": "en.wikipedia",
+     "views": 80600,
+     "is_new": null
+    },
+    {
+     "rank": 8,
+     "title": "Punch (monkey)",
+     "project": "en.wikipedia",
+     "views": 71900,
+     "is_new": null
+    },
+    {
+     "rank": 9,
+     "title": "Killing of Jacky Jie Cai Liang",
+     "project": "en.wikipedia",
+     "views": 71900,
+     "is_new": null
+    },
+    {
+     "rank": 10,
+     "title": "Deaths in 2026",
+     "project": "en.wikipedia",
+     "views": 70800,
+     "is_new": null
+    },
+    {
+     "rank": 11,
+     "title": "Zaire Wade",
+     "project": "en.wikipedia",
+     "views": 60000,
+     "is_new": null
+    },
+    {
+     "rank": 12,
+     "title": "Manni L. Perez",
+     "project": "en.wikipedia",
+     "views": 59100,
+     "is_new": null
+    },
+    {
+     "rank": 13,
+     "title": "Dwyane Wade",
+     "project": "en.wikipedia",
+     "views": 52200,
+     "is_new": null
+    },
+    {
+     "rank": 14,
+     "title": "Tommy DeVito (American football)",
+     "project": "en.wikipedia",
+     "views": 51400,
+     "is_new": null
+    },
+    {
+     "rank": 15,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 47300,
+     "is_new": null
+    },
+    {
+     "rank": 16,
+     "title": "Grand Theft Auto VI",
+     "project": "en.wikipedia",
+     "views": 43700,
+     "is_new": null
+    },
+    {
+     "rank": 17,
+     "title": "Kelsey Grammer",
+     "project": "en.wikipedia",
+     "views": 42200,
+     "is_new": null
+    },
+    {
+     "rank": 18,
+     "title": "American Pie (song)",
+     "project": "en.wikipedia",
+     "views": 40600,
+     "is_new": null
+    },
+    {
+     "rank": 19,
+     "title": "The Game Awards",
+     "project": "en.wikipedia",
+     "views": 38300,
+     "is_new": null
+    },
+    {
+     "rank": 20,
+     "title": "Nicky Hilton",
+     "project": "en.wikipedia",
+     "views": 35200,
+     "is_new": null
+    },
+    {
+     "rank": 21,
+     "title": "Meredith Baxter",
+     "project": "en.wikipedia",
+     "views": 34900,
+     "is_new": null
+    },
+    {
+     "rank": 22,
+     "title": "Werwulf",
+     "project": "en.wikipedia",
+     "views": 34200,
+     "is_new": null
+    },
+    {
+     "rank": 23,
+     "title": "JSON-LD",
+     "project": "en.wikipedia",
+     "views": 33000,
+     "is_new": null
+    },
+    {
+     "rank": 24,
+     "title": "John Bennett Ramsey",
+     "project": "en.wikipedia",
+     "views": 33000,
+     "is_new": null
+    },
+    {
+     "rank": 25,
+     "title": "Goldie Hawn",
+     "project": "en.wikipedia",
+     "views": 32900,
+     "is_new": null
+    },
+    {
+     "rank": 26,
+     "title": "Microdata (HTML)",
+     "project": "en.wikipedia",
+     "views": 32500,
+     "is_new": null
+    },
+    {
+     "rank": 27,
+     "title": "RDFa",
+     "project": "en.wikipedia",
+     "views": 32400,
+     "is_new": null
+    },
+    {
+     "rank": 28,
+     "title": "Patsy Ramsey",
+     "project": "en.wikipedia",
+     "views": 31700,
+     "is_new": null
+    },
+    {
+     "rank": 29,
+     "title": "Kirk Cousins",
+     "project": "en.wikipedia",
+     "views": 30100,
+     "is_new": null
+    },
+    {
+     "rank": 30,
+     "title": "Dylan Rourke",
+     "project": "en.wikipedia",
+     "views": 28200,
+     "is_new": null
+    },
+    {
+     "rank": 31,
+     "title": "Tyson Fury",
+     "project": "en.wikipedia",
+     "views": 28100,
+     "is_new": null
+    },
+    {
+     "rank": 32,
+     "title": "Dario Amodei",
+     "project": "en.wikipedia",
+     "views": 27800,
+     "is_new": null
+    },
+    {
+     "rank": 33,
+     "title": "Alexandria Ocasio-Cortez",
+     "project": "en.wikipedia",
+     "views": 27200,
+     "is_new": null
+    },
+    {
+     "rank": 34,
+     "title": "Yashar (political party)",
+     "project": "en.wikipedia",
+     "views": 26900,
+     "is_new": null
+    },
+    {
+     "rank": 35,
+     "title": "BioShock",
+     "project": "en.wikipedia",
+     "views": 26800,
+     "is_new": null
+    },
+    {
+     "rank": 36,
+     "title": "I, Robot (film)",
+     "project": "en.wikipedia",
+     "views": 26300,
+     "is_new": null
+    },
+    {
+     "rank": 37,
+     "title": "Sarah Chihaya",
+     "project": "en.wikipedia",
+     "views": 26100,
+     "is_new": null
+    },
+    {
+     "rank": 38,
+     "title": "James Rothschild",
+     "project": "en.wikipedia",
+     "views": 25000,
+     "is_new": null
+    },
+    {
+     "rank": 39,
+     "title": "Carly Simon",
+     "project": "en.wikipedia",
+     "views": 24500,
+     "is_new": null
+    },
+    {
+     "rank": 40,
+     "title": "Olivia Dean",
+     "project": "en.wikipedia",
+     "views": 24300,
+     "is_new": null
+    },
+    {
+     "rank": 41,
+     "title": "Dan Meuser",
+     "project": "en.wikipedia",
+     "views": 24100,
+     "is_new": null
+    },
+    {
+     "rank": 42,
+     "title": "Anthony Joshua",
+     "project": "en.wikipedia",
+     "views": 23500,
+     "is_new": null
+    },
+    {
+     "rank": 43,
+     "title": "Cameron Diaz",
+     "project": "en.wikipedia",
+     "views": 23400,
+     "is_new": null
+    },
+    {
+     "rank": 44,
+     "title": "Time Person of the Year",
+     "project": "en.wikipedia",
+     "views": 23100,
+     "is_new": null
+    },
+    {
+     "rank": 45,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 22900,
+     "is_new": null
+    },
+    {
+     "rank": 46,
+     "title": "Justin Timberlake",
+     "project": "en.wikipedia",
+     "views": 22600,
+     "is_new": null
+    },
+    {
+     "rank": 47,
+     "title": "The Simpsons: Hit & Run",
+     "project": "en.wikipedia",
+     "views": 21400,
+     "is_new": null
+    },
+    {
+     "rank": 48,
+     "title": "Big Walk",
+     "project": "en.wikipedia",
+     "views": 21400,
+     "is_new": null
+    },
+    {
+     "rank": 49,
+     "title": ".xyz",
+     "project": "en.wikipedia",
+     "views": 20800,
+     "is_new": null
+    },
+    {
+     "rank": 50,
+     "title": "BioShock (series)",
+     "project": "en.wikipedia",
+     "views": 20300,
+     "is_new": null
+    }
+   ],
+   "wiki_date": "2026-12-11"
+  }
+ },
+ "errors": []
+}
