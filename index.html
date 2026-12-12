@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trenditutka</title>
+<meta name="description" content="A daily trend radar for Finland and the United States: Google Trends searches and the most-read Wikipedia articles, compared against the previous snapshot.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #050A07;
+    --surface: rgba(11, 20, 15, 0.72);
+    --line: rgba(34, 197, 94, 0.18);
+    --line-strong: rgba(34, 197, 94, 0.45);
+    --signal: #22C55E;
+    --signal-hi: #4ADE80;
+    --text: #E2F1E7;
+    --muted: #7A9484;
+    --amber: #E8B44A;
+    --sans: "Inter", system-ui, sans-serif;
+    --display: "Space Grotesk", "Inter", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { background: var(--bg); color: var(--text); }
+  body { font: 400 16px/1.6 var(--sans); min-height: 100vh; overflow-x: hidden; }
+  a { color: inherit; }
+  [hidden] { display: none !important; }
+
+  /* ---------- background radar ---------- */
+  .radar {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+  }
+  .radar__scope {
+    position: absolute; width: min(1100px, 150vmin); aspect-ratio: 1;
+    left: 68%; top: 46%; transform: translate(-50%, -50%);
+  }
+  .radar__grid { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .radar__sweep {
+    position: absolute; inset: 0; border-radius: 50%;
+    background: conic-gradient(from 0deg, rgba(34,197,94,0) 0deg, rgba(34,197,94,0) 300deg, rgba(34,197,94,0.05) 330deg, rgba(74,222,128,0.12) 359deg, rgba(74,222,128,0) 360deg);
+    animation: sweep 10s linear infinite;
+  }
+  .radar__sweep::after { /* leading edge */
+    content: ""; position: absolute; left: 50%; top: 0; width: 1px; height: 50%;
+    background: linear-gradient(to top, rgba(74,222,128,0.35), rgba(74,222,128,0));
+  }
+  @keyframes sweep { to { transform: rotate(360deg); } }
+  .blip {
+    position: absolute; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--signal-hi); transform: translate(-50%, -50%);
+    opacity: 0.55; animation: blip 4s ease-out infinite;
+  }
+  .blip::after {
+    content: ""; position: absolute; inset: -6px; border-radius: 50%;
+    border: 1px solid rgba(74,222,128,0.5); animation: ring 4s ease-out infinite;
+    animation-delay: inherit;
+  }
+  @keyframes blip { 0%, 100% { opacity: 0.2; } 12% { opacity: 0.8; } }
+  @keyframes ring { 0% { transform: scale(0.4); opacity: 0.8; } 60%, 100% { transform: scale(2.6); opacity: 0; } }
+  .radar__vignette {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 30% 40%, rgba(5,10,7,0.2), rgba(5,10,7,0.85) 75%);
+  }
+
+  /* ---------- layout ---------- */
+  .wrap { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+  .mono { font-family: var(--mono); }
+  .label {
+    font: 500 11px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+  }
+
+  /* top bar */
+  .bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    padding: 22px 0; border-bottom: 1px solid var(--line);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand__name { font: 500 13px/1 var(--mono); letter-spacing: 0.22em; }
+  .bar__status { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+  .live { display: inline-flex; align-items: center; gap: 8px; color: var(--signal-hi); }
+  .live__dot {
+    width: 7px; height: 7px; border-radius: 50%; background: var(--signal-hi);
+    box-shadow: 0 0 10px rgba(74,222,128,0.8); animation: live 2s ease-in-out infinite;
+  }
+  .live.is-stale { color: var(--amber); }
+  .live.is-stale .live__dot { background: var(--amber); box-shadow: none; animation: none; }
+  @keyframes live { 50% { opacity: 0.35; } }
+  .bar__status .label b { color: var(--text); font-weight: 500; }
+
+  /* hero */
+  .hero { padding: 96px 0 72px; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; align-items: end; }
+  .hero__eyebrow { color: var(--signal); margin-bottom: 28px; line-height: 1.6; }
+  .hero h1 {
+    font: 600 clamp(44px, 6.4vw, 84px)/0.98 var(--display); letter-spacing: -0.035em; max-width: 12ch;
+  }
+  .hero h1 em { font-style: normal; color: var(--signal-hi); }
+  .hero__lede { margin-top: 28px; max-width: 52ch; color: var(--muted); font-size: 17px; }
+  .hero__lede strong { color: var(--text); font-weight: 500; }
+
+  .geo { display: inline-flex; margin-top: 40px; border: 1px solid var(--line); background: var(--surface); backdrop-filter: blur(10px); }
+  .geo button {
+    font: 500 12px/1 var(--mono); letter-spacing: 0.14em; color: var(--muted);
+    background: none; border: 0; padding: 14px 22px; cursor: pointer; display: flex; gap: 10px; align-items: center;
+  }
+  .geo button + button { border-left: 1px solid var(--line); }
+  .geo button[aria-pressed="true"] { color: var(--bg); background: var(--signal); }
+  .geo button:not([aria-pressed="true"]):hover { color: var(--text); }
+  .geo button:focus-visible, .btn:focus-visible { outline: 1px solid var(--signal-hi); outline-offset: 2px; }
+  .geo small { font-size: 10px; opacity: 0.7; letter-spacing: 0.06em; }
+
+  /* readout panel */
+  .readout { position: relative; padding: 22px 22px 8px; }
+  .readout dl { display: grid; gap: 0; }
+  .readout dl div { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--line); }
+  .readout dl div:first-child { border-top: 0; }
+  .readout dd { font: 500 15px/1 var(--mono); }
+  .readout dd.ok { color: var(--signal-hi); }
+  .readout dd.warn { color: var(--amber); }
+  .readout__head { display: flex; justify-content: space-between; margin-bottom: 10px; }
+
+  /* section head */
+  .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .section-head h2 { font: 500 13px/1 var(--mono); letter-spacing: 0.18em; text-transform: uppercase; }
+  .block { padding-bottom: 80px; }
+
+  /* ---------- cards ---------- */
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding: 28px 0 24px; }
+  .panel {
+    --bk: var(--line-strong);
+    position: relative; background: var(--surface); border: 1px solid var(--line);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  }
+  /* target brackets */
+  .panel::before {
+    content: ""; position: absolute; inset: -5px; pointer-events: none;
+    background:
+      linear-gradient(var(--bk), var(--bk)) top left / 14px 1px,
+      linear-gradient(var(--bk), var(--bk)) top left / 1px 14px,
+      linear-gradient(var(--bk), var(--bk)) top right / 14px 1px,
+      linear-gradient(var(--bk), var(--bk)) top right / 1px 14px,
+      linear-gradient(var(--bk), var(--bk)) bottom left / 14px 1px,
+      linear-gradient(var(--bk), var(--bk)) bottom left / 1px 14px,
+      linear-gradient(var(--bk), var(--bk)) bottom right / 14px 1px,
+      linear-gradient(var(--bk), var(--bk)) bottom right / 1px 14px;
+    background-repeat: no-repeat; transition: inset 0.25s ease;
+  }
+  .card { display: flex; flex-direction: column; min-width: 0; padding: 24px; min-height: 340px; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
+  .card:hover { --bk: var(--signal-hi); border-color: var(--line-strong); }
+  .card:hover::before { inset: -8px; }
+  .card.is-lead { --bk: var(--signal); border-color: rgba(34,197,94,0.32); box-shadow: 0 0 0 1px rgba(34,197,94,0.06), 0 0 40px -12px rgba(34,197,94,0.35); }
+
+  .card__top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .card__id { font: 500 12px/1 var(--mono); color: var(--muted); letter-spacing: 0.1em; }
+  .card__id b { color: var(--text); font-weight: 500; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .chip {
+    font: 500 10px/1 var(--mono); letter-spacing: 0.14em; padding: 6px 8px; border: 1px solid currentColor;
+  }
+  .chip--emerging { color: var(--amber); }
+  .chip--growing { color: var(--signal-hi); }
+  .chip--mainstream { color: var(--muted); }
+  .chip--new { color: var(--bg); background: var(--amber); border-color: var(--amber); }
+  .card.is-lead .chip--mainstream { color: var(--signal-hi); background: rgba(34,197,94,0.1); }
+
+  .card__term { margin-top: 36px; font: 600 30px/1.08 var(--display); letter-spacing: -0.02em; text-transform: capitalize; overflow-wrap: anywhere; }
+  .card__src { margin-top: 10px; }
+
+  .meter { margin-top: 28px; margin-bottom: 24px; }
+  .meter__row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .meter__value { font: 500 20px/1 var(--mono); }
+  .meter__bars { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; height: 10px; }
+  .meter__bars i { background: rgba(34,197,94,0.12); }
+  .meter__bars i.on { background: var(--signal); }
+  .card.is-lead .meter__bars i.on { background: var(--signal-hi); box-shadow: 0 0 8px rgba(74,222,128,0.5); }
+
+  .card__intel { margin-top: auto; padding-top: 24px; border-top: 1px dashed var(--line); }
+  .card__intel p { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--text); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .card__intel a { text-decoration: none; }
+  .card__intel a[href]:hover p { color: var(--signal-hi); }
+  .card__intel .label { display: flex; justify-content: space-between; gap: 12px; }
+
+  /* ---------- dense lists ---------- */
+  .list { list-style: none; padding: 0; background: var(--surface); border: 1px solid var(--line); }
+  .row {
+    display: grid; grid-template-columns: 40px minmax(0, 1.1fr) minmax(0, 1.6fr) 64px 120px;
+    gap: 16px; align-items: center; padding: 14px 20px; border-top: 1px solid var(--line);
+  }
+  .row:first-child { border-top: 0; }
+  .row:hover { background: rgba(34,197,94,0.05); }
+  .row__rank { font: 500 12px/1 var(--mono); color: var(--muted); }
+  .row__term { font: 500 17px/1.3 var(--display); overflow-wrap: anywhere; }
+  .row__term.is-search { text-transform: capitalize; }
+  .row__term a { text-decoration: none; }
+  .row__term a:hover, .row__news a:hover { color: var(--signal-hi); }
+  .row__news { font-size: 13px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+  .row__news a { text-decoration: none; }
+  .row__value { font: 500 13px/1 var(--mono); text-align: right; }
+  .row__tags { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; }
+
+  .wiki { margin-top: 28px; }
+  .wiki .row { grid-template-columns: 40px minmax(0, 1.4fr) minmax(0, 1fr) 72px 120px; }
+  .bar-track { height: 6px; background: rgba(34,197,94,0.12); }
+  .bar-track i { display: block; height: 100%; background: var(--signal); }
+  .more { padding-top: 16px; text-align: center; }
+  .btn {
+    font: 500 11px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--signal-hi);
+    background: var(--surface); border: 1px solid var(--line-strong); padding: 13px 20px; cursor: pointer;
+  }
+  .btn:hover { background: rgba(34,197,94,0.1); }
+
+  /* new today + states */
+  .new { margin-top: 28px; padding: 24px; }
+  .new ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .new li { border: 1px solid var(--line-strong); padding: 8px 12px; font: 500 14px/1.3 var(--display); overflow-wrap: anywhere; }
+  .new li span { margin-right: 8px; }
+  .new p { color: var(--muted); font-size: 14px; max-width: 70ch; margin-top: 10px; }
+  .new .label { color: var(--amber); }
+  .empty { padding: 24px 20px; color: var(--muted); font-size: 14px; }
+  .errors { margin-bottom: 48px; padding: 18px 22px; --bk: var(--amber); border-color: rgba(232,180,74,0.35); }
+  .errors ul { list-style: none; padding: 0; margin-top: 10px; font: 400 12px/1.6 var(--mono); color: var(--muted); overflow-wrap: anywhere; }
+  .errors .label { color: var(--amber); }
+  .state { margin-bottom: 120px; padding: 40px 24px; text-align: center; }
+  .state p { color: var(--muted); margin: 12px 0 0; }
+  .state .btn { margin-top: 20px; }
+
+  .foot { padding: 0 0 40px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .foot .label { line-height: 1.7; }
+
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding-top: 64px; gap: 40px; }
+    .cards { grid-template-columns: 1fr; }
+    .card { min-height: 0; }
+    .radar__scope { left: 50%; top: 30%; }
+    .bar__status .hide-sm { display: none; }
+  }
+  @media (max-width: 720px) {
+    .row, .wiki .row {
+      grid-template-columns: 28px minmax(0, 1fr) auto;
+      grid-template-areas: "rank term value" ". extra extra" ". tags tags";
+      gap: 6px 12px; padding: 14px 16px;
+    }
+    .row__rank { grid-area: rank; }
+    .row__term { grid-area: term; }
+    .row__news, .bar-track { grid-area: extra; }
+    .row__value { grid-area: value; }
+    .row__tags { grid-area: tags; justify-content: flex-start; }
+    .row__tags:empty { display: none; }
+  }
+  @media (max-width: 480px) {
+    .wrap { padding: 0 20px; }
+    .bar { gap: 12px; }
+    .bar__status { gap: 14px; }
+    .brand__name { letter-spacing: 0.14em; }
+    .geo { display: flex; }
+    .geo button { flex: 1; justify-content: center; padding: 14px 8px; }
+    .geo small { display: none; }
+    .new { padding: 20px 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .radar__sweep, .blip, .blip::after, .live__dot { animation: none; }
+    .panel, .panel::before { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- background radar -->
+<div class="radar" aria-hidden="true">
+  <div class="radar__scope">
+    <svg class="radar__grid" viewBox="0 0 1000 1000" fill="none" stroke="rgba(34,197,94,0.14)" stroke-width="1">
+      <circle cx="500" cy="500" r="490"/>
+      <circle cx="500" cy="500" r="380"/>
+      <circle cx="500" cy="500" r="270"/>
+      <circle cx="500" cy="500" r="160"/>
+      <circle cx="500" cy="500" r="60" stroke="rgba(34,197,94,0.22)"/>
+      <path d="M500 10V990M10 500H990" stroke="rgba(34,197,94,0.10)"/>
+      <path d="M153.5 153.5L846.5 846.5M846.5 153.5L153.5 846.5" stroke="rgba(34,197,94,0.05)"/>
+      <g stroke="rgba(34,197,94,0.25)">
+        <path d="M500 10v14M500 976v14M10 500h14M976 500h14"/>
+      </g>
+      <g fill="rgba(122,148,132,0.55)" stroke="none" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">
+        <text x="508" y="34">000</text>
+        <text x="950" y="494">090</text>
+        <text x="508" y="972">180</text>
+        <text x="30" y="494">270</text>
+        <text x="508" y="132">R4</text>
+        <text x="508" y="242">R3</text>
+        <text x="508" y="352">R2</text>
+      </g>
+    </svg>
+    <div class="radar__sweep"></div>
+    <span class="blip" style="left:63%;top:31%;animation-delay:-0.6s"></span>
+    <span class="blip" style="left:28%;top:40%;animation-delay:-2.1s"></span>
+    <span class="blip" style="left:71%;top:66%;animation-delay:-3.3s"></span>
+    <span class="blip" style="left:44%;top:78%;animation-delay:-1.4s"></span>
+    <span class="blip" style="left:56%;top:46%;animation-delay:-2.8s"></span>
+  </div>
+  <div class="radar__vignette"></div>
+</div>
+
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="./">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#22C55E" stroke-width="1.2" aria-hidden="true">
+        <circle cx="11" cy="11" r="10"/><circle cx="11" cy="11" r="5.5" opacity="0.6"/>
+        <path d="M11 11L18 4" stroke="#4ADE80"/><circle cx="15" cy="13.5" r="1.2" fill="#4ADE80" stroke="none"/>
+      </svg>
+      <span class="brand__name">TRENDITUTKA</span>
+    </a>
+    <div class="bar__status">
+      <span class="label live" id="live" hidden><span class="live__dot"></span><span id="live-text">LIVE</span></span>
+      <span class="label hide-sm">LAST SWEEP <b id="sweep">—</b></span>
+      <span class="label">SOURCES <b id="sources">—</b></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="label hero__eyebrow">// Signal intelligence · Finland &amp; United States</p>
+        <h1>What two countries are <em>searching for</em> today.</h1>
+        <p class="hero__lede">A morning sweep of <strong>Google Trends</strong> searches and the most-read <strong>Wikipedia</strong> articles, compared against the previous day so new signals stand out.</p>
+        <div class="geo" role="group" aria-label="Region">
+          <button type="button" data-geo="FI" aria-pressed="true">FI <small>60.17N 24.94E</small></button>
+          <button type="button" data-geo="US" aria-pressed="false">US <small>38.90N 77.04W</small></button>
+        </div>
+      </div>
+
+      <aside class="panel readout" aria-label="Sweep status">
+        <div class="readout__head"><span class="label">Sweep readout</span><span class="label" id="ro-geo">GEO FI</span></div>
+        <dl>
+          <div><dt class="label">Search signals</dt><dd id="ro-trends">—</dd></div>
+          <div><dt class="label">Wiki signals</dt><dd id="ro-wiki">—</dd></div>
+          <div><dt class="label">New today</dt><dd id="ro-new">—</dd></div>
+          <div><dt class="label">Peak views</dt><dd id="ro-peak">—</dd></div>
+          <div><dt class="label">Errors</dt><dd id="ro-errors">—</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <div class="panel state" id="state" role="status">
+      <span class="label" id="state-title">Sweeping</span>
+      <p id="state-text">Loading the latest snapshot…</p>
+      <button type="button" class="btn" id="retry" hidden>Retry</button>
+      <noscript><p>This page needs JavaScript to read the snapshot.</p></noscript>
+    </div>
+
+    <div id="content" hidden>
+      <div class="panel errors" id="errors" hidden>
+        <span class="label">Sources that failed on the last sweep</span>
+        <ul id="error-list"></ul>
+      </div>
+
+      <section class="block" aria-labelledby="h-search">
+        <div class="section-head">
+          <h2 id="h-search">Priority contacts</h2>
+          <span class="label" id="search-meta"></span>
+        </div>
+        <div class="cards" id="cards"></div>
+        <ol class="list" id="trend-list"></ol>
+      </section>
+
+      <section class="block" aria-labelledby="h-new">
+        <div class="section-head">
+          <h2 id="h-new">New today</h2>
+          <span class="label" id="new-meta"></span>
+        </div>
+        <div class="panel new" id="new"></div>
+      </section>
+
+      <section class="block" aria-labelledby="h-wiki">
+        <div class="section-head">
+          <h2 id="h-wiki">Wikipedia risers</h2>
+          <span class="label" id="wiki-meta"></span>
+        </div>
+        <ol class="list wiki" id="wiki-list"></ol>
+        <div class="more"><button type="button" class="btn" id="wiki-more" aria-controls="wiki-list" hidden></button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span class="label">Data: Google Trends RSS + Wikimedia pageviews</span>
+    <span class="label">Status labels are placeholders (traffic tier + new flag). Scoring comes later.</span>
+  </footer>
+</div>
+
+<template id="card-tpl">
+  <article class="panel card">
+    <div class="card__top">
+      <span class="card__id"><b></b><span></span></span>
+      <span class="chips"></span>
+    </div>
+    <h3 class="card__term"></h3>
+    <p class="label card__src">Google Trends · search volume</p>
+    <div class="meter">
+      <div class="meter__row"><span class="label">Signal strength</span><span class="meter__value"></span></div>
+      <div class="meter__bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="card__intel">
+      <span class="label"><span>Top headline</span><span class="intel-src"></span></span>
+      <a target="_blank" rel="noopener noreferrer"><p></p></a>
+    </div>
+  </article>
+</template>
+
+<script>
+  const GEOS = ["FI", "US"];
+  const CARD_COUNT = 3;
+  const WIKI_PREVIEW = 15;
+  const STALE_HOURS = 36;
+  const WIKI_HOSTS = { "fi.wikipedia": "fi.wikipedia.org", "en.wikipedia": "en.wikipedia.org" };
+
+  const $ = id => document.getElementById(id);
+  let snapshot = null;
+  let wikiExpanded = false;
+  let geo = "FI";
+  try {
+    const saved = localStorage.getItem("trenditutka.geo");
+    if (GEOS.includes(saved)) geo = saved;
+  } catch {}
+
+  /* All data strings go in through textContent. */
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+  function safeUrl(url) {
+    try {
+      const u = new URL(url);
+      return u.protocol === "https:" || u.protocol === "http:" ? u.href : null;
+    } catch { return null; }
+  }
+  function link(url, text) {
+    const href = safeUrl(url);
+    if (!href) return el("span", "", text);
+    const a = el("a", "", text);
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    return a;
+  }
+  const list = value => Array.isArray(value) ? value : [];
+  const compact = n => new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(n);
+  const trafficOf = t => Number(String(t.traffic || "").replace(/\D/g, "")) || 0;
+
+  /* Placeholder until real scoring: traffic tier and the is_new flag. */
+  function statusOf(t) {
+    const n = trafficOf(t);
+    if (t.is_new === true) return n >= 500 ? "GROWING" : "EMERGING";
+    if (t.is_new === false) return n >= 500 ? "MAINSTREAM" : "GROWING";
+    return n >= 500 ? "MAINSTREAM" : n >= 200 ? "GROWING" : "EMERGING";
+  }
+  const levelOf = n => [0, 1, 50, 100, 150, 200, 300, 500, 700, 1000, 2000].filter(min => n >= min).length - 1;
+
+  function chips(t) {
+    const out = [];
+    if (t.is_new === true) out.push(el("span", "chip chip--new", "NEW"));
+    const status = statusOf(t);
+    out.push(el("span", "chip chip--" + status.toLowerCase(), status));
+    return out;
+  }
+
+  function card(t, i) {
+    const node = $("card-tpl").content.firstElementChild.cloneNode(true);
+    if (i === 0) node.classList.add("is-lead");
+    node.querySelector(".card__id b").textContent = "SRCH-" + String(t.rank).padStart(2, "0");
+    node.querySelector(".card__id span").textContent = " · " + geo;
+    node.querySelector(".chips").append(...chips(t));
+    node.querySelector(".card__term").textContent = t.term;
+    node.querySelector(".meter__value").textContent = t.traffic || "n/a";
+    const level = levelOf(trafficOf(t));
+    node.querySelectorAll(".meter__bars i").forEach((bar, n) => bar.classList.toggle("on", n < level));
+    const news = list(t.news)[0];
+    node.querySelector(".intel-src").textContent = news ? news.source : "";
+    node.querySelector(".card__intel p").textContent = news ? news.title : "No headline attached to this search.";
+    const a = node.querySelector(".card__intel a");
+    const href = news && safeUrl(news.url);
+    if (href) a.href = href;
+    return node;
+  }
+
+  function trendRow(t) {
+    const row = el("li", "row");
+    const news = list(t.news)[0];
+    const headline = el("div", "row__news");
+    if (news) headline.append(link(news.url, news.title), document.createTextNode(news.source ? " · " + news.source : ""));
+    const tags = el("div", "row__tags");
+    tags.append(...chips(t));
+    row.append(
+      el("span", "row__rank", String(t.rank).padStart(2, "0")),
+      el("h3", "row__term is-search", t.term),
+      headline,
+      el("span", "row__value", t.traffic || "n/a"),
+      tags
+    );
+    return row;
+  }
+
+  function wikiRow(w, peak) {
+    const row = el("li", "row");
+    const host = WIKI_HOSTS[w.project];
+    const url = host && "https://" + host + "/wiki/" + encodeURIComponent(String(w.title).replaceAll(" ", "_"));
+    const title = el("h3", "row__term");
+    title.append(link(url, w.title));
+    const track = el("div", "bar-track");
+    track.setAttribute("aria-hidden", "true");
+    const fill = el("i");
+    fill.style.width = (peak ? Math.max(2, w.views / peak * 100) : 0) + "%";
+    track.append(fill);
+    const tags = el("div", "row__tags");
+    if (w.is_new === true) tags.append(el("span", "chip chip--new", "NEW"));
+    const value = el("span", "row__value", compact(w.views));
+    value.title = w.views.toLocaleString("en-US") + " views";
+    row.append(el("span", "row__rank", String(w.rank).padStart(2, "0")), title, track, value, tags);
+    return row;
+  }
+
+  function emptyRow(text) {
+    return el("li", "empty", text);
+  }
+
+  function renderNew(trends, wiki) {
+    const rows = [...trends.map(t => ({ ...t, kind: "SEARCH", name: t.term })),
+                  ...wiki.map(w => ({ ...w, kind: "WIKI", name: w.title }))];
+    const compared = rows.filter(r => typeof r.is_new === "boolean");
+    const fresh = compared.filter(r => r.is_new);
+    const box = $("new");
+    box.replaceChildren();
+    if (!compared.length) {
+      $("new-meta").textContent = "Baseline";
+      $("ro-new").textContent = "— baseline";
+      box.append(
+        el("span", "label", rows.length ? "Baseline sweep" : "No data"),
+        el("p", "", rows.length
+          ? "There is no earlier snapshot to compare against yet. New signals show up here from the next sweep."
+          : "This snapshot has no signals for this region.")
+      );
+      return;
+    }
+    $("new-meta").textContent = fresh.length + " of " + compared.length + " not in the previous snapshot";
+    $("ro-new").textContent = fresh.length;
+    if (!fresh.length) {
+      box.append(el("p", "", "Nothing new since the previous snapshot."));
+      return;
+    }
+    const ul = el("ul");
+    fresh.forEach(r => {
+      const li = el("li");
+      li.append(el("span", "label", r.kind), document.createTextNode(r.name));
+      ul.append(li);
+    });
+    box.append(ul);
+  }
+
+  function renderWiki() {
+    const data = snapshot.geos[geo] || {};
+    const wiki = list(data.wiki);
+    const peak = Math.max(0, ...wiki.map(w => w.views));
+    const shown = wikiExpanded ? wiki : wiki.slice(0, WIKI_PREVIEW);
+    $("wiki-list").replaceChildren(...(shown.length
+      ? shown.map(w => wikiRow(w, peak))
+      : [emptyRow("No Wikipedia data for this region in this snapshot.")]));
+    $("wiki-meta").textContent = data.wiki_date ? "Views on " + data.wiki_date + " · " + wiki.length + " articles" : "";
+    const more = $("wiki-more");
+    more.hidden = wiki.length <= WIKI_PREVIEW;
+    more.textContent = wikiExpanded ? "Show fewer" : "Show all " + wiki.length;
+    more.setAttribute("aria-expanded", wikiExpanded);
+  }
+
+  function render() {
+    document.querySelectorAll(".geo button").forEach(btn => btn.setAttribute("aria-pressed", btn.dataset.geo === geo));
+    $("ro-geo").textContent = "GEO " + geo;
+    if (!snapshot) return;
+
+    const data = snapshot.geos[geo] || {};
+    const trends = list(data.trends);
+    const wiki = list(data.wiki);
+    const errors = list(snapshot.errors);
+
+    $("sources").textContent = (trends.length ? 1 : 0) + (wiki.length ? 1 : 0) + "/2";
+    $("ro-trends").textContent = trends.length;
+    $("ro-wiki").textContent = wiki.length;
+    $("ro-peak").textContent = wiki.length ? compact(Math.max(...wiki.map(w => w.views))) : "—";
+    $("ro-errors").textContent = errors.length || "NONE";
+    $("ro-errors").className = errors.length ? "warn" : "ok";
+    $("errors").hidden = !errors.length;
+    $("error-list").replaceChildren(...errors.map(e => el("li", "", e)));
+
+    $("search-meta").textContent = trends.length + " searches · in Google Trends order";
+    $("cards").replaceChildren(...trends.slice(0, CARD_COUNT).map(card));
+    $("cards").hidden = !trends.length;
+    const rest = trends.slice(CARD_COUNT).map(trendRow);
+    $("trend-list").replaceChildren(...(trends.length ? rest : [emptyRow("No search signals for this region in this snapshot.")]));
+    $("trend-list").hidden = trends.length > 0 && !rest.length;
+    $("trend-list").style.marginTop = trends.length ? "" : "28px";
+
+    renderNew(trends, wiki);
+    renderWiki();
+  }
+
+  function showState(title, text, canRetry) {
+    $("content").hidden = true;
+    $("state").hidden = false;
+    $("state-title").textContent = title;
+    $("state-text").textContent = text;
+    $("retry").hidden = !canRetry;
+  }
+
+  async function load() {
+    showState("Sweeping", "Loading the latest snapshot…", false);
+    try {
+      const response = await fetch("data/latest.json", { cache: "no-cache" });
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const data = await response.json();
+      if (!data || !data.geos) throw new Error("unexpected data format");
+      snapshot = data;
+
+      const fetched = new Date(data.fetched_at);
+      if (!Number.isNaN(fetched.getTime())) {
+        $("sweep").textContent = fetched.toISOString().slice(0, 16).replace("T", " ") + "Z";
+        const stale = Date.now() - fetched.getTime() > STALE_HOURS * 3600e3;
+        $("live").classList.toggle("is-stale", stale);
+        $("live-text").textContent = stale ? "STALE" : "LIVE";
+        $("live").hidden = false;
+      }
+
+      if (!GEOS.some(g => list(data.geos[g]?.trends).length || list(data.geos[g]?.wiki).length)) {
+        const errors = list(data.errors);
+        showState("No signals", "The latest snapshot is empty." + (errors.length ? " Failed sources: " + errors.join("; ") : ""), true);
+        return;
+      }
+      render();
+      $("state").hidden = true;
+      $("content").hidden = false;
+    } catch (error) {
+      snapshot = null;
+      showState("Signal lost", "Could not load the latest snapshot (" + error.message + ").", true);
+    }
+  }
+
+  document.querySelectorAll(".geo button").forEach(btn => btn.addEventListener("click", () => {
+    geo = btn.dataset.geo;
+    wikiExpanded = false;
+    try { localStorage.setItem("trenditutka.geo", geo); } catch {}
+    render();
+  }));
+  $("wiki-more").addEventListener("click", () => { wikiExpanded = !wikiExpanded; renderWiki(); });
+  $("retry").addEventListener("click", load);
+  render();
+  load();
+</script>
+</body>
+</html>

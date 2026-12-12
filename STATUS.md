@@ -5,12 +5,25 @@
 - `.github/workflows/collect.yml`: päivittäinen ajo
 - Ensimmäinen snapshot `data/`-kansiossa
 
-## Seuraavaksi (vaihe 2: visualisointi)
-- Visuaalisesti näyttävä näkymä: FI/US-vaihto, top-haut, Wikipedian nousijat, "uusi tänään"
-- Päätä ensin julkaisutapa. Artifact ei todennäköisesti voi hakea dataa GitHubista (CSP),
-  joten vaihtoehdot: GitHub Pages (ilmaiseksi vain julkisesta repositoriosta),
-  niklasnordman.com tai artifact, johon data upotetaan julkaisuhetkellä.
-- Kerää design-referenssit (2–3) ennen ensimmäistä luonnosta.
+## Vaihe 2 (visualisointi): päätökset 2026-12-12
+- Julkaisu: repo julkiseksi ja GitHub Pages juuresta (main). Sivuston oma domain tekee osoitteeksi
+  `niklasnordman.com/trenditutka/`. Sivu hakee `data/latest.json`:n suhteellisella polulla, ei tokeneita.
+  Repo on yhä yksityinen: käy sisältö ja historia läpi ja kysy ennen näkyvyyden vaihtoa.
+- Tyyli lukittu: Tactical Radar / Modern Cyber HUD, pohjana `drafts/hero.html`
+  (paletti, fontit Space Grotesk + Inter + JetBrains Mono, taustatutka, kulmamerkit, kortit).
+- Tekniikka: yksi staattinen HTML-sivu ilman buildia (ei Reactia eikä Tailwindia).
+- Kieli: englanti. EMERGING / GROWING / MAINSTREAM ovat paikkamerkkejä vaiheeseen 3 asti.
+
+## Vaihe 2 (toteutus): tila 2026-12-12
+- `index.html` valmis: oikea data, FI/US-vaihto (localStorage), 3 kärkikorttia + tiivis lista, New today
+  (baseline-tila), Wikipedian nousijat, lukemapaneeli, lataus-, virhe- ja tyhjätila.
+- Testattu paikallisesti: molemmat maat, 360 px, injektoitu vihamielinen data. `prefers-reduced-motion`
+  on CSS:ssä, mutta sitä ei ole ajettu selaimessa emuloituna.
+- Statuksen paikkamerkkisääntö (vain haut): `is_new` → uusi ≥500 GROWING, muuten EMERGING; vanha ≥500
+  MAINSTREAM, muuten GROWING; ei vertailukohtaa → ≥500 MAINSTREAM, ≥200 GROWING, muuten EMERGING.
+- Paikallinen esikatselu: `python -m http.server` repon juuressa.
+- Julkaisu: julkinen repo, GitHub Pages (main, juuri): https://niklasnordman.com/trenditutka/
+- Sivun tyylin lähde on nyt `index.html` (luonnos `drafts/` ei ole repossa).
 
 ## Myöhemmin (vaihe 3)
 - Pisteytys viikon datan jälkeen. Uutisten määrä kylläisyyssignaalina (`news` on jo datassa).
