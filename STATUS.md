@@ -25,7 +25,7 @@
 - Julkaisu: julkinen repo, GitHub Pages (main, juuri): https://niklasnordman.com/trenditutka/
 - Sivun tyylin lähde on nyt `index.html` (luonnos `drafts/` ei ole repossa).
 
-## Vaihe 3 (pisteytys): toteutettu 2026-12-12, commit odottaa kuittausta
+## Vaihe 3 (pisteytys): toteutettu ja pushattu 2026-12-12
 - `collect.py` kerää `news24` (Google News RSS, katto 100) ja `days7`; `index.html` laskee statuksen niistä.
   Säännöt ja tunnetut heikkoudet: `README.md`. 8 testiä läpi.
 - Koeajo väliaikaiseen kansioon: FI 5 EMERGING / 4 GROWING / 1 MAINSTREAM, US 3 / 5 / 2, ei virheitä.
