@@ -1,956 +1,1023 @@
 {
- "date": "2026-12-12",
- "fetched_at": "2026-12-12T08:09:23+00:00",
+ "date": "2026-12-13",
+ "fetched_at": "2026-12-13T21:30:34+00:00",
  "geos": {
   "FI": {
    "trends": [
     {
      "rank": 1,
-     "term": "airbus a350",
+     "term": "valioliiga",
      "traffic": "200+",
      "news": [
       {
-       "title": "How Much More Fuel Efficient Is The Airbus A350-900 Vs. The Boeing 777-200LR?",
-       "source": "Simple Flying",
-       "url": "https://simpleflying.com/how-much-more-fuel-efficient-airbus-a350-900-vs-boeing-777-200lr/"
+       "title": "Enää maaliero erottaa surkuhupaisan Manchester Unitedin jumbosijasta",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/valioliiga/a/da969980-3416-491e-b12c-71139381113a"
       },
       {
-       "title": "American Air Eyes First Airbus A350 Deal in Split Widebody Order",
-       "source": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-11/american-air-eyes-first-airbus-a350-deal-in-split-widebody-order"
+       "title": "ManU hävisi sarjajumbolle – yksi tilanne kertoi kaiken",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/valioliiga/art-2000012476860.html"
       },
       {
-       "title": "American weighs mixed Airbus and Boeing widebody order",
-       "source": "www.insideflyer.com",
-       "url": "https://www.insideflyer.com/posts/american-weighs-mixed-airbus-and-boeing-widebody-order/"
+       "title": "Jestas sentään, Manchester United! Turpaan jumbofinaalissa",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/jestas-sentaan-manchester-united-turpaan-jumbofinaalissa/9434824"
       }
      ],
-     "news24": 3,
-     "is_new": null,
+     "news24": 59,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "serbia",
-     "traffic": "200+",
+     "term": "vicky pruim",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Massive blast at Serbian explosives factory near Belgrade as residents urged to evacuate",
-       "source": "BBC",
-       "url": "https://www.bbc.com/news/live/cv5y1kekj08jt"
-      },
-      {
-       "title": "Powerful explosion rips through industrial area in Serbia",
-       "source": "Reuters",
-       "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"
-      },
-      {
-       "title": "Licensable picture: Explosion at an area housing a chemical industrial compound in Baric",
-       "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/explosion-at-an-area-housing-a-chemical-industrial-compound-in-baric/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjY2UEE4N1hYRw"
+       "title": "Vicky Pruim: Player Spotlight",
+       "source": "Darts Planet TV",
+       "url": "https://dartsplanet.tv/vicky-pruim/"
       }
      ],
-     "news24": 9,
-     "is_new": null,
+     "news24": 1,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "irtisanominen",
-     "traffic": "200+",
+     "term": "real madrid vs osasuna",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Oikeus kumosi Kaisa Lepolan irtisanomisen | Paikalliset",
-       "source": "Hämeen Sanomat",
-       "url": "https://www.hameensanomat.fi/paikalliset/10037327"
+       "title": "Real Madrid vs Osasuna: Spanish La Liga stats & head-to-head",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/football/live/c6y972n0812jt"
       },
       {
-       "title": "Valtion lastensuojeluyksiköiden entisen johtajan irtisanominen kumottiin hallinto-oikeudessa",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20262024"
+       "title": "+!+^Here's Reddit Soccer Ｓｔｒｅａｍｓ – Aston Villa vs Crystal Palace Totalsportek Soccer Ｓｔｒｅａｍｓ",
+       "source": "EverythingGP",
+       "url": "https://everythinggp.com/listing/heres-reddit-soccer-%EF%BD%93%EF%BD%94%EF%BD%92%EF%BD%85%EF%BD%81%EF%BD%8D%EF%BD%93-aston-villa-vs-crystal-palace-totalsportek-soccer-%EF%BD%93%EF%BD%94%EF%BD%92%EF%BD%85%EF%BD%81/?live.free="
       },
       {
-       "title": "Hallinto-oikeus kumosi valtion lastensuojeluyksiköiden johtajan irtisanomisen menettelyvirheen vuoksi",
-       "source": "Traders Union",
-       "url": "https://tradersunion.com/fi/news/regulators/show/4674055-administrative-court-overturns-dismissal-procedural-error/"
+       "title": "Vinícius and Bernardo Silva start against Osasuna, Diomande benched",
+       "source": "Tu Futbolero",
+       "url": "https://www.tufutbolero.com/en/news/vinicius-and-bernardo-silva-start-against-osasuna-diomande-4c3e18"
       }
      ],
-     "news24": 4,
-     "is_new": null,
+     "news24": 10,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "jussi halla-aho",
-     "traffic": "100+",
+     "term": "real madrid – osasuna",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "Halla-aho tutustui GTA VI:een – tällainen oli vastaanotto",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/politiikka/art-2000012474628.html"
+       "title": "Real Madrid - Osasuna en directo: gol de Bernardo | Última hora de LALIGA EA Sports en vivo hoy",
+       "source": "MARCA",
+       "url": "https://www.marca.com/futbol/laliga-ea-sports/r-madrid-osasuna/2026/12/13/01_0101_20261213_186_450-directo.html"
       },
       {
-       "title": "Vallan huipulla poikkeustilanne, kun puhemies, pääministeri ja pääsihteeri ovat oikeudellisen arvioinnin kohteena",
-       "source": "Kaleva",
-       "url": "https://www.kaleva.fi/vallan-huipulla-poikkeustilanne-kun-puhemies-paami/13774126"
+       "title": "Real Madrid - Osasuna hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
+       "source": "Diario AS",
+       "url": "https://as.com/futbol/primera/real-madrid-osasuna-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/"
+      },
+      {
+       "title": "El último asalto rojillo en el Bernabéu",
+       "source": "Noticias de Navarra",
+       "url": "https://www.noticiasdenavarra.com/osasuna/2026/12/13/ultimo-asalto-rojillo-bernabeu-11852840.html"
       }
      ],
-     "news24": 4,
-     "is_new": null,
+     "news24": 9,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "politiikka",
-     "traffic": "2000+",
+     "term": "pinja sanaksenaho",
+     "traffic": "500+",
      "news": [
       {
-       "title": "”Läpeensä mautonta” – kokoomus loukkaantui Tytti Tuppuraiselle",
+       "title": "Tätä mieltä katsojat ovat Selviytyjät Suomen voittajasta – ”Selkeästi”",
        "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/politiikka/art-2000012473093.html"
+       "url": "https://www.is.fi/tv-ja-elokuvat/art-2000012476884.html"
       },
       {
-       "title": "Kokoomuksesta hämmästellään Tytti Tuppuraisen haastattelua: \"Surullinen tapa tehdä politiikkaa\"",
-       "source": "Verkkouutiset",
-       "url": "https://www.verkkouutiset.fi/a/kokoomuksesta-hammastellaan-tytti-tuppuraisen-haastattelua-surullinen-tapa-tehda-politiikkaa/"
+       "title": "Hän voitti Selviytyjät Suomi -ohjelman",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/tv-ja-leffat/a/4e9d12d7-22a0-45e1-b36a-198baaa8acc0"
       },
       {
-       "title": "\"Pääministerin kohtalo suomalaisessa poliittisessa järjestelmässä on kova\" | Jälkiviisaat",
-       "source": "Yle Arenan",
-       "url": "https://arenan.yle.fi/1-78928530"
+       "title": "Selviytyjät Suomi: Katsojilla tiukka mielipide voittajasta",
+       "source": "Seiska.fi",
+       "url": "https://www.seiska.fi/katso/selviytyjat-suomi-katsojilla-tiukka-mielipide-voittajasta/2349206"
       }
      ],
-     "news24": 100,
-     "is_new": null,
+     "news24": 8,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "reetta hurske",
-     "traffic": "200+",
+     "term": "palace vs man utd",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "Pika-aituri Reetta Hurske ja koripalloilija Topias Palmi ovat pitäneet yhtä pitkään – suhde alkoi sokkotreffeiltä | Teemat",
-       "source": "Etelä-Suomen Sanomat",
-       "url": "https://www.ess.fi/teemat/10037552"
+       "title": "Crystal Palace 2-1 Man Utd: Eagles win battle between bottom two clubs",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/football/live/cj5y1rqxl027t"
       },
       {
-       "title": "Bomban hotellinjohtaja vaihtuu",
-       "source": "Ylä-Karjala",
-       "url": "https://www.ylakarjala.fi/paikalliset/10034639"
+       "title": "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score",
+       "source": "Sky Sports",
+       "url": "https://www.skysports.com/football/live-blog/13610618/crystal-palace-vs-manchester-united-live-premier-league-match-updates-news-and-score"
       },
       {
-       "title": "Lukijalta | Lahti voisi Ruolassa näyttää tietä koko maan ostareiden päivittämiselle",
-       "source": "Etelä-Suomen Sanomat",
-       "url": "https://www.ess.fi/paakirjoitus-mielipide/10032463"
+       "title": "Pochettino explains Cunha and De Ligt absences",
+       "source": "Manchester United Website",
+       "url": "https://www.manutd.com/en/news/pochettino-explains-cunha-and-de-ligt-absences-against-palace"
       }
      ],
-     "news24": 6,
-     "is_new": null,
+     "news24": 3,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 7,
-     "term": "kaleva",
-     "traffic": "200+",
+     "term": "olli hokkanen",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Pariskunta osti tunturimökin Isolta-Syötteeltä kalusteineen päivineen",
-       "source": "Kaleva",
-       "url": "https://www.kaleva.fi/galleriat/pariskunta-osti-tunturimokin-isolta-syotteelta-kal/13802289"
+       "title": "Olli Hokkanen nousi koko kansan Kola-Olliksi, sai rikostuomion ja katosi julkisuudesta – näin hänellä menee nyt",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/viihde/art-2000012440161.html"
       },
       {
-       "title": "Poliisi takavarikoi huumeita Oulun vankilasta",
-       "source": "Kaleva",
-       "url": "https://www.kaleva.fi/poliisi-takavarikoi-huumeita-oulun-vankilasta/13804244"
-      },
-      {
-       "title": "Long covid vei iiläisen Marja Paanasen tyttären sporttimimmistä vuodepotilaaksi",
-       "source": "Kaleva",
-       "url": "https://www.kaleva.fi/long-covid-vei-iilaisen-marja-paanasen-tyttaren-sp/13752818"
+       "title": "IS: Kola-Olli Hokkaselta rajuja väitteitä rikostuomiostaan: ”Oikeusmurha”",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/viihdeuutiset/a/6ed44026-3830-42a5-957a-c2fc98e1b2c9"
       }
      ],
-     "news24": 44,
-     "is_new": null,
+     "news24": 5,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 8,
-     "term": "sebastian aho",
+     "term": "ilta",
      "traffic": "1000+",
      "news": [
       {
-       "title": "Sebastian Ahon temppu häikäisee NHL:ssä – antoi 19-vuotiaalle sensaatiopakille tylyn oppitunnin",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/nhl/art-2000012474982.html"
-      },
-      {
-       "title": "Sebastian Aho jätti Jari Kurrin maaliennätyksen taakseen – Carolinan tutkapari kiusasi 19-vuotiasta huippupakkia",
+       "title": "Tommy Karf kertoo Ylelle, minkälaista perheen arki oli pakomatkalla",
        "source": "Yle",
-       "url": "https://yle.fi/a/74-20262044"
+       "url": "https://yle.fi/a/74-20261789"
       },
       {
-       "title": "Aho laukoo ratkaisumaalin jatkoajalla",
-       "source": "NHL.com",
-       "url": "https://www.nhl.com/fi/video/nyi-car-aho-scores-goal-against-semyon-varlamov-6409599439112"
+       "title": "MTV: Nyt puhuu Karfin perheen tytär Edith, 18 – paljastaa olinpaikkansa",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/kotimaa/art-2000012475996.html"
+      },
+      {
+       "title": "MTV: Nyt puhuu Karfien vanhin lapsi Edith",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/kotimaa/a/4f3576d8-e936-4c21-9dda-2ff60c4a89c7"
       }
      ],
-     "news24": 17,
-     "is_new": null,
+     "news24": 21,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 9,
-     "term": "polttoaine",
-     "traffic": "200+",
+     "term": "johan-olav botn",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "Juuso ei ollut uskoa silmiään, kun näki polttoaineen hinnat Nesteen kylmäasemalla",
+       "title": "Norjan hiihtotähdet saavat vauvan",
        "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/autouutiset/a/c0660747-be93-4938-8d1c-53ec41878e3f"
+       "url": "https://www.iltalehti.fi/talviurheilu/a/fe93e58a-6156-4f89-9f24-47196a24ad81"
       },
       {
-       "title": "Ruotsissa valtava bensaryntäys – Pahin pelko toteutui",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/ulkomaat/a/b8e5d10f-020b-46c0-b094-a9cb677cf7f1"
+       "title": "Uldal Surprises, Speeds Away to Le Grand Bornand Mass Start Victory",
+       "source": "International Biathlon Union",
+       "url": "https://www.biathlonworld.com/news/uldal-wins-le-grand-bornand-mens-mass-start-26/2XK3aAPx52hmdpGNNuIBiT"
       },
       {
-       "title": "Ruotsissa hätähuuto bensapulasta – Asiantuntija: Näin käy Suomen",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/autouutiset/a/80ef9ff9-ab8c-4678-9d03-d8b3ecef52b4"
+       "title": "Uldal leads Norwegian one-two in Le Grand Bornand Mass Start",
+       "source": "ProXCskiing",
+       "url": "https://www.proxcskiing.com/biathlon/uldal-leads-norwegian-one-two-in-the-le-grand-bornand-mass-start/"
       }
      ],
      "news24": 4,
-     "is_new": null,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "sää",
-     "traffic": "10000+",
+     "term": "deen castronovo",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "Ensin lumikaaos, sitten täyskäännös – näin käy joululumille",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/kotimaa/art-2000012474827.html"
+       "title": "Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium",
+       "source": "KTAR News 92.3 FM",
+       "url": "https://ktar.com/arizona-news/journey-drummer-deen-castronovo-dies"
       },
       {
-       "title": "Yksittäisiä vuoroja peruttu joukkoliikenteessä pääkaupunkiseudulla",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20261834/64-3-315851"
+       "title": "Journey Drummer Deen Castronovo Dead at 62",
+       "source": "TMZ",
+       "url": "https://www.tmz.com/2026/12/13/deen-castronovo-dead/"
       },
       {
-       "title": "Ole tarkkana liikenteessä tänään – Tämän takia",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/saauutiset/a/f698ff97-9b06-42bd-a4f9-855b0557b790"
+       "title": "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/travis-barker-sammy-hagar-jason-203449315.html"
       }
      ],
-     "news24": 28,
-     "is_new": null,
+     "news24": 5,
+     "is_new": true,
      "days7": 1
     }
    ],
    "wiki": [
     {
      "rank": 1,
-     "title": "Ossi Ketola",
+     "title": "Eila Pienimäki",
      "project": "fi.wikipedia",
-     "views": 8100,
-     "is_new": null
+     "views": 7100,
+     "is_new": true
     },
     {
      "rank": 2,
-     "title": "The Game Awards 2026",
-     "project": "en.wikipedia",
-     "views": 4500,
-     "is_new": null
+     "title": "Ossi Ketola",
+     "project": "fi.wikipedia",
+     "views": 6200,
+     "is_new": false
     },
     {
      "rank": 3,
-     "title": "Niskavuori taistelee",
+     "title": "Irina (laulaja)",
      "project": "fi.wikipedia",
-     "views": 4300,
-     "is_new": null
+     "views": 3900,
+     "is_new": true
     },
     {
      "rank": 4,
-     "title": "Gadi Eisenkot",
+     "title": "Elina Valtonen",
      "project": "fi.wikipedia",
-     "views": 3500,
-     "is_new": null
+     "views": 3300,
+     "is_new": true
     },
     {
      "rank": 5,
-     "title": "Niki Helenius",
+     "title": "Salibandyn maailmanmestaruuskilpailut",
      "project": "fi.wikipedia",
-     "views": 1900,
-     "is_new": null
+     "views": 2800,
+     "is_new": true
     },
     {
      "rank": 6,
-     "title": "Don McLean",
+     "title": "Paula Koivuniemi",
      "project": "fi.wikipedia",
-     "views": 1800,
-     "is_new": null
+     "views": 2500,
+     "is_new": true
     },
     {
      "rank": 7,
-     "title": "Sture Bergwall",
-     "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": null
+     "title": "Anthony Joshua",
+     "project": "en.wikipedia",
+     "views": 2500,
+     "is_new": true
     },
     {
      "rank": 8,
-     "title": "JonBenét Ramsey",
+     "title": "Tuure Boelius",
      "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": null
+     "views": 2400,
+     "is_new": true
     },
     {
      "rank": 9,
-     "title": "Punch (monkey)",
-     "project": "en.wikipedia",
-     "views": 1500,
-     "is_new": null
+     "title": "Serbia",
+     "project": "fi.wikipedia",
+     "views": 2400,
+     "is_new": true
     },
     {
      "rank": 10,
-     "title": "Matti Leino (näyttelijä)",
+     "title": "Evelina (laulaja)",
      "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": null
+     "views": 2200,
+     "is_new": true
     },
     {
      "rank": 11,
-     "title": "Pähkinäsaaren rauha",
+     "title": "Sonja Leinamo",
      "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": null
+     "views": 2000,
+     "is_new": true
     },
     {
      "rank": 12,
-     "title": "Turun isku 2017",
+     "title": "Juuso Kallio",
      "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": null
+     "views": 1800,
+     "is_new": true
     },
     {
      "rank": 13,
-     "title": "Manni L. Perez",
+     "title": "JonBenét Ramsey",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": false
+    },
+    {
+     "rank": 14,
+     "title": "Sikke Sumari",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Roger Moore",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 16,
+     "title": "Ville Eerikkilä",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "Tyson Fury",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 18,
+     "title": "Sanna Saarijärvi",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Hanna Sumari",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Namibia",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "Martin Bakole",
      "project": "en.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Aleksi Mäkelä",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Veeti Ruotsalainen",
+     "project": "fi.wikipedia",
      "views": 1200,
-     "is_new": null
+     "is_new": true
+    },
+    {
+     "rank": 24,
+     "title": "Pasi Välimäki",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
     }
    ],
-   "wiki_date": "2026-12-11"
+   "wiki_date": "2026-12-12"
   },
   "US": {
    "trends": [
     {
      "rank": 1,
-     "term": "real",
-     "traffic": "100+",
+     "term": "pistons vs pacers",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Arsenal 2-4 Real Madrid: Kylian Mbappé downs Gunners with thrilling performance - as it happened",
-       "source": "ESPN",
-       "url": "https://www.espn.com/football/story/_/id/50732730/arsenal-real-madrid-live-champions-league-updates"
+       "title": "Pacers vs Pistons Game Preview - Sunday, December 13",
+       "source": "NBA.com",
+       "url": "https://pacers.com/news/preview-pacers-pistons-261213"
       },
       {
-       "title": "⏪ Real Madrid thrash Arsenal; Liverpool collapse; Dortmund win late & more",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/soccer/articles/como-real-betis-shakhtar-face-172800406.html"
+       "title": "Detroit Pistons @ Indiana Pacers Odds",
+       "source": "FanDuel Sportsbook",
+       "url": "https://sportsbook.fanduel.com/basketball/nba/detroit-pistons-@-indiana-pacers-36432290"
       },
       {
-       "title": "Europe knows Real Madrid’s back",
-       "source": "Diario AS",
-       "url": "https://en.as.com/soccer/europe-knows-real-madrids-back-f202612-n/"
+       "title": "Pacers injury report brings concern with Tyrese Haliburton for game vs Pistons",
+       "source": "IndyStar",
+       "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/12/tyrese-haliburton-injury-update-indiana-pacers-vs-detroit-pistons-cade-cunningham-out-jalen-duren/93211256007/"
       }
      ],
-     "news24": 100,
-     "is_new": null,
+     "news24": 33,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "andrew garfield",
-     "traffic": "100+",
+     "term": "joe burrow",
+     "traffic": "5000+",
      "news": [
       {
-       "title": "Andrew Garfield thinks OpenAI CEO Sam Altman response to ‘Artificial’ is ‘none of my business’",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/movies/articles/andrew-garfield-thinks-openai-ceo-171500805.html"
+       "title": "Karlaftis recovers Burrow's fumble after football slips out of QB's hand in backfield",
+       "source": "NFL.com",
+       "url": "https://www.nfl.com/videos/karlaftis-recovers-burrow-s-fumble-after-football-slips-out-of-qb-s-hand-in-backfield"
       },
       {
-       "title": "Andrew Garfield Refuses to Call OpenAI CEO Sam Altman a ‘Villain’ After Playing Him in New Movie (Exclusive)",
-       "source": "People.com",
-       "url": "https://people.com/andrew-garfield-refuses-to-call-openai-sam-altman-a-villain-exclusive-12367477"
+       "title": "Tom Brady says Joe Burrow fumble caused '100 percent (by) rain'",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nfl/articles/tom-brady-says-joe-burrow-191159769.html"
       },
       {
-       "title": "Jesse Eisenberg gives his potential AI replacement a bad dialogue review",
-       "source": "Digg",
-       "url": "https://digg.com/entertainment/jwz5g1wv"
+       "title": "'He's Gonna Try To Kill You' - Bengals Safety Highlights How Joe Burrow Attacks Secondaries",
+       "source": "Sports Illustrated",
+       "url": "https://www.si.com/nfl/bengals/onsi/he-s-gonna-try-to-kill-you-bengals-safety-highlights-how-joe-burrow-attacks-secondaries-01m8td8a1ftk"
       }
      ],
-     "news24": 25,
-     "is_new": null,
+     "news24": 100,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "covid symptoms 2026",
-     "traffic": "200+",
+     "term": "nfl standings eagles",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "‘Razor-Blade’ Sore Throat Cases Spike as Perijove COVID Variant Spreads, Experts Warn",
-       "source": "People.com",
-       "url": "https://people.com/razor-blade-sore-throat-cases-spike-as-perijove-variant-spreads-experts-warn-12367224"
+       "title": "There are so many bad things happening to Eagles in disaster 1st half vs. Colts",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nfl/articles/many-bad-things-happening-eagles-205019962.html"
       },
       {
-       "title": "What to know about the new fast-spreading COVID variant ‘Perijove’ — and how to stay safe during the holidays",
-       "source": "The Boston Globe",
-       "url": "https://www.bostonglobe.com/2026/12/10/metro/covid-perijove-what-to-know/"
+       "title": "Eagles' Jalen Carter: Returns to fourth quarter",
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/fantasy/football/news/eagles-jalen-carter-returns-to-fourth-quarter/"
       },
       {
-       "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
-       "source": "NewYork-Presbyterian",
-       "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21"
+       "title": "Injuries stack up for the Eagles defense in the first half against the Colts",
+       "source": "Bleeding Green Nation",
+       "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193517/injuries-stack-up-for-the-eagles-defense-in-the-first-half-against-the-colts"
       }
      ],
      "news24": 0,
-     "is_new": null,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "mavericks vs spurs",
-     "traffic": "500+",
+     "term": "bucs",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Spurs 109-91 Grizzlies (Dec 8, 2026) Final Score",
-       "source": "ESPN",
-       "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies"
+       "title": "Bucs' social media team freaks out players with one simple question: 'This is a f—ing set up'",
+       "source": "Fox News",
+       "url": "https://www.foxnews.com/outkick-sports/bucs-social-media-freaks-players-simple-question-f-ing-set-up"
       },
       {
-       "title": "2026 NCAA Women's Volleyball Tournament Bracket",
-       "source": "ESPN",
-       "url": "http://www.espn.com/womens-college-volleyball/playoff-bracket"
+       "title": "What Buccaneers Need To Do To Win NFC South Division Over Panthers",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nfl/articles/buccaneers-win-nfc-south-division-193322659.html"
       },
       {
-       "title": "South Dakota vs. Tarleton State (Dec 12, 2026) Live Score",
-       "source": "ESPN",
-       "url": "https://www.espn.com/college-football/game/_/gameId/401934113/south-dakota-tarleton-st"
+       "title": "5 moments that could come back to haunt the Bucs",
+       "source": "Tampa Bay Times",
+       "url": "https://www.tampabay.com/viewpoints/2026/12/08/tampa-bay-bucs-mnf-panthers-jalon-daniels-mike-evans/"
       }
      ],
-     "news24": 0,
-     "is_new": null,
+     "news24": 100,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "nasa artemis",
-     "traffic": "100+",
+     "term": "adonai mitchell",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-       "source": "NASA (.gov)",
-       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
+       "title": "Fantasy Football Usage Report: Pat Bryant’s breakout provides much-needed lift for Broncos",
+       "source": "NBC Sports",
+       "url": "https://www.nbcsports.com/fantasy/football/news/fantasy-football-usage-report-pat-bryants-breakout-provides-much-needed-lift-for-broncos"
       },
       {
-       "title": "Artemis III mission set to pave way for moon landing",
-       "source": "Fox News",
-       "url": "https://www.foxnews.com/video/6409469595112"
+       "title": "Week 14 Fantasy Football Start ‘Em, Sit ‘Em: Pat Bryant vs. Adonai Mitchell",
+       "source": "Sports Illustrated",
+       "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/week-14-fantasy-football-start-em-sit-em-pat-bryant-vs-adonai-mitchell"
       },
       {
-       "title": "NASA leaders outline next steps in Alabama for Artemis III: ‘We’re doing this now’",
-       "source": "AL.com",
-       "url": "https://www.al.com/news/2026/12/nasa-leaders-outline-next-steps-in-alabama-for-artemis-iii-were-doing-this-now.html"
+       "title": "Why Broncos WR Pat Bryant’s career-best day vs. Dolphins was easy to see coming",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/athletic/7848695/2026/12/09/pat-bryant-broncos-receiver-breakout/"
       }
      ],
-     "news24": 8,
-     "is_new": null,
+     "news24": 21,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "india",
-     "traffic": "100+",
+     "term": "playoff picture",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
-       "source": "The New York Times",
-       "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+       "title": "NFL Week 14 playoff picture: Clinching scenarios, standings",
+       "source": "ESPN",
+       "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14"
       },
       {
-       "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
-       "source": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on"
+       "title": "Playoff-clinching scenarios for Week 14 of 2026 NFL season",
+       "source": "NFL.com",
+       "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season"
       },
       {
-       "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-       "source": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+       "source": "NBC Sports",
+       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
       }
      ],
-     "news24": 100,
-     "is_new": null,
+     "news24": 39,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 7,
-     "term": "vinícius júnior",
-     "traffic": "100+",
+     "term": "afc standings",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Transfer Rumors: Arsenal Ready Shock Vinicius Jr Offer; Haaland’s Barcelona Blow",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/soccer/transfer-rumors-arsenal-shock-vinicius-jr-offer-haaland-barcelona-blow"
+       "title": "NFL Playoff Picture 2026-27, Standings, Bracket Scenarios After Patriots' Loss vs. Vikings",
+       "source": "Bleacher Report",
+       "url": "https://bleacherreport.com/articles/25543885-nfl-playoff-picture-2026-27-standings-bracket-scenarios-after-patriots-loss-vs-vikings"
       },
       {
-       "title": "ESPN ScoutCenter: Who's the left winger Arsenal need instead of Vinícius Júnior?",
-       "source": "ESPN",
-       "url": "https://www.espn.com/football/story/_/id/50713708/scoutcenter-arsenal-left-winger-transfer-options-vini-jr"
-      },
-      {
-       "title": "Gossip: Arsenal no longer considering move for Vinicius",
+       "title": "Aaron Rodgers Could Make NFL Return With AFC Contender After QB Injury News",
        "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/soccer/articles/gossip-arsenal-no-longer-considering-071634855.html"
+       "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-could-nfl-return-195724494.html"
+      },
+      {
+       "title": "Minnesota Vikings vs. New England Patriots Live Score and Stats - December 10, 2026 Gametracker",
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261210_MIN@NE/"
       }
      ],
-     "news24": 39,
-     "is_new": null,
+     "news24": 9,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 8,
-     "term": "claudia sheinbaum",
-     "traffic": "100+",
+     "term": "ethan burke",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Inicia arribo de empresarios para reunirse con la presidenta Claudia Sheinbaum",
-       "source": "La Jornada",
-       "url": "https://www.jornada.com.mx/noticia/2026/12/10/economia/inicia-arribo-de-empresarios-para-reunirse-con-la-presidenta-claudia-sheinbaum"
+       "title": "News & Notes: Trey Hendrickson’s Impact ‘Transcends the Numbers’",
+       "source": "Baltimore Ravens",
+       "url": "https://www.baltimoreravens.com/news/trey-hendrickson-transcends-numbers-harland-bower-strongly-backs-zion-young-ethan-burke-blossoming-jakobi-lane-shrinking-targets-todd-bowles-blitz-chaos"
       },
       {
-       "title": "Empresarios del CMN acuerdan coordinación con Sheinbaum",
-       "source": "Yahoo Finanzas",
-       "url": "https://es-us.finanzas.yahoo.com/noticias/empresarios-cmn-acuerdan-coordinaci%C3%B3n-sheinbaum-192716703.html"
+       "title": "How Trey Hendrickson is helping Ethan Burke and Zion Young develop",
+       "source": "Ravens Wire",
+       "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/11/ravens-ethan-burke-zion-young-trey-hendrickson-development/93182133007/"
       },
       {
-       "title": "A la cúpula empresarial del país, 2027 le parece “muy prometedor”",
-       "source": "La Jornada Zacatecas",
-       "url": "https://ljz.mx/11/12/2026/a-la-cupula-empresarial-del-pais-2027-le-parece-muy-prometedor/"
+       "title": "Do the Ravens Need More From Trey Hendrickson?",
+       "source": "Audacy",
+       "url": "https://www.audacy.com/1057thefan/video/do-the-ravens-need-more-from-trey-hendrickson-xc4htwm"
       }
      ],
-     "news24": 23,
-     "is_new": null,
+     "news24": 10,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 9,
-     "term": "walmart stock",
-     "traffic": "200+",
+     "term": "ladd mcconkey",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Here's Why DoorDash, Inc. (DASH) is a Strong Growth Stock",
-       "source": "Nasdaq",
-       "url": "https://www.nasdaq.com/articles/heres-why-doordash-inc-dash-strong-growth-stock"
+       "title": "Fantasy football Week 14 WR preview: Ladd McConkey could be the missing piece to a championship run",
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-14-wr-preview/"
       },
       {
-       "title": "Walmart (WMT) Just Gave Investors Something To Think About",
-       "source": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html"
+       "title": "Making life hard for Ladd McConkey is task No. 1 for Raiders' defense in Week 14",
+       "source": "Just Blog Baby",
+       "url": "https://justblogbaby.com/making-life-hard-for-ladd-mcconkey-is-task-no-1-for-raiders-defense-in-week-14"
       },
       {
-       "title": "Walmart (WMT) Stock Looks Reasonable On Fresh Automation Expansion News",
-       "source": "Simply Wall St",
-       "url": "https://simplywall.st/stocks/us/consumer-retailing/nasdaq-wmt/walmart/news/walmart-wmt-stock-looks-reasonable-on-fresh-automation-expan"
+       "title": "Ladd McConkey Player Props Week 14: Anytime TD Props and Odds vs. the Raiders",
+       "source": "Bleacher Nation",
+       "url": "https://www.bleachernation.com/picks/2026/12/11/ladd-mcconkey-player-props-week-14-anytime-td-props-and-odds-vs-the-raiders/"
       }
      ],
-     "news24": 7,
-     "is_new": null,
+     "news24": 21,
+     "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "baltimore weather",
-     "traffic": "100+",
+     "term": "detención",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Sunshine and lighter winds on Saturday in Maryland",
-       "source": "WBAL-TV",
-       "url": "https://www.wbaltv.com/article/baltimore-weather-friday-december-11-2026-showers-gusty-winds/74670741"
+       "title": "\"Estamos secuestrados\": el llamado de auxilio de los inmigrantes detenidos en Krome",
+       "source": "Univision",
+       "url": "https://www.univision.com/noticias/inmigracion/estamos-secuestrados-el-llamado-de-auxilio-de-los-inmigrantes-detenidos-en-krome"
       },
       {
-       "title": "Rain chances before and after the weekend in Baltimore",
-       "source": "WBFF",
-       "url": "https://foxbaltimore.com/news/local/rain-chances-before-and-after-the-weekend-in-baltimore"
+       "title": "Inmigrantes cubanos detenidos en Miami acusan detenciones irregulares",
+       "source": "Telemundo",
+       "url": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/inmigracion/video/inmigrantes-cubanos-detenidos-en-miami-acusan-detenciones-irregulares-tmvo13253851"
       },
       {
-       "title": "Maryland faces heavy rain, possible thunderstorms before temps plunge into the 20s",
-       "source": "The Baltimore Banner",
-       "url": "https://www.thebanner.com/community/climate-environment/weather/maryland-rain-forecast-possible-thunderstorms-temps-plunge-GISLVXOHKBBVXOVGTM3CTMEF2Q/"
+       "title": "“S.O.S”: Video muestra protesta en el centro de detención Krome",
+       "source": "Telemundo Miami (51)",
+       "url": "https://www.telemundo51.com/noticias/local/s-o-s-video-muestra-protesta-en-el-centro-de-detencion-krome/2859739/"
       }
      ],
-     "news24": 5,
-     "is_new": null,
+     "news24": 3,
+     "is_new": true,
      "days7": 1
     }
    ],
    "wiki": [
     {
      "rank": 1,
-     "title": "Don McLean",
+     "title": "Tyson Fury",
      "project": "en.wikipedia",
-     "views": 194600,
-     "is_new": null
+     "views": 144600,
+     "is_new": false
     },
     {
      "rank": 2,
-     "title": "The Game Awards 2026",
+     "title": "Anthony Joshua",
      "project": "en.wikipedia",
-     "views": 158000,
-     "is_new": null
+     "views": 138200,
+     "is_new": false
     },
     {
      "rank": 3,
-     "title": "Gadi Eisenkot",
+     "title": "Killing of JonBenét Ramsey",
      "project": "en.wikipedia",
-     "views": 146800,
-     "is_new": null
+     "views": 101900,
+     "is_new": false
     },
     {
      "rank": 4,
-     "title": "Jake Dickert",
+     "title": "Wrestlepalooza (2026)",
      "project": "en.wikipedia",
-     "views": 124700,
-     "is_new": null
+     "views": 77300,
+     "is_new": true
     },
     {
      "rank": 5,
-     "title": "Benjamin Netanyahu",
+     "title": "Killing of Jacky Jie Cai Liang",
      "project": "en.wikipedia",
-     "views": 92000,
-     "is_new": null
+     "views": 76600,
+     "is_new": false
     },
     {
      "rank": 6,
-     "title": "Jeff Bezos",
+     "title": "Deontay Wilder",
      "project": "en.wikipedia",
-     "views": 80700,
-     "is_new": null
+     "views": 75800,
+     "is_new": true
     },
     {
      "rank": 7,
-     "title": "Killing of JonBenét Ramsey",
+     "title": "Oleksandr Usyk",
      "project": "en.wikipedia",
-     "views": 80600,
-     "is_new": null
+     "views": 63100,
+     "is_new": true
     },
     {
      "rank": 8,
-     "title": "Punch (monkey)",
+     "title": "Deaths in 2026",
      "project": "en.wikipedia",
-     "views": 71900,
-     "is_new": null
+     "views": 61500,
+     "is_new": false
     },
     {
      "rank": 9,
-     "title": "Killing of Jacky Jie Cai Liang",
+     "title": "Jeff Bezos",
      "project": "en.wikipedia",
-     "views": 71900,
-     "is_new": null
+     "views": 61000,
+     "is_new": false
     },
     {
      "rank": 10,
-     "title": "Deaths in 2026",
+     "title": "Martin Bakole",
      "project": "en.wikipedia",
-     "views": 70800,
-     "is_new": null
+     "views": 56900,
+     "is_new": true
     },
     {
      "rank": 11,
-     "title": "Zaire Wade",
+     "title": "Don McLean",
      "project": "en.wikipedia",
-     "views": 60000,
-     "is_new": null
+     "views": 54400,
+     "is_new": false
     },
     {
      "rank": 12,
-     "title": "Manni L. Perez",
+     "title": "Army–Navy Game",
      "project": "en.wikipedia",
-     "views": 59100,
-     "is_new": null
+     "views": 54000,
+     "is_new": true
     },
     {
      "rank": 13,
-     "title": "Dwyane Wade",
+     "title": "Microdata (HTML)",
      "project": "en.wikipedia",
-     "views": 52200,
-     "is_new": null
+     "views": 52600,
+     "is_new": false
     },
     {
      "rank": 14,
-     "title": "Tommy DeVito (American football)",
+     "title": "JSON-LD",
      "project": "en.wikipedia",
-     "views": 51400,
-     "is_new": null
+     "views": 49400,
+     "is_new": false
     },
     {
      "rank": 15,
-     "title": "Avengers: Doomsday",
+     "title": "RDFa",
      "project": "en.wikipedia",
-     "views": 47300,
-     "is_new": null
+     "views": 47900,
+     "is_new": false
     },
     {
      "rank": 16,
-     "title": "Grand Theft Auto VI",
+     "title": "2026 Milwaukee Islamic Dawa Center shooting",
      "project": "en.wikipedia",
-     "views": 43700,
-     "is_new": null
+     "views": 45500,
+     "is_new": true
     },
     {
      "rank": 17,
-     "title": "Kelsey Grammer",
+     "title": "Avengers: Doomsday",
      "project": "en.wikipedia",
-     "views": 42200,
-     "is_new": null
+     "views": 44200,
+     "is_new": false
     },
     {
      "rank": 18,
-     "title": "American Pie (song)",
+     "title": "John Bennett Ramsey",
      "project": "en.wikipedia",
-     "views": 40600,
-     "is_new": null
+     "views": 44100,
+     "is_new": false
     },
     {
      "rank": 19,
-     "title": "The Game Awards",
+     "title": "Gadi Eisenkot",
      "project": "en.wikipedia",
-     "views": 38300,
-     "is_new": null
+     "views": 40100,
+     "is_new": false
     },
     {
      "rank": 20,
-     "title": "Nicky Hilton",
+     "title": "Patsy Ramsey",
      "project": "en.wikipedia",
-     "views": 35200,
-     "is_new": null
+     "views": 39900,
+     "is_new": false
     },
     {
      "rank": 21,
-     "title": "Meredith Baxter",
+     "title": "Jake Dickert",
      "project": "en.wikipedia",
-     "views": 34900,
-     "is_new": null
+     "views": 39600,
+     "is_new": false
     },
     {
      "rank": 22,
-     "title": "Werwulf",
+     "title": "NBA Cup",
      "project": "en.wikipedia",
-     "views": 34200,
-     "is_new": null
+     "views": 32700,
+     "is_new": true
     },
     {
      "rank": 23,
-     "title": "JSON-LD",
+     "title": "Jake Lang",
      "project": "en.wikipedia",
-     "views": 33000,
-     "is_new": null
+     "views": 32100,
+     "is_new": true
     },
     {
      "rank": 24,
-     "title": "John Bennett Ramsey",
+     "title": "Tammy Duckworth",
      "project": "en.wikipedia",
-     "views": 33000,
-     "is_new": null
+     "views": 31000,
+     "is_new": true
     },
     {
      "rank": 25,
-     "title": "Goldie Hawn",
+     "title": "Dan Meuser",
      "project": "en.wikipedia",
-     "views": 32900,
-     "is_new": null
+     "views": 30700,
+     "is_new": false
     },
     {
      "rank": 26,
-     "title": "Microdata (HTML)",
+     "title": "Justin Timberlake",
      "project": "en.wikipedia",
-     "views": 32500,
-     "is_new": null
+     "views": 29600,
+     "is_new": false
     },
     {
      "rank": 27,
-     "title": "RDFa",
+     "title": "Ansel Adams",
      "project": "en.wikipedia",
-     "views": 32400,
-     "is_new": null
+     "views": 29200,
+     "is_new": true
     },
     {
      "rank": 28,
-     "title": "Patsy Ramsey",
+     "title": "Brian Kelly (American football coach)",
      "project": "en.wikipedia",
-     "views": 31700,
-     "is_new": null
+     "views": 28600,
+     "is_new": true
     },
     {
      "rank": 29,
-     "title": "Kirk Cousins",
+     "title": "Manni L. Perez",
      "project": "en.wikipedia",
-     "views": 30100,
-     "is_new": null
+     "views": 27700,
+     "is_new": false
     },
     {
      "rank": 30,
-     "title": "Dylan Rourke",
+     "title": "Cameron Diaz",
      "project": "en.wikipedia",
-     "views": 28200,
-     "is_new": null
+     "views": 27700,
+     "is_new": false
     },
     {
      "rank": 31,
-     "title": "Tyson Fury",
+     "title": "Benjamin Netanyahu",
      "project": "en.wikipedia",
-     "views": 28100,
-     "is_new": null
+     "views": 27500,
+     "is_new": false
     },
     {
      "rank": 32,
-     "title": "Dario Amodei",
+     "title": "Al Leong",
      "project": "en.wikipedia",
-     "views": 27800,
-     "is_new": null
+     "views": 27300,
+     "is_new": true
     },
     {
      "rank": 33,
-     "title": "Alexandria Ocasio-Cortez",
+     "title": "Punch (monkey)",
      "project": "en.wikipedia",
-     "views": 27200,
-     "is_new": null
+     "views": 24800,
+     "is_new": false
     },
     {
      "rank": 34,
-     "title": "Yashar (political party)",
+     "title": "Jeff Monken",
      "project": "en.wikipedia",
-     "views": 26900,
-     "is_new": null
+     "views": 24700,
+     "is_new": true
     },
     {
      "rank": 35,
-     "title": "BioShock",
+     "title": "Kelsey Grammer",
      "project": "en.wikipedia",
-     "views": 26800,
-     "is_new": null
+     "views": 23800,
+     "is_new": false
     },
     {
      "rank": 36,
-     "title": "I, Robot (film)",
+     "title": "The Game Awards 2026",
      "project": "en.wikipedia",
-     "views": 26300,
-     "is_new": null
+     "views": 23700,
+     "is_new": false
     },
     {
      "rank": 37,
-     "title": "Sarah Chihaya",
+     "title": "Daniel Dubois",
      "project": "en.wikipedia",
-     "views": 26100,
-     "is_new": null
+     "views": 23200,
+     "is_new": true
     },
     {
      "rank": 38,
-     "title": "James Rothschild",
+     "title": "Grand Theft Auto VI",
      "project": "en.wikipedia",
-     "views": 25000,
-     "is_new": null
+     "views": 23100,
+     "is_new": false
     },
     {
      "rank": 39,
-     "title": "Carly Simon",
+     "title": "Naomi Whitehead",
      "project": "en.wikipedia",
-     "views": 24500,
-     "is_new": null
+     "views": 22900,
+     "is_new": true
     },
     {
      "rank": 40,
-     "title": "Olivia Dean",
+     "title": "Charlie Weis Jr.",
      "project": "en.wikipedia",
-     "views": 24300,
-     "is_new": null
+     "views": 22400,
+     "is_new": true
     },
     {
      "rank": 41,
-     "title": "Dan Meuser",
+     "title": "Olivia Dean",
      "project": "en.wikipedia",
-     "views": 24100,
-     "is_new": null
+     "views": 22100,
+     "is_new": false
     },
     {
      "rank": 42,
-     "title": "Anthony Joshua",
+     "title": "Our Lady of Guadalupe",
      "project": "en.wikipedia",
-     "views": 23500,
-     "is_new": null
+     "views": 22000,
+     "is_new": true
     },
     {
      "rank": 43,
-     "title": "Cameron Diaz",
+     "title": "Mckenna Grace",
      "project": "en.wikipedia",
-     "views": 23400,
-     "is_new": null
+     "views": 22000,
+     "is_new": true
     },
     {
      "rank": 44,
-     "title": "Time Person of the Year",
+     "title": "Nicky Hilton",
      "project": "en.wikipedia",
-     "views": 23100,
-     "is_new": null
+     "views": 21800,
+     "is_new": false
     },
     {
      "rank": 45,
-     "title": "Dune: Part Three",
+     "title": "Ethel Caterham",
      "project": "en.wikipedia",
-     "views": 22900,
-     "is_new": null
+     "views": 21200,
+     "is_new": true
     },
     {
      "rank": 46,
-     "title": "Justin Timberlake",
+     "title": "Macaulay Culkin",
      "project": "en.wikipedia",
-     "views": 22600,
-     "is_new": null
+     "views": 20800,
+     "is_new": true
     },
     {
      "rank": 47,
-     "title": "The Simpsons: Hit & Run",
+     "title": "Punch the Monkey",
      "project": "en.wikipedia",
-     "views": 21400,
-     "is_new": null
+     "views": 20600,
+     "is_new": true
     },
     {
      "rank": 48,
-     "title": "Big Walk",
+     "title": "Elizabeth Holmes",
      "project": "en.wikipedia",
-     "views": 21400,
-     "is_new": null
+     "views": 20600,
+     "is_new": true
     },
     {
      "rank": 49,
-     "title": ".xyz",
+     "title": "Werwulf",
      "project": "en.wikipedia",
-     "views": 20800,
-     "is_new": null
+     "views": 20600,
+     "is_new": false
     },
     {
      "rank": 50,
-     "title": "BioShock (series)",
+     "title": "UFC 335",
      "project": "en.wikipedia",
-     "views": 20300,
-     "is_new": null
+     "views": 20200,
+     "is_new": true
     }
    ],
-   "wiki_date": "2026-12-11"
+   "wiki_date": "2026-12-12"
   }
  },
  "errors": []
