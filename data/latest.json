@@ -1,28 +1,28 @@
 {
- "date": "2026-12-15",
- "fetched_at": "2026-12-15T01:35:55+00:00",
+ "date": "2026-12-16",
+ "fetched_at": "2026-12-16T02:18:31+00:00",
  "geos": {
   "FI": {
    "trends": [
     {
      "rank": 1,
-     "term": "omx helsinki 25",
+     "term": "dune 3",
      "traffic": "100+",
      "news": [
       {
-       "title": "Finland stocks higher at close of trade; OMX Helsinki 25 up 0.71%",
-       "source": "Investing.com",
-       "url": "https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-071-5085678"
+       "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever",
+       "source": "AP News",
+       "url": "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035"
       },
       {
-       "title": "Finland shares higher at close of trade; OMX Helsinki 25 up 0.71%",
-       "source": "Investing.com India",
-       "url": "https://in.investing.com/news/stock-market-news/finland-shares-higher-at-close-of-trade-omx-helsinki-25-up-071-5756929"
+       "title": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
+       "source": "Variety",
+       "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/"
       },
       {
-       "title": "Finland shares lower at close of trade; OMX Helsinki 25 down 1.13%",
-       "source": "Investing.com UK",
-       "url": "https://uk.investing.com/news/stock-market-news/finland-shares-lower-at-close-of-trade-omx-helsinki-25-down-113-5032789"
+       "title": "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview",
+       "source": "Deadline",
+       "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/"
       }
      ],
      "news24": 1,
@@ -31,32 +31,48 @@
     },
     {
      "rank": 2,
-     "term": "погода завтра",
+     "term": "bologna – palermo",
      "traffic": "100+",
-     "news": [],
+     "news": [
+      {
+       "title": "Le parole di Samuel Mbangula",
+       "source": "Bolognafc",
+       "url": "https://www.bolognafc.it/le-parole-di-samuel-mbangula/"
+      },
+      {
+       "title": "Bologna-Palermo, le pagelle: Skorupski 9, non solo i rigori. Pohjanpalo 5: sbaglia il gol vittoria",
+       "source": "La Gazzetta dello Sport",
+       "url": "https://www.gazzetta.it/Calcio/Serie-A/Bologna/15-12-2026/bologna-palermo-pagelle-voti-gazzetta.shtml"
+      },
+      {
+       "title": "Primi assaggi di A",
+       "source": "VAVEL Italia",
+       "url": "https://vavel.it/calcio/2026/12/15/1283988-primi-assaggi-di-a.html"
+      }
+     ],
      "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "hull vs spurs",
-     "traffic": "100+",
+     "term": "man city vs bradford city",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Hull City 2-0 Tottenham Hotspur: Hosts move into Premier League top six with with against wasteful visitors",
+       "title": "Manchester City 5-0 Bradford City: Rayan Cherki stars as holders reach Carabao Cup semi-finals",
        "source": "BBC",
-       "url": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet"
+       "url": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt"
       },
       {
-       "title": "Live Commentary - Hull City vs Spurs | 12.12.2026",
+       "title": "City make eight changes for Carabao Cup quarter-final with Bradford",
+       "source": "Manchester City FC",
+       "url": "https://www.mancity.com/news/mens/team-news-manchester-city-bradford-city-carabao-cup-63932951"
+      },
+      {
+       "title": "Man City 5-0 Bradford highlights",
        "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/live/559589"
-      },
-      {
-       "title": "Licensable picture: Premier League - Hull City v Tottenham Hotspur",
-       "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/premier-league-hull-city-v-tottenham-hotspur/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0UxUEdTNEc"
+       "url": "https://www.skysports.com/football/live-blog/13624183/man-city-vs-bradford-live-carabao-cup-match-updates-news-score-and-how-to-stream-and-watch"
       }
      ],
      "news24": 0,
@@ -65,98 +81,73 @@
     },
     {
      "rank": 4,
-     "term": "hunt for gollum",
-     "traffic": "200+",
+     "term": "pankki",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Teaser for 'The Lord of the Rings' prequel 'The Hunt for Gollum' gives 1st look at newcomers Kate Winslet, Anya Taylor-Joy and Leo Woodall",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/movies/article/teaser-for-the-lord-of-the-rings-prequel-the-hunt-for-gollum-gives-1st-look-at-newcomers-kate-winslet-anya-taylor-joy-and-leo-woodall-172343083.html"
+       "title": "S-Pankki panee asuntorahastonsa kaikki ovet säppiin – ”Tilanne on nyt erilainen”",
+       "source": "Kauppalehti",
+       "url": "https://www.kauppalehti.fi/uutiset/a/63cc3b34-83bd-4e0c-b01a-f798eb54feed"
       },
       {
-       "title": "‘Lord of the Rings: Hunt for Gollum’ Trailer: Jamie Dornan Is Aragorn, Ian McKellen Back as Gandalf in First Look at Prequel",
-       "source": "Variety",
-       "url": "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912/"
+       "title": "Tässä ovat uudet eurosetelit",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20262360"
       },
       {
-       "title": "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
-       "source": "The Hollywood Reporter",
-       "url": "https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457/"
+       "title": "Tältä näyttävät uudet setelit",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/talous/a/cd688c33-2a6f-4b8b-9a2d-ecd35c2c1fa2"
       }
      ],
-     "news24": 9,
+     "news24": 16,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "ruby franke",
-     "traffic": "100+",
+     "term": "real zaragoza – barcelona",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Ruby Franke’s Ex-Husband Urges Parole Board to Keep Her Behind Bars: ‘Society Is Safer’",
-       "source": "People.com",
-       "url": "https://people.com/kevin-franke-ruby-franke-parole-hearing-statement-12352057"
+       "title": "Zaragoza 0-3 Barcelona: resumen, goles y resultado",
+       "source": "Diario AS",
+       "url": "https://as.com/futbol/copa_del_rey/zaragoza-barcelona-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/"
       },
       {
-       "title": "Ruby Franke admits 'screwy' thinking as horrific abuse detailed at parole hearing",
-       "source": "KSL",
-       "url": "https://www.ksl.com/article/51650373/ruby-franke-says-she-treated-her-children-worse-than-war-prisoners"
+       "title": "Ibai Gómez: \"Hemos defendido el escudo como se merece\"",
+       "source": "MARCA",
+       "url": "https://www.marca.com/futbol/copa-rey/2026/12/16/ibai-gomez-hemos-defendido-escudo-merece.html"
       },
       {
-       "title": "Ruby Franke’s Daughter Says She Ripped Out Her Own Baby Teeth to Keep Track of Time in Captivity",
-       "source": "Oxygen Official Site",
-       "url": "https://www.oxygen.com/crime-news/ruby-frankes-daughter-ripped-out-baby-teeth-to-keep-track-of-time"
+       "title": "Diego González tras la derrota en Copa ante el Barcelona: «Hemos celebrado el nacimiento del Real Zaragoza»",
+       "source": "El Periódico de Aragón",
+       "url": "https://www.elperiodicodearagon.com/real-zaragoza/2026/12/16/diego-gonzalez-derrota-copa-barcelona-137534840.html"
       }
      ],
-     "news24": 2,
+     "news24": 1,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "influenssa",
+     "term": "avengers",
      "traffic": "2000+",
      "news": [
       {
-       "title": "Influenssarokotteesta ikävä tieto",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/flunssa/a/850c2772-81d9-40c1-a861-8ac7e16f142e"
+       "title": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
+       "source": "Variety",
+       "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/"
       },
       {
-       "title": "Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen",
-       "source": "Jämsän Seutu",
-       "url": "https://www.jamsanseutu.fi/elamanmeno/art-2000012472451.html"
+       "title": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
+       "source": "The Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/"
       },
       {
-       "title": "Nämä kolme virustyyppiä kaatavat suomalaisia nyt petiin – \"Epidemia on alkanut\" | Paikalliset",
-       "source": "Länsiväylä",
-       "url": "https://www.lansivayla.fi/paikalliset/10034383"
-      }
-     ],
-     "news24": 4,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 7,
-     "term": "muse",
-     "traffic": "100+",
-     "news": [
-      {
-       "title": "Meet the new Gemini agent, built to stay steps ahead",
-       "source": "blog.google",
-       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-      },
-      {
-       "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-       "source": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
-      },
-      {
-       "title": "The free Gemini Agent begins rolling out in Gemini app today",
-       "source": "Ars Technica",
-       "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+       "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+       "source": "IndieWire",
+       "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
       }
      ],
      "news24": 9,
@@ -164,74 +155,94 @@
      "days7": 1
     },
     {
-     "rank": 8,
-     "term": "weather tomorrow",
+     "rank": 7,
+     "term": "yhdysvallat",
      "traffic": "2000+",
      "news": [
       {
-       "title": "December 14, 2026: Breezy with a Big Temp Drop Overnight",
-       "source": "News Channel 5 Nashville",
-       "url": "https://www.newschannel5.com/weather/december-14-2026-front-brings-storms-a-big-chill"
+       "title": "USA varoittaa Eurooppaa: “Olisi katastrofaalista”",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ulkomaat/a/3270e945-b22e-4bdc-b50d-0db12f2fdf6e"
       },
       {
-       "title": "Weather Watchers – Dec. 14, 2026",
-       "source": "CTV News",
-       "url": "https://www.ctvnews.ca/atlantic/video/weather-watchers/2026/12/14/weather-watchers-dec-14-2026/"
+       "title": "Naton pelotteessa on kaksi haavoittuvaa kohtaa",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/professori-naton-pelotteessa-on-kaksi-haavoittuvaa-kohtaa/"
       },
       {
-       "title": "Noon Forecast 12/14/2026: Cold Week Ahead With Midweek Snow",
-       "source": "news8000.com",
-       "url": "https://www.news8000.com/video/noon-forecast-12-14-2026-cold-week-ahead-with-midweek-snow/video_7b94497e-181e-5f78-809f-e5504cb33f1d.html"
+       "title": "Evp-eversti: USA ei halua, että Eurooppa häviää",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/evp-eversti-usa-ei-halua-etta-eurooppa-haviaa/"
       }
      ],
-     "news24": 0,
+     "news24": 26,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "pekka paavola",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Pekka Paavola on kuollut",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/jaakiekko/a/718b2053-dfba-4034-ab33-ba3f5e5a1e74"
+      },
+      {
+       "title": "Muistokirjoitus | Pekka Paavolalle jääkiekko oli tärkeää, mutta perhe vielä tärkeämpi",
+       "source": "Aamulehti",
+       "url": "https://www.aamulehti.fi/hyvaelama/art-2000012480302.html"
+      }
+     ],
+     "news24": 1,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 9,
-     "term": "tnt",
-     "traffic": "500+",
-     "news": [
-      {
-       "title": "Sabotage or no, the explosion in Serbia is all about Russia",
-       "source": "The Economist",
-       "url": "https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia"
-      },
-      {
-       "title": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
-       "source": "Reuters",
-       "url": "https://www.reuters.com/world/recovery-starts-questions-swirl-in-serbia-after-munitions-factory-blasts-kill-14-2026-12-14/"
-      },
-      {
-       "title": "Serbia Tightens Security at Arms Plants After Deadly Explosions",
-       "source": "WSJ",
-       "url": "https://www.wsj.com/world/europe/serbia-tightens-security-at-arms-plants-after-deadly-explosions-12e0e8f3"
-      }
-     ],
-     "news24": 5,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 10,
-     "term": "nato",
+     "term": "weather tomorrow",
      "traffic": "2000+",
      "news": [
       {
-       "title": "Atlantic: Venäjä luovutti yhdysvaltalaisille asiakirjan, jossa vaaditaan Suomen eroa Natosta",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20262363"
+       "title": "Northern Vietnam is about to experience the strongest cold snap of the season so far, with many areas facing severe cold and frost.",
+       "source": "Vietnam.vn",
+       "url": "https://www.vietnam.vn/en/mien-bac-sap-don-khong-khi-lanh-manh-nhat-tu-dau-mua-nhieu-noi-ret-dam-ret-hai"
       },
       {
-       "title": "Suostuisiko USA Venäjän väitettyyn vaatimukseen Suomesta? Heikki Auttolta suora vastaus",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/politiikka/a/274a9cda-1166-4e88-b7ba-6c2ea3f45dc0"
+       "title": "Weather forecast for tomorrow, December 16th, nationwide",
+       "source": "Laodong.vn",
+       "url": "https://news.laodong.vn/moi-truong/du-bao-thoi-tiet-ngay-mai-1612-tren-ca-nuoc-1817410.ldo"
       },
       {
-       "title": "The Atlantic: Venäjä vaati Yhdysvalloilta, että Suomi eroaa Natosta",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/kotimaa/art-2000012479522.html"
+       "title": "Vietnam braces for cold surge as 22 provinces and cities urged to prepare",
+       "source": "Báo VietNamNet",
+       "url": "https://vietnamnet.vn/en/vietnam-braces-for-cold-surge-as-22-provinces-and-cities-urged-to-prepare-2583482.html"
+      }
+     ],
+     "news24": 0,
+     "is_new": false,
+     "days7": 2
+    },
+    {
+     "rank": 10,
+     "term": "red dead redemption 2",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "RDR2 Co-op Mod Adds 4-Player Story",
+       "source": "GameByte",
+       "url": "https://www.gamebyte.com/rdr2-co-op-mod/"
+      },
+      {
+       "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6 by avoiding \"overproduced\" or \"jarring\" random encounters",
+       "source": "GamesRadar+",
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/"
+      },
+      {
+       "title": "How to make the most of Port Gellhorn yard sale in 'GTA 6'",
+       "source": "Mashable",
+       "url": "https://mashable.com/entertainment/gta-6-port-gellhorn-yard-sale"
       }
      ],
      "news24": 10,
@@ -242,431 +253,216 @@
    "wiki": [
     {
      "rank": 1,
-     "title": "Anneli Sauli",
+     "title": "Jani Toivola",
      "project": "fi.wikipedia",
-     "views": 10200,
+     "views": 3900,
      "is_new": true
     },
     {
      "rank": 2,
-     "title": "Salibandyn maailmanmestaruuskilpailut",
+     "title": "G20",
      "project": "fi.wikipedia",
-     "views": 6500,
-     "is_new": false
+     "views": 3500,
+     "is_new": true
     },
     {
      "rank": 3,
-     "title": "Lucian päivä",
+     "title": "Tapahtui kaukana",
      "project": "fi.wikipedia",
-     "views": 5400,
+     "views": 2500,
      "is_new": true
     },
     {
      "rank": 4,
-     "title": "Petri Poikolainen",
-     "project": "fi.wikipedia",
-     "views": 3300,
-     "is_new": true
-    },
-    {
-     "rank": 5,
-     "title": "Pyhä Lucia",
-     "project": "fi.wikipedia",
-     "views": 3300,
-     "is_new": true
-    },
-    {
-     "rank": 6,
      "title": "Ossi Ketola",
      "project": "fi.wikipedia",
-     "views": 3300,
+     "views": 2200,
      "is_new": false
     },
     {
-     "rank": 7,
-     "title": "Mika Kohonen",
+     "rank": 5,
+     "title": "JonBenét Ramsey",
      "project": "fi.wikipedia",
-     "views": 2300,
+     "views": 1700,
+     "is_new": false
+    },
+    {
+     "rank": 6,
+     "title": "Luettelo televisiosarjan Putous hahmoista",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "The Lord of the Rings: The Hunt for Gollum",
+     "project": "en.wikipedia",
+     "views": 1500,
      "is_new": true
     },
     {
      "rank": 8,
-     "title": "JonBenét Ramsey",
+     "title": "Salibandyn maailmanmestaruuskilpailut",
      "project": "fi.wikipedia",
-     "views": 2000,
+     "views": 1400,
      "is_new": false
     },
     {
      "rank": 9,
-     "title": "Charles Bronson (prisoner)",
-     "project": "en.wikipedia",
-     "views": 1900,
-     "is_new": true
-    },
-    {
-     "rank": 10,
-     "title": "Poika ja ilves",
+     "title": "TNT",
      "project": "fi.wikipedia",
-     "views": 1900,
-     "is_new": true
-    },
-    {
-     "rank": 11,
-     "title": "OG Ulla-Maija",
-     "project": "fi.wikipedia",
-     "views": 1900,
-     "is_new": true
-    },
-    {
-     "rank": 12,
-     "title": "Jepa Lambert",
-     "project": "fi.wikipedia",
-     "views": 1800,
-     "is_new": true
-    },
-    {
-     "rank": 13,
-     "title": "Ilta (laulaja)",
-     "project": "fi.wikipedia",
-     "views": 1800,
-     "is_new": true
-    },
-    {
-     "rank": 14,
-     "title": "Eila Pienimäki",
-     "project": "fi.wikipedia",
-     "views": 1800,
-     "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "Jorma Uotinen",
-     "project": "fi.wikipedia",
-     "views": 1700,
-     "is_new": true
-    },
-    {
-     "rank": 16,
-     "title": "Kaj Korkea-aho",
-     "project": "fi.wikipedia",
-     "views": 1700,
-     "is_new": true
-    },
-    {
-     "rank": 17,
-     "title": "Neon 2",
-     "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": true
-    },
-    {
-     "rank": 18,
-     "title": "Åke Lindman",
-     "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": true
-    },
-    {
-     "rank": 19,
-     "title": "Ani (laulaja)",
-     "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": true
-    },
-    {
-     "rank": 20,
-     "title": "Elina Valtonen",
-     "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": false
-    },
-    {
-     "rank": 21,
-     "title": "Sonja Leinamo",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": false
-    },
-    {
-     "rank": 22,
-     "title": "Jaakko Salo",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": true
-    },
-    {
-     "rank": 23,
-     "title": "Deen Castronovo",
-     "project": "en.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 24,
-     "title": "Sami Kuronen",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 25,
-     "title": "Serbia",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": false
-    },
-    {
-     "rank": 26,
-     "title": "Pinja Sanaksenaho",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 27,
-     "title": "Pete Parkkonen (laulaja)",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 28,
-     "title": "Lee Majors",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 29,
-     "title": "Salibandyn miesten maailmanmestaruuskilpailut 2026",
-     "project": "fi.wikipedia",
-     "views": 1300,
+     "views": 1200,
      "is_new": true
     }
    ],
-   "wiki_date": "2026-12-13"
+   "wiki_date": "2026-12-14"
   },
   "US": {
    "trends": [
     {
      "rank": 1,
-     "term": "aj dybantsa",
-     "traffic": "1000+",
+     "term": "russo brothers",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Wizards at Celtics Discussion",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nba/articles/wizards-celtics-discussion-230000150.html"
+       "title": "Ian McKellen: Russo Brothers Say He's Joking About 'Avengers: Doomsday'",
+       "source": "Variety",
+       "url": "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/"
       },
       {
-       "title": "AJ Dybantsa on making TD Garden debut against Celtics he once loved",
-       "source": "CelticsBlog",
-       "url": "https://www.celticsblog.com/celtics-features-profiles/152369/aj-dybantsa-on-making-td-garden-debut-against-celtics-he-once-loved"
+       "title": "Ian McKellen and Channing Tatum Were Both Confused While Filming Key Scenes in Avengers: Doomsday: ‘I Have No Idea What’s Going On’",
+       "source": "People.com",
+       "url": "https://people.com/ian-mckellen-channing-tatum-were-both-confused-while-filming-key-scenes-avengers-doomsday-12368672"
       },
       {
-       "title": "Brockton’s AJ Dybantsa Jr. selected No. 1 in NBA Draft",
-       "source": "WCVB",
-       "url": "https://www.wcvb.com/article/aj-dybantsa-brockton-no-1-nba-draft-pick-1797291250/74702039"
+       "title": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/movies/articles/ian-mckellen-joins-brotherhood-mutants-143057752.html"
       }
      ],
-     "news24": 36,
+     "news24": 96,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "steelers quarterback",
+     "term": "carter bryant",
      "traffic": "500+",
      "news": [
       {
-       "title": "Steelers insider reveals potential $20 million quarterback plan for Mason Rudolph, Drew Allar, and Will Howard in 2027",
-       "source": "Steelers Wire",
-       "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/13/pittsburgh-steelers-2027-quarterback-plan-mason-rudolph-drew-allar-will-howard/93216966007/"
+       "title": "Spurs' Carter Bryant: Starting Tuesday",
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/"
       },
       {
-       "title": "Steelers 2027 Mock Draft: Big First-Round Swing at QB",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-2027-mock-draft-big-first-round-swing-quarterback"
+       "title": "Harrison Barnes News: Reverting to bench role vs. Cavs",
+       "source": "RotoWire",
+       "url": "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852"
       },
       {
-       "title": "Beat Writer Previews Steelers’ 2027 Quarterback Options",
-       "source": "Steelers Depot",
-       "url": "https://steelersdepot.com/2026/12/beat-writer-previews-steelers-2027-quarterback-options/"
+       "title": "Carter Bryant News: Starting Tuesday",
+       "source": "RotoWire",
+       "url": "https://www.rotowire.com/basketball/headlines/carter-bryant-news-starting-tuesday-543851"
       }
      ],
-     "news24": 27,
+     "news24": 11,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "karen gillan",
+     "term": "drake basketball",
      "traffic": "200+",
      "news": [
       {
-       "title": "Doctor Who legend Karen Gillan addresses Amy Pond return and rules out playing The Doctor: \"she is my beloved\"",
-       "source": "Radio Times",
-       "url": "https://www.radiotimes.com/tv/sci-fi/doctor-who-karen-gillan-amy-pond-return-beloved-newsupdate/"
+       "title": "Evansville vs. Drake Preview: Teams Meet After Big Offensive Outings",
+       "source": "Athlon Sports",
+       "url": "https://athlonsports.com/college-basketball/drake-bulldogs-at-evansville-purple-aces-ncaab-prediction-picks-odds-dec15-2026"
       },
       {
-       "title": "Karen Gillan Officially Leaves Door Open for Sci-Fi Franchise Comeback",
-       "source": "Polygon.com",
-       "url": "https://www.polygon.com/doctor-who-could-karen-gillan-return/"
+       "title": "Men's Basketball Preview: Evansville & Davidson",
+       "source": "Drake University Athletics",
+       "url": "http://godrakebulldogs.com/story.aspx?filename=mens-basketball-preview-evansville-davidson&file_date=12/14/2026"
       },
       {
-       "title": "‘One day, maybe’: Former Doctor Who star teases return",
-       "source": "The Independent",
-       "url": "https://www.the-independent.com/bulletin/culture/karen-gillan-doctor-who-amy-pond-b3102291.html"
+       "title": "Evansville hosts Shetlar and Drake",
+       "source": "FOX Sports",
+       "url": "https://www.foxsports.com/articles/cbk/evansville-hosts-shetlar-and-drake"
       }
      ],
-     "news24": 10,
+     "news24": 6,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "timberwolves vs jazz",
-     "traffic": "5000+",
+     "term": "morgan state basketball",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Game Preview #27: Wolves at Jazz Game Thread",
-       "source": "Canis Hoopus",
-       "url": "https://www.canishoopus.com/timberwolves-game-previews/72998/nba-discussion-utah-jazz-lamelo-ball-darryn-peterson"
+       "title": "Maryland men’s basketball vs. Morgan State game thread: updates, highlights & more",
+       "source": "Testudo Times",
+       "url": "https://www.testudotimes.com/maryland-terps-basketball/96978/maryland-mens-basketball-vs-morgan-state-game-thread-updates-highlights-more"
       },
       {
-       "title": "How to watch Timberwolves vs. Jazz: TV channel and streaming options for December 14",
-       "source": "The New York Times",
-       "url": "https://www.nytimes.com/athletic/7863530/2026/12/14/timberwolves-vs-jazz-stream-how-to-watch-dec-14/"
+       "title": "Maryland hosts Morgan State and former Terps assistant for what should be a glorified exhibition",
+       "source": "247Sports",
+       "url": "https://247sports.com/college/maryland/article/maryland-hosts-morgan-state-and-former-terps-assistant-for-what-should-be-a-glorified-exhibition-294420481/"
       },
       {
-       "title": "Timberwolves vs. Jazz Injury Report: 5 Players Ruled Out",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nba/articles/timberwolves-vs-jazz-injury-report-130531468.html"
+       "title": "Morgan State vs Maryland Prediction (Dec 15): Maryland 100% — Odds, TV Channel & Live Score",
+       "source": "AccuScore",
+       "url": "https://www.accuscore.com/game/cmxnqslt7a21xp701zkcryanl"
       }
      ],
-     "news24": 31,
+     "news24": 7,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "mammoth vs avalanche",
-     "traffic": "1000+",
+     "term": "marlo thomas",
+     "traffic": "500+",
      "news": [
       {
-       "title": "NHL Tonight: Mammoth-Avalanche highlights Monday's five-game slate",
-       "source": "ESPN",
-       "url": "https://www.espn.com/nhl/story/_/id/50770616/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+       "title": "Marlo Thomas Faces Renewed Surgery Speculation at 89",
+       "source": "Limapagi",
+       "url": "https://www.limapagi.id/en/marlo-thomas-surgery-speculation"
       },
       {
-       "title": "Monday Against the Mammoth",
-       "source": "NHL.com",
-       "url": "https://www.nhl.com/avalanche/news/game-preview-12-14-26"
+       "title": "That Girl actress Marlo Thomas, 89, looks completely different after denying surgery claim",
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://www.newsbreak.com/express-u-s--316349130/5068759181987-that-girl-actress-marlo-thomas-89-looks-completely-different-after-denying-surgery-claim"
       },
       {
-       "title": "Preview: Utah and Colorado meet on the road to the Winter Classic",
-       "source": "Mile High Hockey",
-       "url": "https://www.milehighhockey.com/colorado-avalanche-game-coverage/68499/preview-utah-and-colorado-meet-on-the-road-to-the-winter-classic"
+       "title": "Marlo Thomas Addresses Surgery Rumors After New York Appearance",
+       "source": "cwibc.co.id",
+       "url": "https://cwibc.co.id/en/marlo-thomas-surgery-rumors"
       }
      ],
-     "news24": 19,
+     "news24": 54,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "kelani jordan",
-     "traffic": "500+",
+     "term": "capitals vs stars",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Kendal Grey captures NXT Women's Title from Kelani Jordan",
-       "source": "WWE",
-       "url": "https://www.wwe.com/shows/nxtple/nxt-tlc-2026"
-      },
-      {
-       "title": "Kendal Grey captures women's title in TLC match, adds her name to list of impressive NXT stars",
-       "source": "Fox News",
-       "url": "https://www.foxnews.com/outkick-sports/kendal-grey-captures-womens-title-tlc-match-adds-name-list-impressive-nxt-stars"
-      },
-      {
-       "title": "Grayson Waller On NXT TLC Win, Vents About Missing Australia Tour",
-       "source": "NewsBreak: Local News & Alerts",
-       "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5066959213686-grayson-waller-on-nxt-tlc-win-vents-about-missing-australia-tour"
-      }
-     ],
-     "news24": 20,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 7,
-     "term": "travis hunter",
-     "traffic": "1000+",
-     "news": [
-      {
-       "title": "Jaguars CB/WR Travis Hunter presents rare 2-way challenge for Steelers",
-       "source": "TribLIVE.com",
-       "url": "https://triblive.com/sports/jaguars-cb-wr-travis-hunter-presents-rare-2-way-challenge-for-steelers/"
-      },
-      {
-       "title": "Travis Hunter Usage on offense trending up",
-       "source": "Fantasy Footballers Podcast",
-       "url": "https://www.thefantasyfootballers.com/news/652491/travis-hunter-usage-on-offense-trending-up/"
-      },
-      {
-       "title": "Travis Hunter & Jordan Davis on Punching First, Finishing the Job vs. Steelers | Media Availability",
-       "source": "Jacksonville Jaguars",
-       "url": "https://www.jaguars.com/video/travis-hunter-jordan-davis-on-punching-first-finishing-the-job-vs-steelers-media-availability"
-      }
-     ],
-     "news24": 28,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 8,
-     "term": "oilers",
-     "traffic": "1000+",
-     "news": [
-      {
-       "title": "LIVE UPDATES: Oilers at Canadiens",
+       "title": "Game Day Guide: Capitals vs Stars",
        "source": "NHL.com",
-       "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-canadiens-12-14-26"
+       "url": "https://www.nhl.com/stars/news/game-day-guide-washington-capitals-vs-dallas-stars"
       },
       {
-       "title": "Canadiens' Adam Engstrom draws in for David Reinbacher against Oilers",
-       "source": "Sportsnet.ca",
-       "url": "https://www.sportsnet.ca/nhl/article/canadiens-adam-engstrom-draws-in-for-david-reinbacher-against-oilers/"
+       "title": "Capitals practice update in Dallas: Jenner misses skate, Carbery discusses improved defense, and Chychrun and Kyrou near returns",
+       "source": "RMNB",
+       "url": "https://russianmachineneverbreaks.com/2026/12/14/capitals-practice-update-dallas-boone-jenner-carbery-defense-chychrun-kyrou-injuries/"
       },
       {
-       "title": "Canadiens Make Surprising David Reinbacher Decision For Oilers Game",
+       "title": "Line Combinations: Stars vs Capitals",
        "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nhl/articles/canadiens-surprising-david-reinbacher-decision-183728869.html"
-      }
-     ],
-     "news24": 100,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 9,
-     "term": "ameer abdullah",
-     "traffic": "500+",
-     "news": [
-      {
-       "title": "Week 14 Tracker: Latest news, notes & roster moves",
-       "source": "Giants.com",
-       "url": "https://www.giants.com/news/week-14-tracker-latest-news-notes-roster-moves-seattle-seahawks"
-      },
-      {
-       "title": "Giants activate Tyrone Tracy from IR, to play SUN",
-       "source": "NBC Sports",
-       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-12/giants-activate-tyrone-tracy-from-ir-to-play-sun"
-      },
-      {
-       "title": "Cam Skattebo Garners 12 touches in Week 14",
-       "source": "Fantasy Footballers Podcast",
-       "url": "https://www.thefantasyfootballers.com/news/653118/cam-skattebo-garners-12-touches-in-week-14/"
+       "url": "https://sports.yahoo.com/nhl/articles/line-combinations-stars-vs-capitals-190742825.html"
       }
      ],
      "news24": 25,
@@ -674,27 +470,102 @@
      "days7": 1
     },
     {
-     "rank": 10,
-     "term": "liga mx femenil",
-     "traffic": "500+",
+     "rank": 7,
+     "term": "bill murray",
+     "traffic": "200+",
      "news": [
       {
-       "title": "En vivo: América y Pumas definen al rival de las Rayadas para la Final",
-       "source": "ESPN Deportes",
-       "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17638328/liga-femenil-america-vs-pumas-semifinal-vuelta-minuto-a-minuto"
+       "title": "BILLY RAY CYRUS JOINS NATIONAL LAMPOON PRESENTS: 50 YEARS OF LAUGHTER",
+       "source": "PR Newswire",
+       "url": "https://www.prnewswire.com/news-releases/billy-ray-cyrus-joins-national-lampoon-presents-50-years-of-laughter-302963660.html"
       },
       {
-       "title": "\"Son factores que pesan, pero nada de excusas\": Villacampa tras el empate en CU",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/mx/futbol/son-factores-que-pesan-pero-nada-de-excusas-villacampa-tras-el-empate-en-cu"
+       "title": "Bill Murray: Jan. 2 UBS Arena show with Chevy Chase",
+       "source": "شبكة تواصل الإخبارية",
+       "url": "https://twaslnews1.twaslnews.com/9656334/"
       },
       {
-       "title": "¡Una locura! Pumas y América firmaron empate 2-2 en una apasionante semifinal de ida",
-       "source": "Telemundo",
-       "url": "https://www.telemundo.com/deportes/liga-mx/una-locura-pumas-y-america-firmaron-empate-2-2-en-una-apasionante-semi-rcna614179"
+       "title": "Christmas at the Carlyle: Bill Murray Joined by Maya Rudolph, Paul Shaffer, Steve Jordan, and More for Unexpected Holiday Show (Videos, Pix)",
+       "source": "Showbiz411",
+       "url": "https://www.showbiz411.com/2026/12/15/christmas-at-the-carlyle-bill-murray-joined-by-maya-rudolph-paul-shaffer-steve-jordan-and-more-for-unexpected-holiday-show-videos-pix"
       }
      ],
-     "news24": 31,
+     "news24": 10,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "harrison barnes",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Caitlin Clark looks for a sign from “idol“ Harrison Barnes with an assist from Victor Wembanyama",
+       "source": "Olympics",
+       "url": "https://www.olympics.com/en/news/caitlin-clark-idol-harrison-barnes-victor-wembanyama"
+      },
+      {
+       "title": "Caitlin Clark sends heartfelt 4-word message to Harrison Barnes",
+       "source": "Lyndy's Sports Annuals",
+       "url": "https://lindyssports.com/other-sports/caitlin-clark-harrison-barnes-idol-nba-cup"
+      },
+      {
+       "title": "Sophie Cunningham takes a step toward reaching out to the Indiana Fever's new general manager, Becky Bonner, amid her uncertain future",
+       "source": "MARCA",
+       "url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/13/sophie-cunningham-takes-step-toward-reaching-out-to-the-indiana-fever-s-new-general-manager-becky-bonner-amid-her-uncertain-future.html"
+      }
+     ],
+     "news24": 11,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "dune 3",
+     "traffic": "10000+",
+     "news": [
+      {
+       "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever",
+       "source": "AP News",
+       "url": "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035"
+      },
+      {
+       "title": "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview",
+       "source": "Deadline",
+       "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/"
+      },
+      {
+       "title": "‘Dunesday’ Is Coming and Movie Theaters Are Preparing for an Invasion",
+       "source": "WSJ",
+       "url": "https://www.wsj.com/business/dunesday-is-coming-and-movie-theaters-are-preparing-for-an-invasion-2ad52356"
+      }
+     ],
+     "news24": 91,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "only murders in london",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "Only Murders in the Building Recap: Planted Evidence",
+       "source": "Vulture",
+       "url": "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html"
+      },
+      {
+       "title": "When Do New Episodes Of ‘Only Murders In The Building’ Season 6 Come Out On Hulu?",
+       "source": "Forbes",
+       "url": "https://www.forbes.com/sites/erikkain/2026/12/13/only-murders-in-the-building-season-6-release-schedule-hulu/"
+      },
+      {
+       "title": "Only Murders in London review – back to its best. What a relief! | Television & radio",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+      }
+     ],
+     "news24": 38,
      "is_new": true,
      "days7": 1
     }
@@ -704,354 +575,354 @@
      "rank": 1,
      "title": "Lee Majors",
      "project": "en.wikipedia",
-     "views": 436400,
-     "is_new": true
+     "views": 247100,
+     "is_new": false
     },
     {
      "rank": 2,
      "title": "Killing of JonBenét Ramsey",
      "project": "en.wikipedia",
-     "views": 118600,
+     "views": 111600,
      "is_new": false
     },
     {
      "rank": 3,
      "title": "Deen Castronovo",
      "project": "en.wikipedia",
-     "views": 94400,
-     "is_new": true
+     "views": 99000,
+     "is_new": false
     },
     {
      "rank": 4,
-     "title": "Killing of Jacky Jie Cai Liang",
+     "title": "Avengers: Doomsday",
      "project": "en.wikipedia",
-     "views": 82100,
+     "views": 78400,
      "is_new": false
     },
     {
      "rank": 5,
-     "title": "UFC 335",
+     "title": "Killing of Jacky Jie Cai Liang",
      "project": "en.wikipedia",
-     "views": 79400,
+     "views": 74200,
      "is_new": false
     },
     {
      "rank": 6,
-     "title": "Slayyyter",
+     "title": "Deaths in 2026",
      "project": "en.wikipedia",
-     "views": 76800,
-     "is_new": true
+     "views": 74000,
+     "is_new": false
     },
     {
      "rank": 7,
      "title": "Dick Van Dyke",
      "project": "en.wikipedia",
-     "views": 73900,
-     "is_new": true
-    },
-    {
-     "rank": 8,
-     "title": "Diego Lopes (fighter)",
-     "project": "en.wikipedia",
-     "views": 72500,
-     "is_new": true
-    },
-    {
-     "rank": 9,
-     "title": "Jake Lang",
-     "project": "en.wikipedia",
-     "views": 70800,
+     "views": 69700,
      "is_new": false
     },
     {
-     "rank": 10,
-     "title": "Jeremiah Smith (American football)",
+     "rank": 8,
+     "title": "Jeff Bezos",
      "project": "en.wikipedia",
-     "views": 70500,
+     "views": 56800,
+     "is_new": false
+    },
+    {
+     "rank": 9,
+     "title": "Dario Amodei",
+     "project": "en.wikipedia",
+     "views": 55700,
+     "is_new": true
+    },
+    {
+     "rank": 10,
+     "title": "The Lord of the Rings: The Hunt for Gollum",
+     "project": "en.wikipedia",
+     "views": 51700,
      "is_new": true
     },
     {
      "rank": 11,
-     "title": "Deaths in 2026",
+     "title": "John Bennett Ramsey",
      "project": "en.wikipedia",
-     "views": 70400,
+     "views": 45800,
      "is_new": false
     },
     {
      "rank": 12,
-     "title": "Karen Velez",
+     "title": "Nithya Raman",
      "project": "en.wikipedia",
-     "views": 66400,
+     "views": 44900,
      "is_new": true
     },
     {
      "rank": 13,
-     "title": "John Bennett Ramsey",
+     "title": "Josh Allen",
      "project": "en.wikipedia",
-     "views": 50000,
-     "is_new": false
+     "views": 43100,
+     "is_new": true
     },
     {
      "rank": 14,
-     "title": "Avengers: Doomsday",
+     "title": "Slayyyter",
      "project": "en.wikipedia",
-     "views": 49900,
+     "views": 42000,
      "is_new": false
     },
     {
      "rank": 15,
-     "title": "Farrah Fawcett",
-     "project": "en.wikipedia",
-     "views": 48200,
-     "is_new": true
-    },
-    {
-     "rank": 16,
-     "title": "List of Heisman Trophy winners",
-     "project": "en.wikipedia",
-     "views": 47100,
-     "is_new": true
-    },
-    {
-     "rank": 17,
-     "title": "Jessica Lange",
-     "project": "en.wikipedia",
-     "views": 44800,
-     "is_new": true
-    },
-    {
-     "rank": 18,
      "title": "Patsy Ramsey",
      "project": "en.wikipedia",
-     "views": 44400,
+     "views": 41300,
      "is_new": false
     },
     {
-     "rank": 19,
-     "title": "Robert De Niro",
+     "rank": 16,
+     "title": "Farrah Fawcett",
      "project": "en.wikipedia",
-     "views": 39600,
+     "views": 40800,
+     "is_new": false
+    },
+    {
+     "rank": 17,
+     "title": "Karen Velez",
+     "project": "en.wikipedia",
+     "views": 39500,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "I, Robot (film)",
+     "project": "en.wikipedia",
+     "views": 33900,
      "is_new": true
     },
     {
-     "rank": 20,
-     "title": "2026 Milwaukee Islamic Dawa Center shooting",
+     "rank": 19,
+     "title": "Journey (band)",
      "project": "en.wikipedia",
-     "views": 38900,
+     "views": 32900,
+     "is_new": false
+    },
+    {
+     "rank": 20,
+     "title": "JSON-LD",
+     "project": "en.wikipedia",
+     "views": 31300,
      "is_new": false
     },
     {
      "rank": 21,
-     "title": "Alex Pereira",
+     "title": "Justin Timberlake",
      "project": "en.wikipedia",
-     "views": 35800,
-     "is_new": true
+     "views": 31300,
+     "is_new": false
     },
     {
      "rank": 22,
-     "title": "NXT TLC: Tables, Ladders & Chairs (2026)",
+     "title": "G20",
      "project": "en.wikipedia",
-     "views": 34400,
+     "views": 31200,
      "is_new": true
     },
     {
      "rank": 23,
-     "title": "Charles Oliveira",
+     "title": "RDFa",
      "project": "en.wikipedia",
-     "views": 34200,
-     "is_new": true
+     "views": 30500,
+     "is_new": false
     },
     {
      "rank": 24,
-     "title": "Cameron Diaz",
+     "title": "Microdata (HTML)",
      "project": "en.wikipedia",
-     "views": 33500,
+     "views": 30400,
      "is_new": false
     },
     {
      "rank": 25,
-     "title": "Heisman Trophy",
+     "title": "Lindsay Wagner",
      "project": "en.wikipedia",
-     "views": 31500,
-     "is_new": true
+     "views": 29700,
+     "is_new": false
     },
     {
      "rank": 26,
-     "title": "Don McLean",
+     "title": "Jake Lang",
      "project": "en.wikipedia",
-     "views": 31100,
+     "views": 29600,
      "is_new": false
     },
     {
      "rank": 27,
-     "title": "Justin Timberlake",
+     "title": "Gadi Eisenkot",
      "project": "en.wikipedia",
-     "views": 30300,
+     "views": 27500,
      "is_new": false
     },
     {
      "rank": 28,
-     "title": "Lindsay Wagner",
+     "title": "Hailee Steinfeld",
      "project": "en.wikipedia",
-     "views": 30100,
+     "views": 26900,
      "is_new": true
     },
     {
      "rank": 29,
-     "title": "Macaulay Culkin",
+     "title": "Cameron Diaz",
      "project": "en.wikipedia",
-     "views": 29500,
+     "views": 26300,
      "is_new": false
     },
     {
      "rank": 30,
-     "title": "JSON-LD",
+     "title": "Dune: Part Three",
      "project": "en.wikipedia",
-     "views": 29400,
-     "is_new": false
+     "views": 26100,
+     "is_new": true
     },
     {
      "rank": 31,
-     "title": "Microdata (HTML)",
+     "title": "Jaxon Smith-Njigba",
      "project": "en.wikipedia",
-     "views": 29100,
-     "is_new": false
+     "views": 24900,
+     "is_new": true
     },
     {
      "rank": 32,
-     "title": "Gadi Eisenkot",
+     "title": "The Gilded Age (TV series)",
      "project": "en.wikipedia",
-     "views": 28900,
-     "is_new": false
+     "views": 23300,
+     "is_new": true
     },
     {
      "rank": 33,
      "title": "Mckenna Grace",
      "project": "en.wikipedia",
-     "views": 28900,
+     "views": 22000,
      "is_new": false
     },
     {
      "rank": 34,
-     "title": "RDFa",
+     "title": "Macaulay Culkin",
      "project": "en.wikipedia",
-     "views": 28800,
+     "views": 21600,
      "is_new": false
     },
     {
      "rank": 35,
-     "title": "Ansel Adams",
+     "title": "Grand Theft Auto VI",
      "project": "en.wikipedia",
-     "views": 27800,
-     "is_new": false
+     "views": 21200,
+     "is_new": true
     },
     {
      "rank": 36,
-     "title": "Kelsey Grammer",
+     "title": "2026 Milwaukee Islamic Dawa Center shooting",
      "project": "en.wikipedia",
-     "views": 27400,
+     "views": 21100,
      "is_new": false
     },
     {
      "rank": 37,
-     "title": "Journey (band)",
+     "title": "Werwulf",
      "project": "en.wikipedia",
-     "views": 26400,
+     "views": 20600,
      "is_new": true
     },
     {
      "rank": 38,
-     "title": "Sergei Pavlovich",
+     "title": "Robert De Niro",
      "project": "en.wikipedia",
-     "views": 25800,
-     "is_new": true
+     "views": 20400,
+     "is_new": false
     },
     {
      "rank": 39,
-     "title": "John Tuggle",
+     "title": ".xyz",
      "project": "en.wikipedia",
-     "views": 25800,
+     "views": 20400,
      "is_new": true
     },
     {
      "rank": 40,
-     "title": "Al Leong",
+     "title": "Jordan Love",
      "project": "en.wikipedia",
-     "views": 24700,
-     "is_new": false
+     "views": 20100,
+     "is_new": true
     },
     {
      "rank": 41,
-     "title": "Bobbie the Wonder Dog",
+     "title": "Brock Purdy",
      "project": "en.wikipedia",
-     "views": 24500,
-     "is_new": true
+     "views": 19600,
+     "is_new": false
     },
     {
      "rank": 42,
-     "title": "Dave Keuning",
+     "title": "Benjamin Netanyahu",
      "project": "en.wikipedia",
-     "views": 24100,
-     "is_new": true
+     "views": 19200,
+     "is_new": false
     },
     {
      "rank": 43,
-     "title": "Army–Navy Game",
+     "title": "Kelsey Grammer",
      "project": "en.wikipedia",
-     "views": 23900,
+     "views": 18900,
      "is_new": false
     },
     {
      "rank": 44,
-     "title": "Brian Kelly (American football coach)",
+     "title": "Elizabeth Holmes",
      "project": "en.wikipedia",
-     "views": 23400,
+     "views": 18700,
      "is_new": false
     },
     {
      "rank": 45,
-     "title": "Arnold Schwarzenegger",
+     "title": "2026 Milwaukee mosque shooting",
      "project": "en.wikipedia",
-     "views": 23200,
+     "views": 17800,
      "is_new": true
     },
     {
      "rank": 46,
-     "title": "Elizabeth Holmes",
+     "title": "List of Marvel Cinematic Universe films",
      "project": "en.wikipedia",
-     "views": 22900,
-     "is_new": false
+     "views": 17600,
+     "is_new": true
     },
     {
      "rank": 47,
-     "title": "Jeff Bezos",
+     "title": "2026 G20 Miami summit",
      "project": "en.wikipedia",
-     "views": 22100,
-     "is_new": false
+     "views": 17500,
+     "is_new": true
     },
     {
      "rank": 48,
-     "title": "Alan Ritchson",
+     "title": "Azealia Banks",
      "project": "en.wikipedia",
-     "views": 21900,
+     "views": 17500,
      "is_new": true
     },
     {
      "rank": 49,
-     "title": "Brock Purdy",
+     "title": "Warren Buffett",
      "project": "en.wikipedia",
-     "views": 21700,
+     "views": 16900,
      "is_new": true
     },
     {
      "rank": 50,
-     "title": "Benjamin Netanyahu",
+     "title": "Ansel Adams",
      "project": "en.wikipedia",
-     "views": 21400,
+     "views": 16800,
      "is_new": false
     }
    ],
-   "wiki_date": "2026-12-13"
+   "wiki_date": "2026-12-14"
   }
  },
  "errors": []
