@@ -1,28 +1,28 @@
 {
- "date": "2026-12-16",
- "fetched_at": "2026-12-16T17:12:29+00:00",
+ "date": "2026-12-17",
+ "fetched_at": "2026-12-17T12:59:19+00:00",
  "geos": {
   "FI": {
    "trends": [
     {
      "rank": 1,
-     "term": "psg vs mamelodi sundowns",
-     "traffic": "100+",
+     "term": "ajoneuvo-onnettomuus",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Watch FIFA Intercontinental Cup final 2026: FREE live streams for PSG vs Mamelodi Sundowns",
-       "source": "TechRadar",
-       "url": "https://www.techradar.com/entertainment/football/watch-fifa-intercontinental-cup-final-2026-psg-vs-mamelodi-sundowns-free"
+       "title": "Kolmen raskaan ajoneuvon onnettomuus sulki tien Kuhmoisissa tiistai-iltana",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20262617"
       },
       {
-       "title": "Today's match schedule and broadcast channels: Paris Saint-Germain faces Mamelodi Sundowns, and Liverpool clashes with Bournemouth",
-       "source": "صوت الإمارات",
-       "url": "https://www.voiceofemirates.com/en/sport/2026/12/16/todays-match-schedule-and-broadcast-channels-paris-saint-germain-faces-mamelodi-sundowns-and-liverpool-clashes-with-bournemouth/"
+       "title": "Matalapaineen reittiin iso muutos – pyry liikkuu ennustettua etelämpänä",
+       "source": "Foreca",
+       "url": "https://www.foreca.fi/meteorologilta/ym6rvyfs"
       },
       {
-       "title": "Williams: This is what dreams are made of",
-       "source": "CAFOnline.com",
-       "url": "https://www.cafonline.com/news/williams-this-is-what-dreams-are-made-of/"
+       "title": "Synkkä ennuste joulusta: Tänne",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/saauutiset/a/ed99e492-76e0-4028-8de3-23672b6dfb0a"
       }
      ],
      "news24": 0,
@@ -31,173 +31,98 @@
     },
     {
      "rank": 2,
-     "term": "perhe",
-     "traffic": "200+",
+     "term": "riikka räisänen",
+     "traffic": "10000+",
      "news": [
       {
-       "title": "KP: Karfien lasten isoisä: ”Lapsia ei anneta meille”",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/kotimaa/art-2000012484276.html"
-      },
-      {
-       "title": "Tommy Karf aloitti nälkälakon – Näin nopeasti syömättömyys alkaa tuhota kehoa",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/kotimaa/a/0447a213-bab9-43b8-a4b3-1ad07a0ec457"
-      },
-      {
-       "title": "Tommy Karf kertoo Ylelle, minkälaista perheen arki oli pakomatkalla",
+       "title": "Yleisradion päätoimittaja Riikka Räisänen on kuollut",
        "source": "Yle",
-       "url": "https://yle.fi/a/74-20261789"
+       "url": "https://yle.fi/a/74-20262968"
+      },
+      {
+       "title": "Ylen päätoimittaja Riikka Räisänen, 55, on kuollut",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/kotimaa/a/27110c91-0cbb-4181-bc0d-51bf2f70aa99"
+      },
+      {
+       "title": "Ylen Uutisten ja urheilun päätoimittaja Riikka Räisänen on kuollut",
+       "source": "Kaleva",
+       "url": "https://www.kaleva.fi/ylen-uutisten-ja-urheilun-paatoimittaja-riikka-rai/13815100"
       }
      ],
-     "news24": 38,
+     "news24": 20,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "eduskunta",
-     "traffic": "200+",
+     "term": "meghan sussexin herttuatar",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Eduskunta keksi säästökohteen: Lyhennetään 7 minuutin puheet viiteen",
+       "title": "Harry ja Meghan julkaisivat jouluisen perhepotretin – taustalla näkyy uusi Englannin-koti",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/harry-ja-meghan-julkaisivat-jouluisen-perhepotretin-taustalla-nakyy-uusi-englannin-koti/9436064"
+      },
+      {
+       "title": "Tämä joulukortti on monelle liikaa",
        "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/politiikka/a/c564bf2e-bdd6-46d1-9f98-4de02e6c8a33"
+       "url": "https://www.iltalehti.fi/kuninkaalliset/a/71228d99-9afa-4b43-b2b2-48424083ef7d"
       },
       {
-       "title": "Selkouutiset | keskiviikko 16.12.2026",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20262765"
-      },
-      {
-       "title": "Yksityiselämän suoja | Vihreät ja vasemmistoliitto vastustavat perustuslain nopeaa muuttamista",
-       "source": "HS.fi",
-       "url": "https://www.hs.fi/politiikka/art-2000012479156.html"
+       "title": "Harryn ja Meghanin joulukortti julki: Archie ja Lilibet käsi kädessä",
+       "source": "Newsner Suomi",
+       "url": "https://www.newsner.fi/viihde/harry-meghan-joulukortti-2026/"
       }
      ],
-     "news24": 23,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "koillissanomat",
-     "traffic": "500+",
+     "term": "m23",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Tankit huputettu, lounasta ei tällä viikolla saa – Wetteriltä vakuutetaan, että kyse on tilapäisestä häiriöstä",
-       "source": "Koillissanomat",
-       "url": "https://www.koillissanomat.fi/tankit-huputettu-lounasta-ei-talla-viikolla-saa-we/13813340"
+       "title": "Au Rwanda, la nomination d’une ministre des mines, pied de nez à l’Union européenne",
+       "source": "Le Monde.fr",
+       "url": "https://www.lemonde.fr/international/article/2026/12/16/au-rwanda-la-nomination-d-une-ministre-des-mines-pied-de-nez-a-l-union-europeenne_6822254_3210.html"
       },
       {
-       "title": "”Ennen vanhaan pystyttiin pelaamaan koripalloa koko liikuntatunti” — perheissä pitäisi kuusamolaisopettajan mukaan huolestua nuorten huonosta kunnosta",
-       "source": "Koillissanomat",
-       "url": "https://www.koillissanomat.fi/ennen-vanhaan-pystyttiin-pelaamaan-koripalloa-koko/13807530"
+       "title": "Conflit dans l'est de la RDC: l'UE renouvelle ses sanctions contre les Wazalendo",
+       "source": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261216-conflit-dans-l-est-de-la-rdc-l-ue-renouvelle-ses-sanctions-contre-les-wazalendo"
       },
       {
-       "title": "Pieksämäen lasten kunnosta paljastui karu totuus – yli puolet koululaisista kuuluu heikkokuntoisiin",
-       "source": "Pieksämäen Lehti",
-       "url": "https://www.pieksamaenlehti.fi/paikalliset/10044076"
+       "title": "L’Union européenne sanctionne Alice Uwase, directrice générale de l’Office rwandais des mines, pour son rôle présumé dans le trafic des minerais congolais",
+       "source": "Actualite.cd",
+       "url": "https://actualite.cd/2026/12/14/lunion-europeenne-sanctionne-alice-uwase-directrice-generale-de-loffice-rwandais-des"
       }
      ],
-     "news24": 8,
+     "news24": 9,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "psg – mamelodi",
+     "term": "south park",
      "traffic": "200+",
      "news": [
       {
-       "title": "PSG - Mamelodi Sundowns : une grande première dans l'histoire va être inaugurée lors de la finale",
-       "source": "Onze Mondial",
-       "url": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-une-grande-premiere-dans-lhistoire-va-etre-inauguree-lors-de-la-finale-1015564"
+       "title": "‘South Park’ Returns to Its Original Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’",
+       "source": "Yahoo News Singapore",
+       "url": "https://sg.news.yahoo.com/south-park-returns-original-name-162444770.html"
       },
       {
-       "title": "Palmarès et format de la Coupe intercontinentale : tous les vainqueurs depuis 1960",
-       "source": "TOP Mercato",
-       "url": "https://www.topmercato.com/2163039-palmares-coupe-intercontinentale/"
+       "title": "'South Park' Lays Off 'America' to Help Skydance Save Money",
+       "source": "Animation World Network",
+       "url": "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money"
       },
       {
-       "title": "Onze de départ à Al Rayyan",
-       "source": "Paris Saint-Germain",
-       "url": "https://www.psg.fr/content/composition-paris-saint-germain-mamelodi-sundowns-fc-road-to-the-final-by-visit-qatar-coupe-intercontinentale-de-la-fifa-2026/"
-      }
-     ],
-     "news24": 1,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 6,
-     "term": "aluevaltuusto",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "Eteläpohjalaiset testaavat, mitä arviointimenettelyssä voi tehdä – hyvinvointialuejohtaja: ”Näin demokratia toimii”",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20262516"
-      },
-      {
-       "title": "Lapualaiset saavatkin pitää terveyskeskuksensa – \"Mutta kuinka kauan se pysyy?\"",
-       "source": "Ilkka-Pohjalainen",
-       "url": "https://www.ilkkapohjalainen.fi/lapualaiset-saavatkin-pitaa-terveyskeskuksensa-mut/13810416"
-      },
-      {
-       "title": "Täpärä 30–29-äänestys ratkaisi – Näillä paikkakunnilla sote-palvelut säilyvät",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/politiikka/a/2d4b0ae5-43a6-4bd7-9cb5-adf93dea1d3e"
-      }
-     ],
-     "news24": 16,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 7,
-     "term": "osinkotuotto",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "Mikä on osinko? Irtoamispäivä, osinkotuotto ja verotus",
-       "source": "SalkunRakentaja",
-       "url": "https://www.salkunrakentaja.fi/osinko-opas/"
-      },
-      {
-       "title": "Constin tulosvaroitus: Kasvanut tilauskanta ei ehdi tämän vuoden tulokseksi",
-       "source": "SalkunRakentaja",
-       "url": "https://www.salkunrakentaja.fi/2026/12/consti-tulosvaroitus-2026/"
-      },
-      {
-       "title": "Constilta tulosvaroitus",
-       "source": "Kauppalehti",
-       "url": "https://www.kauppalehti.fi/uutiset/a/3f9e4a85-85c2-41d1-8567-98387fb4671f"
-      }
-     ],
-     "news24": 4,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 8,
-     "term": "vitamiini",
-     "traffic": "5000+",
-     "news": [
-      {
-       "title": "C-vitamiini tuhosi kiekkoilijan uran",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/jaakiekko/a/67e9f3dd-bc1b-4399-8459-af44befcbbba"
-      },
-      {
-       "title": "Suurilla D-vitamiiniannoksilla erikoinen vaikutus",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/terveysuutiset/a/7c0f520c-0024-4592-9d7f-371685b749c6"
-      },
-      {
-       "title": "Suurilla D-vitamiiniannoksilla erikoinen vaikutus – kasvu hidastui",
-       "source": "Voice.fi",
-       "url": "https://www.voice.fi/hyvinvointi/suurilla-d-vitamiiniannoksilla-erikoinen-vaikutus-kasvu-hidastui"
+       "title": "‘South Park’ Reverts To Original Name, Sets 2027 Return With Split 10-Episode Run",
+       "source": "Deadline",
+       "url": "https://deadline.com/2026/12/south-park-season-30-2027-episode-count-title-change-back-1237252087/"
       }
      ],
      "news24": 2,
@@ -205,47 +130,127 @@
      "days7": 1
     },
     {
-     "rank": 9,
-     "term": "suomi",
-     "traffic": "500+",
+     "rank": 6,
+     "term": "the odyssey",
+     "traffic": "100+",
      "news": [
       {
-       "title": "USU: Suomi ohitti muut maat sähkön hinnassa – Yksi muutos naapurissa selittää",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/kotimaa/a/95fec2f6-2b3b-4e49-897a-f62fe40963f9"
+       "title": "‘The Odyssey,’ ‘The Invite’ Top Nominations for London Critics’ Circle Film Awards",
+       "source": "The Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-the-invite-london-critics-circle-film-awards-1236779131/"
       },
       {
-       "title": "Olisitko uskonut? Sähkö on Suomessa Euroopan halvinta",
-       "source": "Etelä-Suomen Sanomat",
-       "url": "https://www.ess.fi/uutissuomalainen/10045720"
+       "title": "‘The Odyssey’ Leads London Critics’ Circle Film Award Nominations – Full List",
+       "source": "Deadline",
+       "url": "https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/"
       },
       {
-       "title": "USU: Suomessa on tänä vuonna ollut Euroopan halvinta pörssisähköä",
-       "source": "Verkkouutiset",
-       "url": "https://www.verkkouutiset.fi/a/usu-suomessa-on-tana-vuonna-ollut-euroopan-halvinta-porssisahkoa/"
+       "title": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
+       "source": "Variety",
+       "url": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/"
       }
      ],
-     "news24": 70,
+     "news24": 5,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "epäilty",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Oulun polkupyöräpuukottaja, 25, oikeuden eteen – näin epäilty reagoi",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/oulun-seutu/art-2000012483991.html"
+      },
+      {
+       "title": "Naapurit vaikenevat Kempeleessä: “Emme halua olla tässä millään tavalla mukana”",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/kotimaa/a/e3b66cfb-7904-422e-893c-34619f826fa8"
+      },
+      {
+       "title": "HS:n tiedot | Oulun epäilty polkupyöräpuukottaja lähetti aiemmin tappouhkauksen naiselle",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/alueet/art-2000012485149.html"
+      }
+     ],
+     "news24": 12,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "iivo niskanen",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Hiihto | Harri Kirvesniemi on ”oikeasti huolissaan” Iivo Niskasen tilanteesta",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/urheilu/art-2000012486408.html"
+      },
+      {
+       "title": "Nyt tuli uutta tietoa Iivo Niskasesta",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/maastohiihto/art-2000012485447.html"
+      },
+      {
+       "title": "Aitio: Iivo Niskanen \"karmivassa\" tilanteessa – entiseltä maajoukkuekaverilta lohduton lausunto",
+       "source": "SporttiUutiset.fi",
+       "url": "https://sporttiuutiset.fi/talvilajit/aitio-iivo-niskanen-karmivassa-tilanteessa-entiselta-maajoukkuekaverilta-lohduton-lausunto/"
+      }
+     ],
+     "news24": 4,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "ukrainan turvallisuuspalvelu",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Ukraina: Venäjä värvää jopa 14-vuotiaita tyttöjä myrkyttämään sotilaita",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/ulkomaat/art-2000012485102.html"
+      },
+      {
+       "title": "Venäjän uusi juoni tappaa Ukrainan sotilaita: Teinityttö kuristi 27-vuotiaan Serhiyn",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/venajan-uusi-juoni-tappaa-ukrainan-sotilaita-teinitytto-kuristi-27-vuotiaan-serhiyn/9436464"
+      },
+      {
+       "title": "Venäläisohjuksen sirpaleista löytyi uraania",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/venalaisohjuksen-sirpaleista-loytyi-uraania/"
+      }
+     ],
+     "news24": 2,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "juho-pekka rantala",
-     "traffic": "1000+",
+     "term": "suojelupoliisi",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Suosikkijuontaja jättää Ylen: “Lähden, jotta nuorempi saa pitää paikkansa”",
+       "title": "Jutteletko tästä asiasta älypuhelimella? Olet Venäjän kohteena, suojaudu",
        "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/viihdeuutiset/a/143f8228-60b3-419a-82f0-efda482ab9a0"
+       "url": "https://www.iltalehti.fi/politiikka/a/94629cc4-fedc-4a72-9c2a-912acf758b44"
       },
       {
-       "title": "IL: Juho-Pekka Rantala jättää Ylen – ytimekäs julkaisu",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/viihde/art-2000012484195.html"
+       "title": "Supo: Venäjä yrittänyt kaapata suomalaisten valtionhallinnon työntekijöiden pikaviestitilejä",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20262891"
+      },
+      {
+       "title": "Supo: Venäjä pyrkinyt kaappaamaan suomalaisten pikaviestitilejä",
+       "source": "Keskisuomalainen",
+       "url": "https://www.ksml.fi/uutissuomalainen/10050829"
       }
      ],
-     "news24": 3,
+     "news24": 6,
      "is_new": true,
      "days7": 1
     }
@@ -253,201 +258,276 @@
    "wiki": [
     {
      "rank": 1,
-     "title": "G20",
+     "title": "Akaton mies",
      "project": "fi.wikipedia",
-     "views": 5000,
+     "views": 6400,
      "is_new": true
     },
     {
      "rank": 2,
-     "title": "Samy Elbanna",
-     "project": "fi.wikipedia",
-     "views": 4100,
-     "is_new": true
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 5800,
+     "is_new": false
     },
     {
      "rank": 3,
-     "title": "Maija Kajanto",
+     "title": "Olga (laulaja)",
      "project": "fi.wikipedia",
-     "views": 3500,
+     "views": 4200,
      "is_new": true
     },
     {
      "rank": 4,
-     "title": "Sinä olet kohtaloni",
+     "title": "Elisabeth Haavisto",
      "project": "fi.wikipedia",
-     "views": 3000,
+     "views": 3300,
      "is_new": true
     },
     {
      "rank": 5,
-     "title": "Esko Rechardt",
-     "project": "fi.wikipedia",
-     "views": 2400,
+     "title": "Ah Meng",
+     "project": "en.wikipedia",
+     "views": 3000,
      "is_new": true
     },
     {
      "rank": 6,
-     "title": "Avengers: Doomsday",
-     "project": "en.wikipedia",
-     "views": 1900,
+     "title": "Mosku",
+     "project": "fi.wikipedia",
+     "views": 2300,
      "is_new": true
     },
     {
      "rank": 7,
-     "title": "Sairaan kaunis maailma",
+     "title": "Karoliina Partanen",
      "project": "fi.wikipedia",
-     "views": 1800,
+     "views": 2200,
      "is_new": true
     },
     {
      "rank": 8,
-     "title": "Ossi Ketola",
+     "title": "Linnan juhlat (elokuva)",
      "project": "fi.wikipedia",
-     "views": 1700,
-     "is_new": false
+     "views": 1900,
+     "is_new": true
     },
     {
      "rank": 9,
-     "title": "The Lord of the Rings: The Hunt for Gollum",
-     "project": "en.wikipedia",
-     "views": 1600,
+     "title": "Martti Järvinen",
+     "project": "fi.wikipedia",
+     "views": 1900,
      "is_new": true
     },
     {
      "rank": 10,
-     "title": "Joonas Bragge",
+     "title": "G20",
      "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": true
+     "views": 1800,
+     "is_new": false
     },
     {
      "rank": 11,
-     "title": "Alexi Laiho",
+     "title": "Ossi Ketola",
      "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": true
+     "views": 1400,
+     "is_new": false
     },
     {
      "rank": 12,
-     "title": "Roger Moore",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": true
-    },
-    {
-     "rank": 13,
      "title": "JonBenét Ramsey",
      "project": "fi.wikipedia",
      "views": 1400,
      "is_new": false
     },
     {
-     "rank": 14,
-     "title": "Mirjami Kuosmanen",
+     "rank": 13,
+     "title": "Niko Nousiainen",
      "project": "fi.wikipedia",
      "views": 1400,
      "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Ahti Kuoppala",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
     }
    ],
-   "wiki_date": "2026-12-15"
+   "wiki_date": "2026-12-16"
   },
   "US": {
    "trends": [
     {
      "rank": 1,
-     "term": "anthony mackie",
-     "traffic": "500+",
+     "term": "ali siddiq",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Anthony Mackie names which Marvel superheroes Lionel Messi, LeBron James, and Tom Brady would be",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/movies/articles/anthony-mackie-names-marvel-superheroes-114000984.html"
+       "title": "Ali Siddiq Is Having The Last Laugh—On His Own Terms",
+       "source": "Essence",
+       "url": "https://www.essence.com/entertainment/ali-siddiq-is-having-the-last-laugh-on-his-own-terms/"
       },
       {
-       "title": "Watch Anthony Mackie Hilariously Recast Avengers: Doomsday With Professional Athletes",
-       "source": "AOL.com",
-       "url": "https://www.aol.com/articles/watch-anthony-mackie-hilariously-recast-160833000.html"
+       "title": "Ali Siddiq builds comedy empire in Houston",
+       "source": "The Houston Defender",
+       "url": "https://defendernetwork.com/culture/ali-siddiq-houston-comedy-empire/"
       },
       {
-       "title": "Anthony Mackie: Leo Messi is Iron Man, Tom Brady is Steve Rodgers",
-       "source": "HITC",
-       "url": "https://www.hitc.com/anthony-mackie-names-which-marvel-superheroes-lionel-messi-lebron-james-and-tom-brady-would-be/"
+       "title": "Houston comedian Ali Siddiq gets unfiltered",
+       "source": "BlackPressUSA",
+       "url": "https://blackpressusa.com/houston-comedian-ali-siddiq-gets-unfiltered/"
       }
      ],
-     "news24": 53,
+     "news24": 10,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "psg",
-     "traffic": "2000+",
+     "term": "umaine",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Combien va toucher le PSG en cas de victoire à la Coupe intercontinentale ?",
-       "source": "L'Équipe",
-       "url": "https://www.lequipe.fr/Football/Actualites/Combien-va-toucher-le-psg-en-cas-de-victoire-a-la-coupe-intercontinentale/1751275"
+       "title": "Bomb threat reported at University of Maine",
+       "source": "WABI",
+       "url": "https://www.wabi.tv/2026/12/17/bomb-threat-reported-university-maine/"
       },
       {
-       "title": "À quelle chaîne & quelle heure voir PSG-Mamelodi, finale intercontinentale",
-       "source": "20 Minutes",
-       "url": "https://www.20minutes.fr/sport/football/4270327-20261216-psg-mamelodi-chaine-tv-heure-voir-finale-coupe-intercontinentale"
+       "title": "UMaine reports bomb threat, people told to avoid campus",
+       "source": "WMTW",
+       "url": "https://www.wmtw.com/article/umaine-reports-bomb-threat-people-told-to-avoid-campus/74730481"
       },
       {
-       "title": "Coupe intercontinentale : pourquoi le PSG veut (vraiment) briller en finale face au Mamelodi Sundowns",
-       "source": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/coupe-intercontinentale-pourquoi-le-psg-veut-vraiment-briller-en-finale-face-au-mamelodi-sundowns-20261215"
+       "title": "Bomb threat prompts evacuation at University of Maine",
+       "source": "WGME",
+       "url": "https://wgme.com/news/local/bomb-threat-prompts-evacuation-at-university-of-maine"
       }
      ],
-     "news24": 100,
+     "news24": 13,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "geep wade",
-     "traffic": "500+",
+     "term": "daniel radcliffe",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Clemson set to hire Big Ten staffer as team's new OL coach",
-       "source": "TigerNet",
-       "url": "https://www.tigernet.com/clemson-football/news/clemson-set-to-hire-big-ten-staffer-as-teams-new-ol-coach-50376"
+       "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/videos/cqn83d823z4no"
       },
       {
-       "title": "Clemson expected to hire Nebraska offensive line coach Geep Wade",
-       "source": "On3",
-       "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/clemson-expected-to-hire-nebraska-offensive-line-coach-geep-wade/"
+       "title": "Daniel Radcliffe Gave This One Key Piece of Advice to New Harry Potter Dominic McLaughlin (Exclusive)",
+       "source": "People.com",
+       "url": "https://people.com/daniel-radcliffe-gave-key-piece-advice-new-harry-potter-dominic-mclaughlin-exclusive-12363048"
       },
       {
-       "title": "Matt Luke discusses son Harrison Luke's decision to flip from Clemson to Georgia",
-       "source": "247Sports",
-       "url": "https://247sports.com/college/georgia/article/georgia-football-matt-luke-discusses-harrison-luke-flip-clemson-georgia-294469553/"
+       "title": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
+       "source": "The Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/"
       }
      ],
-     "news24": 17,
+     "news24": 34,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "travis kelce jason kelce parenting",
+     "term": "elina svitolina",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Elina Svitolina Announces Health Problems After Cancelling Plans Outside Europe",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/tennis/articles/elina-svitolina-announces-health-problems-194203069.html"
+      },
+      {
+       "title": "Elina Svitolina withdraws from upcoming event for ‘health reasons’ after interview backlash",
+       "source": "Tennis365",
+       "url": "https://www.tennis365.com/tennis-news/elina-svitolina-withdraws-upcoming-event-health-reasons"
+      },
+      {
+       "title": "Elina Svitolina pulls out of World Tennis League just before start of the event",
+       "source": "Tennis World USA",
+       "url": "https://www.tennisworldusa.org/tennis/news/WTA_Tennis/172424/elina-svitolina-pulls-out-of-world-tennis-league-just-before-start-of-the-event/"
+      }
+     ],
+     "news24": 20,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "401k",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Earn More Than $155,000 and Your 401(k) Catch-Up Loses Its Tax Deduction in 2027. For Workers 60 to 63, That’s $11,750 the IRS Requires to Go In as Roth",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/options/articles/earn-more-155-000-401-091804055.html"
+      },
+      {
+       "title": "AARP warns of sobering 401(k), IRA outlook",
+       "source": "TheStreet",
+       "url": "https://www.thestreet.com/retirement/aarp-warns-of-sobering-401k-ira-outlook"
+      },
+      {
+       "title": "How To Maximize The New 2027 IRS Retirement Limits And Catch-Ups",
+       "source": "Forbes",
+       "url": "https://www.forbes.com/sites/investor-hub/article/maximize-2027-irs-retirement-limits-catch-ups/"
+      }
+     ],
+     "news24": 54,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "house of lords",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+      },
+      {
+       "title": "Britain to replace House of Lords with an elected senate, prime minister says",
+       "source": "CNN",
+       "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
+      },
+      {
+       "title": "House of Lords to be scrapped says PM, as he sets out 10-year plan covering transport, housing and AI",
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/live/c6n4e8gd77yrt"
+      }
+     ],
+     "news24": 85,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "microsoft dropping legacy bios 2027",
      "traffic": "200+",
      "news": [
       {
-       "title": "Travis Kelce Talks About Parenting as He Watches Brother Jason Handle an Issue with Daughter Wyatt, 7",
-       "source": "People.com",
-       "url": "https://people.com/travis-kelce-talks-about-parenting-watches-jason-kelce-handle-issue-with-daughter-wyatt-12385278"
+       "title": "Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2 — moving to UEFI-only to support modern boot protections",
+       "source": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections"
       },
       {
-       "title": "Jason Kelce's AR-15-Style Laser Tag Gifts Leave Kylie Fuming",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/videos/kelces-142833113.html"
+       "title": "Microsoft warns that the next version of Windows will no longer boot on PCs with a legacy BIOS — UEFI firmware now a hard requirement from 2027",
+       "source": "Windows Central",
+       "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-warns-that-the-next-version-of-windows-will-no-longer-boot-on-pcs-with-a-legacy-bios-uefi-firmware-now-a-hard-requirement-from-2027"
       },
       {
-       "title": "Kylie Kelce Flips Out After Jason Buys AR-15 Laser Tag Guns for Kids' Christmas Gifts",
-       "source": "TMZ",
-       "url": "https://www.tmz.com/2026/12/16/kylie-jason-kelce-toy-gun-christmas-gift-dispute/"
+       "title": "Microsoft prepares to ditch BIOS PCs in Windows releases starting in 2027",
+       "source": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/Microsoft-prepares-to-ditch-BIOS-PCs-in-Windows-releases-starting-in-2027.1480309.0.html"
       }
      ],
      "news24": 0,
@@ -455,152 +535,77 @@
      "days7": 1
     },
     {
-     "rank": 5,
-     "term": "mann elementary",
-     "traffic": "500+",
-     "news": [
-      {
-       "title": "Child dies after crawling into HVAC duct at south St. Louis school",
-       "source": "FOX 2",
-       "url": "https://fox2now.com/news/missouri/child-dies-after-crawling-into-south-st-louis-school-hvac-duct/"
-      },
-      {
-       "title": "St. Louis police investigating death of child at elementary school",
-       "source": "KSDK",
-       "url": "https://www.ksdk.com/article/news/crime/st-louis-police-investigating-death-child-elementary-school/63-dd5a125f-e22e-49ad-b3ed-5e10a5242068"
-      },
-      {
-       "title": "Child dies after being found in HVAC system at Mann Elementary in St. Louis",
-       "source": "STLPR",
-       "url": "https://www.stlpr.org/news-briefs/2026-12-16/child-dies-hvac-system-mann-elementary"
-      }
-     ],
-     "news24": 8,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 6,
-     "term": "gemini titanium",
-     "traffic": "500+",
-     "news": [
-      {
-       "title": "Advancing frontier cyber defense with Gemini Titanium",
-       "source": "blog.google",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-      },
-      {
-       "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-       "source": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
-      },
-      {
-       "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
-       "source": "VentureBeat",
-       "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"
-      }
-     ],
-     "news24": 49,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 7,
-     "term": "cbc kids",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "My Letter To Santa",
-       "source": "CBC",
-       "url": "https://www.cbc.ca/kids/quizzes/my-letter-to-santa"
-      },
-      {
-       "title": "Deadline Approaching For Avon Children To Send Letters To Santa",
-       "source": "Patch",
-       "url": "https://patch.com/connecticut/avon/deadline-approaching-avon-children-send-letters-santa"
-      },
-      {
-       "title": "North Pole mail call! Emporia kids have until Sunday to write Santa",
-       "source": "Emporia Gazette",
-       "url": "https://www.emporiagazette.com/free/article_3c1a45ed-7ec9-41e6-8725-26d04184918e.html"
-      }
-     ],
-     "news24": 7,
-     "is_new": true,
-     "days7": 1
-    },
-    {
      "rank": 8,
-     "term": "jeanine pirro",
-     "traffic": "500+",
+     "term": "oil price today",
+     "traffic": "100+",
      "news": [
       {
-       "title": "DOJ debanking probe finds top US banks denied services based on Americans' political, religious views",
-       "source": "Fox Business",
-       "url": "https://www.foxbusiness.com/politics/doj-debanking-probe-finds-top-us-banks-denied-services-based-americans-political-religious-views"
+       "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
       },
       {
-       "title": "U.S. Attorney's Office Releases Debanking Report Finding President Trump and Other Americans Lost Financial Services Based on Political or Religious Views",
-       "source": "Department of Justice (.gov)",
-       "url": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other"
+       "title": "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows",
+       "source": "WSJ",
+       "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c"
       },
       {
-       "title": "Watch live: Pirro outlines probe of major banks over political debanking",
-       "source": "The Hill",
-       "url": "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/"
+       "title": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html"
       }
      ],
-     "news24": 14,
+     "news24": 10,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 9,
-     "term": "saber interactive game awards leak",
-     "traffic": "500+",
+     "term": "charlie korsmo",
+     "traffic": "100+",
      "news": [
       {
-       "title": "‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak",
-       "source": "Bloomberg.com",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak"
+       "title": "Child Actor from ‘Hook’ Recounts Thoughtful Gesture from Robin Williams (Exclusive)",
+       "source": "People.com",
+       "url": "https://people.com/child-actor-from-hook-recounts-thoughtful-gesture-from-robin-williams-exclusive-12292795"
       },
       {
-       "title": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview",
-       "source": "StarWars.com",
-       "url": "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer"
+       "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+       "source": "Variety",
+       "url": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/"
       },
       {
-       "title": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
-       "source": "Kotaku",
-       "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926"
+       "title": "‘Hook’ child actor reveals the advice he got from ‘very kind’ Robin Williams about surviving Hollywood",
+       "source": "Entertainment Weekly",
+       "url": "https://ew.com/hook-child-actor-reveals-advice-he-got-from-very-kind-robin-williams-12386842"
       }
      ],
-     "news24": 1,
+     "news24": 12,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "jordan rodgers",
-     "traffic": "1000+",
+     "term": "asa tribe",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
-       "source": "ESPN",
-       "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win"
+       "title": "Tribe called up to Test squad as McKinney heads home with fractured finger",
+       "source": "Cricinfo",
+       "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-tribe-called-up-to-test-squad-as-mckinney-heads-home-with-fractured-finger-1567338"
       },
       {
-       "title": "Can Shedeur Sanders be the Browns long-term answer at QB? What the stats, film say amid big offseason decision",
-       "source": "CBS Sports",
-       "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-long-term-qb-what-stats-film-offseason-decision/"
+       "title": "Who is England's new batter Asa Tribe?",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/cricket/articles/crn4kkjgej1xo"
       },
       {
-       "title": "Deion Sanders fires back at critics after Shedeur’s 2026 success",
-       "source": "NBC Sports",
-       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deion-sanders-fires-back-at-critics-after-shedeurs-2026-success"
+       "title": "South Africa v England: first men’s cricket Test, day one – live",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23c3188f0858ed602c28f7"
       }
      ],
-     "news24": 8,
+     "news24": 46,
      "is_new": true,
      "days7": 1
     }
@@ -610,354 +615,354 @@
      "rank": 1,
      "title": "Avengers: Doomsday",
      "project": "en.wikipedia",
-     "views": 266400,
+     "views": 503600,
      "is_new": false
     },
     {
      "rank": 2,
-     "title": "Jeff Bezos",
+     "title": "Ah Meng",
      "project": "en.wikipedia",
-     "views": 121700,
-     "is_new": false
+     "views": 183900,
+     "is_new": true
     },
     {
      "rank": 3,
-     "title": "Killing of JonBenét Ramsey",
+     "title": "Bucky Irving",
      "project": "en.wikipedia",
-     "views": 94900,
+     "views": 136800,
      "is_new": false
     },
     {
      "rank": 4,
-     "title": "Lee Majors",
+     "title": "Jeff Bezos",
      "project": "en.wikipedia",
-     "views": 87200,
+     "views": 93300,
      "is_new": false
     },
     {
      "rank": 5,
-     "title": "Killing of Jacky Jie Cai Liang",
+     "title": "Killing of JonBenét Ramsey",
      "project": "en.wikipedia",
-     "views": 77200,
+     "views": 81100,
      "is_new": false
     },
     {
      "rank": 6,
      "title": "Deaths in 2026",
      "project": "en.wikipedia",
-     "views": 69900,
+     "views": 67900,
      "is_new": false
     },
     {
      "rank": 7,
-     "title": "The Lord of the Rings: The Hunt for Gollum",
+     "title": "Dune: Part Three",
      "project": "en.wikipedia",
-     "views": 45600,
-     "is_new": true
+     "views": 66400,
+     "is_new": false
     },
     {
      "rank": 8,
-     "title": ".xyz",
+     "title": "Anna's Archive",
      "project": "en.wikipedia",
-     "views": 41600,
+     "views": 55200,
      "is_new": true
     },
     {
      "rank": 9,
      "title": "Killing of Alex Pretti",
      "project": "en.wikipedia",
-     "views": 40800,
-     "is_new": true
+     "views": 50800,
+     "is_new": false
     },
     {
      "rank": 10,
-     "title": "Raoni Metuktire",
+     "title": "Avengers: Secret Wars",
      "project": "en.wikipedia",
-     "views": 39200,
-     "is_new": true
+     "views": 49700,
+     "is_new": false
     },
     {
      "rank": 11,
-     "title": "John Bennett Ramsey",
+     "title": ".xyz",
      "project": "en.wikipedia",
-     "views": 37900,
+     "views": 48500,
      "is_new": false
     },
     {
      "rank": 12,
-     "title": "Warren Buffett",
+     "title": "Killing of Jacky Jie Cai Liang",
      "project": "en.wikipedia",
-     "views": 35900,
-     "is_new": true
+     "views": 39900,
+     "is_new": false
     },
     {
      "rank": 13,
-     "title": "Dune: Part Three",
+     "title": "Robert Downey Jr.",
      "project": "en.wikipedia",
-     "views": 35800,
+     "views": 39800,
      "is_new": true
     },
     {
      "rank": 14,
-     "title": "Trevor Lawrence",
+     "title": "MacKenzie Scott",
      "project": "en.wikipedia",
-     "views": 35400,
+     "views": 35000,
      "is_new": true
     },
     {
      "rank": 15,
-     "title": "Patsy Ramsey",
+     "title": "John Bennett Ramsey",
      "project": "en.wikipedia",
-     "views": 34200,
+     "views": 32000,
      "is_new": false
     },
     {
      "rank": 16,
-     "title": "Mason Rudolph (American football)",
+     "title": "List of Marvel Cinematic Universe films",
      "project": "en.wikipedia",
-     "views": 34200,
-     "is_new": true
-    },
-    {
-     "rank": 17,
-     "title": "G20",
-     "project": "en.wikipedia",
-     "views": 31200,
-     "is_new": true
-    },
-    {
-     "rank": 18,
-     "title": "Deen Castronovo",
-     "project": "en.wikipedia",
-     "views": 30000,
+     "views": 30200,
      "is_new": false
     },
     {
-     "rank": 19,
-     "title": "Justin Timberlake",
+     "rank": 17,
+     "title": "Patsy Ramsey",
+     "project": "en.wikipedia",
+     "views": 29800,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "Chris Jansing",
      "project": "en.wikipedia",
      "views": 29600,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Lee Majors",
+     "project": "en.wikipedia",
+     "views": 29200,
      "is_new": false
     },
     {
      "rank": 20,
-     "title": "Dick Van Dyke",
+     "title": "Tommy Castellanos",
      "project": "en.wikipedia",
-     "views": 28600,
-     "is_new": false
+     "views": 28500,
+     "is_new": true
     },
     {
      "rank": 21,
-     "title": "2026 Milwaukee mosque shooting",
+     "title": "Anna Anderson",
      "project": "en.wikipedia",
-     "views": 28000,
+     "views": 27900,
      "is_new": true
     },
     {
      "rank": 22,
-     "title": "Anya Taylor-Joy",
+     "title": "Bill Gothard",
      "project": "en.wikipedia",
-     "views": 27500,
+     "views": 27600,
      "is_new": true
     },
     {
      "rank": 23,
      "title": "Earth's inner core",
      "project": "en.wikipedia",
-     "views": 26200,
-     "is_new": true
+     "views": 26700,
+     "is_new": false
     },
     {
      "rank": 24,
      "title": "JSON-LD",
      "project": "en.wikipedia",
-     "views": 26100,
+     "views": 25900,
      "is_new": false
     },
     {
      "rank": 25,
-     "title": "RDFa",
+     "title": "Justin Timberlake",
      "project": "en.wikipedia",
-     "views": 25500,
+     "views": 25600,
      "is_new": false
     },
     {
      "rank": 26,
-     "title": "Zendaya",
+     "title": "Microdata (HTML)",
      "project": "en.wikipedia",
-     "views": 24600,
-     "is_new": true
+     "views": 25200,
+     "is_new": false
     },
     {
      "rank": 27,
-     "title": "Microdata (HTML)",
+     "title": "RDFa",
      "project": "en.wikipedia",
-     "views": 24100,
+     "views": 25200,
      "is_new": false
     },
     {
      "rank": 28,
-     "title": "Sandy Hook Elementary School shooting",
+     "title": "Sylvester Stallone",
      "project": "en.wikipedia",
-     "views": 24000,
+     "views": 23500,
      "is_new": true
     },
     {
      "rank": 29,
-     "title": "Lip plate",
-     "project": "en.wikipedia",
-     "views": 23000,
-     "is_new": true
-    },
-    {
-     "rank": 30,
-     "title": "Avengers: Secret Wars",
-     "project": "en.wikipedia",
-     "views": 22600,
-     "is_new": true
-    },
-    {
-     "rank": 31,
-     "title": "Farrah Fawcett",
-     "project": "en.wikipedia",
-     "views": 22300,
-     "is_new": false
-    },
-    {
-     "rank": 32,
-     "title": "List of Marvel Cinematic Universe films",
+     "title": "Lady Bird (film)",
      "project": "en.wikipedia",
      "views": 21700,
      "is_new": true
     },
     {
-     "rank": 33,
-     "title": "Lily-Rose Depp",
+     "rank": 30,
+     "title": "Drew Carey",
      "project": "en.wikipedia",
-     "views": 20900,
+     "views": 21600,
      "is_new": true
     },
     {
+     "rank": 31,
+     "title": "2026 Milwaukee mosque shooting",
+     "project": "en.wikipedia",
+     "views": 21400,
+     "is_new": false
+    },
+    {
+     "rank": 32,
+     "title": "Humboldt Broncos bus crash",
+     "project": "en.wikipedia",
+     "views": 21100,
+     "is_new": true
+    },
+    {
+     "rank": 33,
+     "title": "Anya Taylor-Joy",
+     "project": "en.wikipedia",
+     "views": 20800,
+     "is_new": false
+    },
+    {
      "rank": 34,
-     "title": "John Tuggle",
+     "title": "Raoni Metuktire",
      "project": "en.wikipedia",
      "views": 20700,
      "is_new": false
     },
     {
      "rank": 35,
-     "title": "Dario Amodei",
+     "title": "Jensen Huang",
      "project": "en.wikipedia",
-     "views": 20700,
+     "views": 19600,
      "is_new": true
     },
     {
      "rank": 36,
-     "title": "Nithya Raman",
+     "title": "Claudia Sheinbaum",
      "project": "en.wikipedia",
-     "views": 20400,
+     "views": 19400,
      "is_new": true
     },
     {
      "rank": 37,
-     "title": "Werwulf",
+     "title": "Dune (2021 film)",
      "project": "en.wikipedia",
-     "views": 20000,
+     "views": 19100,
      "is_new": true
     },
     {
      "rank": 38,
-     "title": "Bucky Irving",
-     "project": "en.wikipedia",
-     "views": 19500,
-     "is_new": true
-    },
-    {
-     "rank": 39,
-     "title": "Cameron Diaz",
-     "project": "en.wikipedia",
-     "views": 19300,
-     "is_new": false
-    },
-    {
-     "rank": 40,
-     "title": "Tiffani Thiessen",
-     "project": "en.wikipedia",
-     "views": 18700,
-     "is_new": true
-    },
-    {
-     "rank": 41,
-     "title": "Jake Lang",
+     "title": "Ansel Adams",
      "project": "en.wikipedia",
      "views": 18500,
      "is_new": false
     },
     {
-     "rank": 42,
-     "title": "Ansel Adams",
+     "rank": 39,
+     "title": "Magneto (film character)",
      "project": "en.wikipedia",
-     "views": 18000,
-     "is_new": false
-    },
-    {
-     "rank": 43,
-     "title": "Liam Coen",
-     "project": "en.wikipedia",
-     "views": 17700,
+     "views": 18400,
      "is_new": true
     },
     {
-     "rank": 44,
-     "title": "Mckenna Grace",
+     "rank": 40,
+     "title": "Rebecca Romijn",
      "project": "en.wikipedia",
-     "views": 17700,
-     "is_new": false
-    },
-    {
-     "rank": 45,
-     "title": "Sherrod Brown",
-     "project": "en.wikipedia",
-     "views": 17700,
+     "views": 18100,
      "is_new": true
     },
     {
-     "rank": 46,
-     "title": "Alan Cumming",
-     "project": "en.wikipedia",
-     "views": 17200,
-     "is_new": true
-    },
-    {
-     "rank": 47,
-     "title": "Moon",
+     "rank": 41,
+     "title": "Donald Trump",
      "project": "en.wikipedia",
      "views": 17100,
      "is_new": true
     },
     {
-     "rank": 48,
-     "title": "2026 G20 Miami summit",
+     "rank": 42,
+     "title": "Warren Buffett",
+     "project": "en.wikipedia",
+     "views": 17100,
+     "is_new": false
+    },
+    {
+     "rank": 43,
+     "title": "Mckenna Grace",
+     "project": "en.wikipedia",
+     "views": 17000,
+     "is_new": false
+    },
+    {
+     "rank": 44,
+     "title": "John Paul Getty III",
+     "project": "en.wikipedia",
+     "views": 17000,
+     "is_new": true
+    },
+    {
+     "rank": 45,
+     "title": "The Lord of the Rings: The Hunt for Gollum",
+     "project": "en.wikipedia",
+     "views": 16900,
+     "is_new": false
+    },
+    {
+     "rank": 46,
+     "title": "Timothy Busfield",
      "project": "en.wikipedia",
      "views": 16900,
      "is_new": true
     },
     {
-     "rank": 49,
-     "title": "The Voice (American TV series) season 30",
+     "rank": 47,
+     "title": "Dune: Part Two",
      "project": "en.wikipedia",
-     "views": 16800,
+     "views": 16600,
+     "is_new": true
+    },
+    {
+     "rank": 48,
+     "title": "Doctor Doom",
+     "project": "en.wikipedia",
+     "views": 16500,
+     "is_new": true
+    },
+    {
+     "rank": 49,
+     "title": "Diane Rehm",
+     "project": "en.wikipedia",
+     "views": 16400,
      "is_new": true
     },
     {
      "rank": 50,
-     "title": "Slayyyter",
+     "title": "Florence Pugh",
      "project": "en.wikipedia",
-     "views": 16600,
-     "is_new": false
+     "views": 16100,
+     "is_new": true
     }
    ],
-   "wiki_date": "2026-12-15"
+   "wiki_date": "2026-12-16"
   }
  },
  "errors": []
