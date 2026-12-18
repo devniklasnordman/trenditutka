@@ -1,0 +1,965 @@
+{
+ "date": "2026-12-18",
+ "fetched_at": "2026-12-18T12:41:14+00:00",
+ "geos": {
+  "FI": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "tappara",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Ilveksen U20-pojat porhaltavat neljän parhaan kannoilla, Tappara taistelee pudotuspeliviivan tuntumassa",
+       "source": "Aamulehti",
+       "url": "https://www.aamulehti.fi/urheilullista/art-2000012480850.html"
+      },
+      {
+       "title": "U20: Jalmari Melanen Ilveksen tehomiehenä",
+       "source": "Ilves",
+       "url": "https://www.ilves.com/otteluraportti-u20/u20-jalmari-melanen-ilveksen-tehomiehena/"
+      },
+      {
+       "title": "KalPan pakkiparit on laitettu täysin uusiksi illan Tappara-​peliin",
+       "source": "Savon Sanomat",
+       "url": "https://www.savonsanomat.fi/urheilu/10054898"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "erikoisjoukot",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Janne Lehtosen sanat Erikoisjoukot-voittajalle ärsyttävät katsojia – ”Aika heikko kommentti”",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/tv-ja-elokuvat/art-2000012488113.html"
+      },
+      {
+       "title": "Etenkin yksi Lauri Kaivoluodon kyky ällistytti Erikoisjoukoissa: “Meni ihan kylmikset”",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/tv-ja-leffat/a/c6cfd748-c02b-4a14-8bf4-1ffd4f80ec6b"
+      },
+      {
+       "title": "Erikoisjoukot-voittajan some räjähti – kanssakilpailijalta hätkähdyttävä kommentti",
+       "source": "Seiska.fi",
+       "url": "https://www.seiska.fi/katso/erikoisjoukot-voittajan-some-rajahti-kanssakilpailijalta-hatkahdyttava-kommentti/2356003"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "jääkiekon sm-liiga",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Kai Suikkanen tulistui SM-liigan jättiyllätyksen jälkeen – ”V***u”",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/sm-liiga/art-2000012487696.html"
+      },
+      {
+       "title": "Yleisö hylkäsi Ilveksen",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/smliiga/a/65a6f7d7-e364-49cd-abf8-efb3a4c168d5"
+      },
+      {
+       "title": "Miska Siikonen kanavoi Jim Carreyta: \"Se on vuosisadan temppu\" - LIIGA",
+       "source": "Jatkoaika",
+       "url": "https://www.jatkoaika.com/Haastattelu/Miska-Siikonen-kanavoi-Jim-Carreyta-Se-vuosisadan-temppu/189710"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "suomen pankin pääjohtaja",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Velkasuhde kiipeää lähes 100 prosenttiin – Synkkä arvio sopeutuksesta",
+       "source": "Kauppalehti",
+       "url": "https://www.kauppalehti.fi/uutiset/a/40819578-4e24-4ce6-bd8b-fe3751da759b"
+      },
+      {
+       "title": "Suomen talous kasvaa lähivuosina aiempaa nopeammin – velkasuhde uhkaa ylittää 100 prosenttia",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20263079"
+      },
+      {
+       "title": "Suomen Pankin pääjohtaja: Viimeistään nyt pitäisi herätyskellojen soida",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/suomen-pankin-paajohtaja-viimeistaan-nyt-pitaisi-heratyskellojen-soida/"
+      }
+     ],
+     "news24": 6,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "jokerit",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Maxime Fortier odottaa kaukaloon pääsyä uudessa seurassaan – ”Kaikki kehuivat Kärppiä ja kaupunkia”",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20262902"
+      },
+      {
+       "title": "Kärpät jysäytti: Hankki Jokerien kohutähden",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/smliiga/a/c8c78686-3ae7-4d48-8720-77d5e80a07cf"
+      },
+      {
+       "title": "Jääkiekko | Jokerit purki tähtipelaaja Maxime Fortierin sopimuksen",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/urheilu/art-2000012485695.html"
+      }
+     ],
+     "news24": 18,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "andy mccoy",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Andy McCoy pelastettiin viime hetkellä palavasta asunnosta – nojatuolit tulessa",
+       "source": "Uuno.fi",
+       "url": "https://www.uuno.fi/andy-mccoy-pelastettiin-viime-hetkella-palavasta-asunnosta-nojatuolit-tulessa/"
+      },
+      {
+       "title": "IL:n tiedot: Andy McCoyn asunnossa tulipalo",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/viihdeuutiset/a/daf0be0f-3744-423e-9a28-ae97c8e4e4ed"
+      },
+      {
+       "title": "Andy McCoy tulipalossa – palomiehet pelastivat!",
+       "source": "Seiska.fi",
+       "url": "https://www.seiska.fi/kotimaa/andy-mccoy-tulipalossa-palomiehet-pelastivat/2356163"
+      }
+     ],
+     "news24": 7,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "sari essayah",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Sari Essayah: Metsänomistajien päätösvaltaa on vahvistettava",
+       "source": "Maaseudun Tulevaisuus",
+       "url": "https://www.maaseuduntulevaisuus.fi/metsa/f8ee86d7-a9c8-4967-af75-db72debf3a29"
+      },
+      {
+       "title": "Riikilä | Karkaako valta suomalaisista metsistä oikeussaleihin?",
+       "source": "Metsälehti",
+       "url": "https://www.metsalehti.fi/kolumnit/riikila-karkaako-valta-suomalaisista-metsista-oikeussaleihin/"
+      },
+      {
+       "title": "Ministeri Sari Essayah: Metsäpolitiikasta hallitusneuvottelujen kynnyskysymys | Audiomedia Oy",
+       "source": "STT Info",
+       "url": "https://www.sttinfo.fi/tiedote/72593238/ministeri-sari-essayah-metsapolitiikasta-hallitusneuvottelujen-kynnyskysymys?publisherId=4627873&lang=fi"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "veho",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Tunnettu autoliike kriisissä – Osakekurssi pudonnut tänään jo 24,5 prosenttia",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/autouutiset/a/a7a36ee4-5ad6-4177-9881-157d4711852b"
+      },
+      {
+       "title": "Mersujen myynti Wetterillä loppuu",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20263178"
+      },
+      {
+       "title": "PÖRSSI: Wetterin syöksy syvenee – Helsingin pörssi sahaa",
+       "source": "Kauppalehti",
+       "url": "https://www.kauppalehti.fi/uutiset/a/2e496702-f213-4bdc-bf05-e003c3ae6c91"
+      }
+     ],
+     "news24": 5,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "adrian sutil",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Entistä F1-kuskia uhkaa vuosien vankeustuomio – Miljoonien vahingot",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/formulat/a/1756503f-0411-4a60-86eb-85c12382b898"
+      },
+      {
+       "title": "Entinen F1-kuljettaja oikeudessa – syyttäjän mukaan jopa 48 miljoonan euron vahingot",
+       "source": "Rallit.fi",
+       "url": "https://www.rallit.fi/entinen-f1-kuljettaja-oikeudessa-syyttajan-mukaan-jopa-48-miljoonan-euron-vahingot/"
+      },
+      {
+       "title": "He Raced in F1 But Now Faces 6 Years in Prison Over Car Fraud",
+       "source": "Yardbarker",
+       "url": "https://www.yardbarker.com/formula_one/articles/he_raced_in_f1_but_now_faces_6_years_in_prison_over_car_fraud/s1_17898_44727880"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "gerwyn price",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "World Darts Championship results: Third seed Gerwyn Price crashes out in round one",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/darts/articles/ckpdwwj6jqy3o"
+      },
+      {
+       "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+       "source": "PDC",
+       "url": "https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace/"
+      },
+      {
+       "title": "SMITH KNOCKS OUT PRICE!",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/general/videos/smith-knocks-price-222758884.html"
+      }
+     ],
+     "news24": 2,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Riikka Räisänen",
+     "project": "fi.wikipedia",
+     "views": 22900,
+     "is_new": true
+    },
+    {
+     "rank": 2,
+     "title": "ATMOS 2000",
+     "project": "en.wikipedia",
+     "views": 4300,
+     "is_new": true
+    },
+    {
+     "rank": 3,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 3900,
+     "is_new": false
+    },
+    {
+     "rank": 4,
+     "title": "Jouluksi kotiin (vuoden 1975 elokuva)",
+     "project": "fi.wikipedia",
+     "views": 3200,
+     "is_new": true
+    },
+    {
+     "rank": 5,
+     "title": "Irma Martinkauppi",
+     "project": "fi.wikipedia",
+     "views": 2000,
+     "is_new": true
+    },
+    {
+     "rank": 6,
+     "title": "NikoLa",
+     "project": "fi.wikipedia",
+     "views": 2000,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "Paavo Pentikäinen",
+     "project": "fi.wikipedia",
+     "views": 2000,
+     "is_new": true
+    },
+    {
+     "rank": 8,
+     "title": "Anna's Archive",
+     "project": "en.wikipedia",
+     "views": 1800,
+     "is_new": true
+    },
+    {
+     "rank": 9,
+     "title": "Häjyt (elokuva)",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 10,
+     "title": "Cristal Snow",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 11,
+     "title": "JonBenét Ramsey",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Jenni Poikelus",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 13,
+     "title": "Hannu-Pekka Holmström",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
+    }
+   ],
+   "wiki_date": "2026-12-17"
+  },
+  "US": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "tulsa king episode 10",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "‘Tulsa King’ Season 4 Finale Is a Can’t-Miss Showdown Before NYC Switch",
+       "source": "Men's Journal",
+       "url": "https://www.mensjournal.com/entertainment/tulsa-king-season-4-finale-preview-streaming-time-release-date"
+      },
+      {
+       "title": "'Tulsa King' Showrunner Teases Season 5's Move To New York Ahead Of Season 4 Finale",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html"
+      },
+      {
+       "title": "Garrett Hedlund previews Tulsa King Season 4 finale",
+       "source": "WJLA",
+       "url": "https://wjla.com/good-morning-washington/garrett-hedlund-previews-tulsa-king-season-4-finale"
+      }
+     ],
+     "news24": 2,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "snoop dogg oh christmas trees",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Snoop Dogg - Oh Christmas Trees! (EP)",
+       "source": "Wordplay Magazine",
+       "url": "https://www.wordplaymagazine.com/blog-1/2026/12/18/snoop-dogg-oh-christmas-trees-ep"
+      },
+      {
+       "title": "Snoop Dogg Shares Festival Release ‘Oh Christmas Trees’",
+       "source": "Clash Magazine",
+       "url": "https://www.clashmusic.com/news/snoop-dogg-shares-festival-release-oh-christmas-trees/"
+      },
+      {
+       "title": "Snoop Dogg releases Christmas EP",
+       "source": "The Music Universe",
+       "url": "https://themusicuniverse.com/snoop-dogg-releases-christmas-ep/"
+      }
+     ],
+     "news24": 4,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "qatar",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Photos: Qatar marks National Day with patriotic pride and public events",
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events"
+      },
+      {
+       "title": "Armenia premier to Qatar’s emir: I note with satisfaction the growing dynamics of cooperation between the two countries",
+       "source": "NEWS.am",
+       "url": "https://news.am/en/news/1082192"
+      },
+      {
+       "title": "Ahli Bank Q P S C : Ahlibank Celebrates Qatar National Day Honouring Qatar’s Heritage and National Identity",
+       "source": "www.marketscreener.com",
+       "url": "https://www.marketscreener.com/news/ahli-bank-q-p-s-c-ahlibank-celebrates-qatar-national-day-honouring-qatara-s-heritage-and-national-ce7850ddda8dfe25"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "mta",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Some MTA board members question fare increase amid affordability concerns",
+       "source": "Spectrum News NY1",
+       "url": "https://ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns"
+      },
+      {
+       "title": "NYC Transit Gets Pushback on Planned 4% Fare, Toll Boost in 2027",
+       "source": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/nyc-transit-gets-pushback-on-planned-4-fare-toll-boost-in-2027"
+      },
+      {
+       "title": "MTA board approves $23 billion budget, despite concerns the plan is balanced on expected fare hike | amNewYork",
+       "source": "amNewYork",
+       "url": "https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/"
+      }
+     ],
+     "news24": 29,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "mcgavock high school",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Nashville high school teacher on paid leave as district investigates assignment",
+       "source": "WSMV",
+       "url": "https://www.wsmv.com/2026/12/18/nashville-high-school-teacher-paid-leave-district-investigates-assignment/"
+      },
+      {
+       "title": "MNPS teacher on leave over assignment containing sexual innuendo, religious jokes",
+       "source": "WZTV",
+       "url": "https://fox17.com/news/local/mnps-teacher-on-leave-over-assignment-containing-sexual-innuendo-religious-jokes"
+      },
+      {
+       "title": "Nashville, Tennessee high school teacher on paid leave as district investigates assignment",
+       "source": "cedarnews.net",
+       "url": "https://cedarnews.net/newstasks/1299255/nashville-tennessee-high-school-teacher-paid-leave/"
+      }
+     ],
+     "news24": 8,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "luigi mangione",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+       "source": "NBC News",
+       "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576"
+      },
+      {
+       "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+       "source": "NPR",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
+      },
+      {
+       "title": "Luigi Mangione’s parents expected at sentencing, their first time in court",
+       "source": "WCAX",
+       "url": "https://www.wcax.com/2026/12/18/luigi-mangiones-parents-expected-sentencing-their-first-time-court/"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "indiana vs byu prediction",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "Indiana-BYU score predictions: Will Curt Cignetti get his comeuppance? - The Athletic",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-result-score/"
+      },
+      {
+       "title": "How to watch no. 9 BYU Football vs. no. 8 Indiana in the CFP Playoff",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/college-football/articles/watch-no-9-byu-football-115600389.html"
+      },
+      {
+       "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
+       "source": "ESPN",
+       "url": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp"
+      }
+     ],
+     "news24": 19,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "buffalo weather",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Autumn's Forecast: Rain, Snow and a Record: Buffalo's Friday Forecast Could Make History",
+       "source": "WKBW",
+       "url": "https://www.wkbw.com/weather/autumns-forecast-rain-snow-and-a-record-buffalos-friday-forecast-could-make-history"
+      },
+      {
+       "title": "The First Measurable Snow Is Heading To Western New York State",
+       "source": "Country 106.5 WYRK",
+       "url": "https://wyrk.com/western-new-york-measurable-snow-forecast/"
+      },
+      {
+       "title": "Buffalo Weather Forecast: Snow And Rain Chances Through Sunday",
+       "source": "Hoodline",
+       "url": "https://hoodline.com/2026/12/after-brief-break-buffalo-braces-for-friday-commute-and-unsettled-weekend/"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "blake hebert",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Notre Dame Dealt Unfortunate QB News Before College Football Playoff",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/college-football/articles/notre-dame-dealt-unfortunate-qb-205159054.html"
+      },
+      {
+       "title": "Blake Hebert's exit adds fuel to Notre Dame's looming quarterback portal dilemma",
+       "source": "Slap the Sign",
+       "url": "https://slapthesign.com/notre-dame-football-blake-hebert-transfer-portal-quarterback-cj-carr"
+      },
+      {
+       "title": "Notre Dame Football Offseason Tracker: Roster, Transfers and Coaching Changes",
+       "source": "Sports Illustrated",
+       "url": "https://www.si.com/college/notredame/football/notre-dame-football-offseason-roster-transfer-coaching-tracker"
+      }
+     ],
+     "news24": 8,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "celine dion",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "The Sweetest Photos of Céline Dion and Her 3 Sons René-Charles, and Twins Nelson and Eddy",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/sweetest-photos-c-line-dion-120200042.html"
+      },
+      {
+       "title": "Look Back at Céline Dion and René Angélil’s Love Story in Photos on What Would Have Been Their 32nd Anniversary",
+       "source": "People.com",
+       "url": "https://people.com/look-back-at-celine-dion-and-rene-angelil-marriage-photos-12386030"
+      },
+      {
+       "title": "Celine Dion shares rare photo with her 3 sons as she hints at ‘new chapter’ in her life",
+       "source": "Page Six",
+       "url": "https://pagesix.com/2026/12/17/parents/celine-dion-shares-rare-photo-with-her-3-sons-as-she-hints-at-new-chapter-in-her-life/"
+      }
+     ],
+     "news24": 42,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 404300,
+     "is_new": false
+    },
+    {
+     "rank": 2,
+     "title": "Howard Lutnick",
+     "project": "en.wikipedia",
+     "views": 126600,
+     "is_new": true
+    },
+    {
+     "rank": 3,
+     "title": "Ah Meng",
+     "project": "en.wikipedia",
+     "views": 92800,
+     "is_new": false
+    },
+    {
+     "rank": 4,
+     "title": "Jeff Bezos",
+     "project": "en.wikipedia",
+     "views": 92000,
+     "is_new": false
+    },
+    {
+     "rank": 5,
+     "title": "Killing of JonBenét Ramsey",
+     "project": "en.wikipedia",
+     "views": 73200,
+     "is_new": false
+    },
+    {
+     "rank": 6,
+     "title": "Anna's Archive",
+     "project": "en.wikipedia",
+     "views": 72900,
+     "is_new": false
+    },
+    {
+     "rank": 7,
+     "title": "Deaths in 2026",
+     "project": "en.wikipedia",
+     "views": 66800,
+     "is_new": false
+    },
+    {
+     "rank": 8,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 66700,
+     "is_new": false
+    },
+    {
+     "rank": 9,
+     "title": "Survivor 51",
+     "project": "en.wikipedia",
+     "views": 65800,
+     "is_new": true
+    },
+    {
+     "rank": 10,
+     "title": "Harvest now, decrypt later",
+     "project": "en.wikipedia",
+     "views": 65000,
+     "is_new": true
+    },
+    {
+     "rank": 11,
+     "title": "Bucky Irving",
+     "project": "en.wikipedia",
+     "views": 60600,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Avengers: Secret Wars",
+     "project": "en.wikipedia",
+     "views": 57400,
+     "is_new": false
+    },
+    {
+     "rank": 13,
+     "title": "Tommy Tuberville",
+     "project": "en.wikipedia",
+     "views": 49900,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Library Genesis",
+     "project": "en.wikipedia",
+     "views": 47100,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": ".xyz",
+     "project": "en.wikipedia",
+     "views": 39900,
+     "is_new": false
+    },
+    {
+     "rank": 16,
+     "title": "JSON-LD",
+     "project": "en.wikipedia",
+     "views": 29500,
+     "is_new": false
+    },
+    {
+     "rank": 17,
+     "title": "List of Marvel Cinematic Universe films",
+     "project": "en.wikipedia",
+     "views": 29500,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "Microdata (HTML)",
+     "project": "en.wikipedia",
+     "views": 29200,
+     "is_new": false
+    },
+    {
+     "rank": 19,
+     "title": "RDFa",
+     "project": "en.wikipedia",
+     "views": 29100,
+     "is_new": false
+    },
+    {
+     "rank": 20,
+     "title": "Epstein Files Transparency Act",
+     "project": "en.wikipedia",
+     "views": 28800,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "John Bennett Ramsey",
+     "project": "en.wikipedia",
+     "views": 28300,
+     "is_new": false
+    },
+    {
+     "rank": 22,
+     "title": "Patsy Ramsey",
+     "project": "en.wikipedia",
+     "views": 26300,
+     "is_new": false
+    },
+    {
+     "rank": 23,
+     "title": "Robert Downey Jr.",
+     "project": "en.wikipedia",
+     "views": 25400,
+     "is_new": false
+    },
+    {
+     "rank": 24,
+     "title": "House of Lords",
+     "project": "en.wikipedia",
+     "views": 23500,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Tommy Castellanos",
+     "project": "en.wikipedia",
+     "views": 23100,
+     "is_new": false
+    },
+    {
+     "rank": 26,
+     "title": "Anya Taylor-Joy",
+     "project": "en.wikipedia",
+     "views": 22400,
+     "is_new": false
+    },
+    {
+     "rank": 27,
+     "title": "Tom McClintock",
+     "project": "en.wikipedia",
+     "views": 21800,
+     "is_new": true
+    },
+    {
+     "rank": 28,
+     "title": "Nancy Mace",
+     "project": "en.wikipedia",
+     "views": 21200,
+     "is_new": true
+    },
+    {
+     "rank": 29,
+     "title": "Sylvester Stallone",
+     "project": "en.wikipedia",
+     "views": 20900,
+     "is_new": false
+    },
+    {
+     "rank": 30,
+     "title": "Dune (2021 film)",
+     "project": "en.wikipedia",
+     "views": 20500,
+     "is_new": false
+    },
+    {
+     "rank": 31,
+     "title": "I, Robot (film)",
+     "project": "en.wikipedia",
+     "views": 20400,
+     "is_new": true
+    },
+    {
+     "rank": 32,
+     "title": "Pamela Smart",
+     "project": "en.wikipedia",
+     "views": 19700,
+     "is_new": true
+    },
+    {
+     "rank": 33,
+     "title": "Justin Timberlake",
+     "project": "en.wikipedia",
+     "views": 19600,
+     "is_new": false
+    },
+    {
+     "rank": 34,
+     "title": "Ansel Adams",
+     "project": "en.wikipedia",
+     "views": 19100,
+     "is_new": false
+    },
+    {
+     "rank": 35,
+     "title": "John Kennedy (Louisiana politician)",
+     "project": "en.wikipedia",
+     "views": 19100,
+     "is_new": true
+    },
+    {
+     "rank": 36,
+     "title": "Dune: Part Two",
+     "project": "en.wikipedia",
+     "views": 18500,
+     "is_new": false
+    },
+    {
+     "rank": 37,
+     "title": "Killing of Jacky Jie Cai Liang",
+     "project": "en.wikipedia",
+     "views": 18300,
+     "is_new": false
+    },
+    {
+     "rank": 38,
+     "title": "MacKenzie Scott",
+     "project": "en.wikipedia",
+     "views": 18300,
+     "is_new": false
+    },
+    {
+     "rank": 39,
+     "title": "Jason Momoa",
+     "project": "en.wikipedia",
+     "views": 17600,
+     "is_new": true
+    },
+    {
+     "rank": 40,
+     "title": "Give Me Some Sugah",
+     "project": "en.wikipedia",
+     "views": 17400,
+     "is_new": true
+    },
+    {
+     "rank": 41,
+     "title": "Donald Trump",
+     "project": "en.wikipedia",
+     "views": 17000,
+     "is_new": false
+    },
+    {
+     "rank": 42,
+     "title": "Magneto (film character)",
+     "project": "en.wikipedia",
+     "views": 16900,
+     "is_new": false
+    },
+    {
+     "rank": 43,
+     "title": "Doctor Doom",
+     "project": "en.wikipedia",
+     "views": 16500,
+     "is_new": false
+    },
+    {
+     "rank": 44,
+     "title": "Killing of Alex Pretti",
+     "project": "en.wikipedia",
+     "views": 16400,
+     "is_new": false
+    },
+    {
+     "rank": 45,
+     "title": "Florence Pugh",
+     "project": "en.wikipedia",
+     "views": 16400,
+     "is_new": false
+    },
+    {
+     "rank": 46,
+     "title": "Claudia Sheinbaum",
+     "project": "en.wikipedia",
+     "views": 16200,
+     "is_new": false
+    },
+    {
+     "rank": 47,
+     "title": "Jeffrey Epstein",
+     "project": "en.wikipedia",
+     "views": 16100,
+     "is_new": true
+    },
+    {
+     "rank": 48,
+     "title": "Aaron Gordon",
+     "project": "en.wikipedia",
+     "views": 15900,
+     "is_new": true
+    },
+    {
+     "rank": 49,
+     "title": "United States",
+     "project": "en.wikipedia",
+     "views": 15900,
+     "is_new": true
+    },
+    {
+     "rank": 50,
+     "title": "Killing of Jacky Liang",
+     "project": "en.wikipedia",
+     "views": 15800,
+     "is_new": true
+    }
+   ],
+   "wiki_date": "2026-12-17"
+  }
+ },
+ "errors": [
+  "news24 FI: 3/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests",
+  "news24 US: 2/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests"
+ ]
+}
