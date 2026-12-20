@@ -1,256 +1,256 @@
 {
- "date": "2026-12-19",
- "fetched_at": "2026-12-19T12:00:15+00:00",
+ "date": "2026-12-20",
+ "fetched_at": "2026-12-20T12:10:56+00:00",
  "geos": {
   "FI": {
    "trends": [
     {
      "rank": 1,
-     "term": "2025",
-     "traffic": "500+",
+     "term": "kylä",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Netflixiin lisättiiin vuoden 2025 paras elokuva",
-       "source": "Episodi",
-       "url": "https://www.episodi.fi/uutiset/netflixiin-on-lisatty-vuoden-2025-paras-elokuva/"
+       "title": "Tämän pienen kylän nimi aiheuttaa hämmästystä",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/kotimaa/a/c688bbe6-9e99-448c-ac28-fdd629ea98e4"
       },
       {
-       "title": "Vuoden 2025 paras elokuva lähtee HBO Maxista perjantaina ja siirtyy heti Netflixiin",
-       "source": "Muropaketti.com",
-       "url": "https://muropaketti.com/elokuvat/elokuvauutiset/vuoden-2025-paras-elokuva-lahtee-hbo-maxista-perjantaina-ja-siirtyy-heti-netflixiin/"
+       "title": "IL: Turun lähellä olevan kylän nimi herättää ihmetystä",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/il-turun-lahella-olevan-kylan-nimi-herattaa-ihmetysta/"
       },
       {
-       "title": "Nyt Netflixissä: Leonardo DiCaprion elokuva valittiin Oscar-gaalassa vuoden 2025 parhaaksi",
-       "source": "Muropaketti.com",
-       "url": "https://muropaketti.com/elokuvat/elokuvauutiset/nyt-netflixissa-leonardo-dicaprion-elokuva-valittiin-oscar-gaalassa-vuoden-2025-parhaaksi/"
+       "title": "Juokslahdelle kunniamaininta Keski-Suomen Vuoden kylä -kilpailussa – Lapsiperheet ovat kylän voimavara",
+       "source": "Jämsän Seutu",
+       "url": "https://www.jamsanseutu.fi/uutiset/art-2000012489472.html"
       }
      ],
-     "news24": 49,
+     "news24": 16,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "eetu randelin",
+     "term": "mil mi-26",
      "traffic": "500+",
      "news": [
       {
-       "title": "Urheilucast: Eetu Randelin lähtökuopissa – Liiga-kilpailija tiukasti kintereillä!",
-       "source": "SuomiKiekko",
-       "url": "https://www.suomikiekko.com/2026/12/urheilucast-eetu-randelin-siirtymassa-liiga-kilpailijan-riveihin/"
+       "title": "Ukraina iski helikopteritehtaaseen – ainoa tuotantolinja koko Venäjällä",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/ukraina-iski-helikopteritehtaaseen-ainoa-tuotantolinja-koko-venajalla/"
       },
       {
-       "title": "Ässille karmeita uutisia: ykkösvahti leikkaukseen",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/sm-liiga/art-2000012485523.html"
+       "title": "Media: Putinin ilmavoimien hermokeskus tulessa",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/media-putinin-ilmavoimien-hermokeskus-tulessa/9434878"
       },
       {
-       "title": "Ässien Jan Bednář on sivussa ainakin kuukauden - LIIGA",
-       "source": "Jatkoaika",
-       "url": "https://www.jatkoaika.com/Uutiset/%C3%84ssien-Jan-Bedn%C3%A1%C5%99-sivussa-ainakin-kuukauden/189706"
+       "title": "Ukraina iski taas: Toinen osuma Molnija-droonien tehtaaseen alle viikossa",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/ukraina-iski-taas-toinen-osuma-molnija-droonien-tehtaaseen-alle-viikossa/"
       }
      ],
-     "news24": 6,
+     "news24": 1,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "mikkelin jukurit",
-     "traffic": "500+",
+     "term": "chicago blackhawks",
+     "traffic": "200+",
      "news": [
       {
-       "title": "MTV: Jukurit teki Jokerien kannattajista rikosilmoituksen - LIIGA",
-       "source": "Jatkoaika",
-       "url": "https://www.jatkoaika.com/Uutiset/MTV-Jukurit-teki-Jokerien-kannattajista-rikosilmoituksen/189737"
+       "title": "Antti Niemi, Blackhawks' goaltender during 2010 Stanley Cup run, dies at 43",
+       "source": "Chicago Sun-Times",
+       "url": "https://chicago.suntimes.com/blackhawks/2026/12/20/antti-niemi-death-blackhawks-goaltender-2010-stanley-cup"
       },
       {
-       "title": "Jokerit oli sössiä ison johtonsa Mikkelissä – narripaitojen fanit sekoilivat palohälytyksen",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20263270"
+       "title": "Niemi, Long-Time Sharks Goalie, Dies at 43",
+       "source": "San Jose Hockey Now",
+       "url": "https://sanjosehockeynow.com/san-jose-sharks-antti-niemi-death/"
       },
       {
-       "title": "Koko halli tyhjennettiin Mikkelissä – Näin Juuso Hahl kommentoi",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/smliiga/a/431efccb-37df-40a8-a072-e3449c8dc5f1"
+       "title": "Nurminen Honors Niemi for His Journey to NHL Success",
+       "source": "cwibc.co.id",
+       "url": "https://cwibc.co.id/en/nurminen-honors-niemi-nhl-journey"
       }
      ],
-     "news24": 5,
+     "news24": 12,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "tutkija",
-     "traffic": "2000+",
+     "term": "world rally car",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Suuri luuta lakaisee Suomessa – Tutkija kertoo suoraan, mitä nyt on edessä",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/politiikka/a/6592a2bb-b93b-47e5-810d-2ca2eb0ca466"
+       "title": "Ford makes key decision on its 2029 Rally1 car",
+       "source": "DirtFish",
+       "url": "https://dirtfish.com/rally/wrc/ford-makes-key-decision-on-its-2029-rally1-car/"
       },
       {
-       "title": "Lääkäri on havainnut työssään huolestuttavan ilmiön: \"Vain tyhjää\"",
-       "source": "mtvuutiset.fi",
-       "url": "https://www.mtvuutiset.fi/artikkeli/laakari-on-havainnut-tyossaan-huolestuttavan-ilmion-vain-tyhjaa/9436594"
+       "title": "Frustration turns to anger behind the scenes at Hyundai",
+       "source": "RallyJournal.com",
+       "url": "https://rallyjournal.com/frustration-turns-to-anger-behind-the-scenes-at-hyundai/"
       },
       {
-       "title": "Erikoislääkäri Samuli Nissinen on huolissaan sairaaloiden resurssien valumisesta hukkaan.\n🔗 https://www.mtvuutiset.fi/artikkeli/laakari-on-havainnut-tyossaan-huolestuttavan-ilmion-vain-tyhjaa/9436594",
-       "source": "Facebook",
-       "url": "https://www.facebook.com/mtvuutiset/posts/erikoisl%C3%A4%C3%A4k%C3%A4ri-samuli-nissinen-on-huolissaan-sairaaloiden-resurssien-valumisesta/1661715209317060/"
+       "title": "Hyundai: Fourmaux speaks openly about frustration and anger in the team",
+       "source": "rallye-magazin.de",
+       "url": "https://www.rallye-magazin.de/en/wrc/artikel/hyundai-fourmaux-spricht-offen-ueber-frust-und-aerger-im-team/"
       }
      ],
-     "news24": null,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "icecage",
-     "traffic": "100+",
+     "term": "salon seudun sanomat",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Ice Cagen tähti pulassa? Makwan Amirkhanilta viety titteli puhuttaa",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/kamppailulajit/a/bf1b1c8a-14f7-4971-a658-3f1219963d65"
+       "title": "Muistokirjoitus: Musiikintekijä oli monessa mukana",
+       "source": "SSS.fi",
+       "url": "https://www.sss.fi/2026/12/musiikintekija-oli-monessa-mukana/"
       },
       {
-       "title": "Huippuottelija Niko Aikonen Ice Cagen muutoksesta: ”En tiedä, onko niiden aika ohi”",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/kamppailulajit/art-2000012490517.html"
+       "title": "Remaxin piti myydä Salon messutontit – kaupunki maksoi 7 000 euron aloituspalkkion, mutta myynti jäikin Salon hoidettavaksi",
+       "source": "SSS.fi",
+       "url": "https://www.sss.fi/2026/12/salon-asuntomessut-luopui-kiinteistonvalittajasta-syy-jai-hamaraksi/"
       },
       {
-       "title": "Ice Cagessa suomalaisittain poikkeuksellisen kova kamppailu – huippuottelija nostaa esiin ennakkosuosikin vaarallisen vahvuuden",
-       "source": "Apu360",
-       "url": "https://www.apu.fi/artikkelit/ice-cagessa-suomalaisittain-poikkeuksellisen-kova-kamppailu-huippuottelija-nostaa-esiin-ennakkosuosikin-vaarallisen-vahvuuden"
+       "title": "Kela saa valtaa syynätä uusia tietoja suomalaisista",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/kelalle-uusia-valtuuksia-suorempi-paasy-laskuihin-ja-tilitietoihin/9437456"
       }
      ],
-     "news24": 1,
+     "news24": 33,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "aapeli räsänen",
+     "term": "makuja fi",
      "traffic": "200+",
      "news": [
       {
-       "title": "Tapparalta iso sopimusjulkaisu: \"Pelaaja, jota jokainen joukkue kaipaa\"",
-       "source": "Leijonat",
-       "url": "https://www.leijonat.com/2026/12/18/tapparalta-iso-sopimusjulkaisu-pelaaja-jota-jokainen-joukkue-kaipaa/"
-      },
-      {
-       "title": "Aapeli Räsänen jatkaa Tapparassa kevääseen 2029 saakka - LIIGA",
-       "source": "Jatkoaika",
-       "url": "https://www.jatkoaika.com/Uutiset/Aapeli-R%C3%A4s%C3%A4nen-jatkaa-Tapparassa-kev%C3%A4%C3%A4seen-2029-saakka/189721"
-      },
-      {
-       "title": "Tapparan GM Janne Vuorinen syyskaudesta: On tehty korjausliikkeitä",
+       "title": "Samppanjat jäävät hyllyille – huippuasiantuntija: Tästä syystä juuri nyt on hyvä aika ostaa",
        "source": "mtvuutiset.fi",
-       "url": "https://www.mtvuutiset.fi/videot/video/prog21193586"
+       "url": "https://www.mtvuutiset.fi/makuja/artikkeli/samppanjat-jaavat-hyllyille-huippuasiantuntija-tasta-syysta-juuri-nyt-on-hyva-aika-ostaa/9437506"
+      },
+      {
+       "title": "Asiantuntija: Tästä syystä nyt on hyvä hetki ostaa samppanjaa",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/videot/video/progfedcfd540a0326de5489"
+      },
+      {
+       "title": "Yksi juoma on joulusesongin suosikki – nämä ovat asiantuntijoiden juomasuositukset",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/makuja/artikkeli/yksi-juoma-on-joulusesongin-suosikki-nama-ovat-asiantuntijoiden-juomasuositukset/9436662"
       }
      ],
-     "news24": 6,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 7,
-     "term": "ukraina iski krimin siltaan",
-     "traffic": "5000+",
+     "term": "manchester united fc",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Ukraina iski jälleen Krimin siltaan – tämä tiedetään sen kunnosta",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/ulkomaat/art-2000012489718.html"
+       "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino"
       },
       {
-       "title": "Zelenskyi ehdottaa rauhanneuvottelujen jatkamista",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20010573/64-3-316272"
+       "title": "Raya: “We expect a very difficult game”",
+       "source": "Arsenal.com",
+       "url": "https://www.arsenal.com/news/raya-we-expect-a-very-difficult-game-aCOdU8k8OwiY"
       },
       {
-       "title": "Krimin maantiesilta on jo poikki – nyt Ukraina iski rautatiesiltaan",
-       "source": "Verkkouutiset",
-       "url": "https://www.verkkouutiset.fi/a/krimin-maantiesilta-on-jo-poikki-nyt-ukraina-iski-rautatiesiltaan/"
+       "title": "Rampant Gunners brace for embattled Red Devils",
+       "source": "Herald.co.zw",
+       "url": "https://www.heraldonline.co.zw/rampant-gunners-brace-for-embattled-red-devils/"
       }
      ],
-     "news24": null,
+     "news24": 3,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 8,
-     "term": "tallink",
-     "traffic": "100+",
+     "term": "harry potter",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "Pitbull esiintyy elokuussa Tallinnan Laululavalla",
-       "source": "Stara.fi",
-       "url": "https://www.stara.fi/2026/12/14/pitbull-esiintyy-elokuussa-tallinnan-laululavalla/"
+       "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
+       "source": "WSJ",
+       "url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377"
       },
       {
-       "title": "Mikäli räppihommat kiinnostelevat, tässä olisi oleellista informaatiota: Pitbull saapuu ensi vuonna Viron tantereelle",
-       "source": "Soundi",
-       "url": "https://www.soundi.fi/uutiset/mikali-rappihommat-kiinnostelevat-tassa-olisi-oleellista-informaatiota-pitbull-saapuu-ensi-vuonna-viron-tantereelle/"
+       "title": "‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls",
+       "source": "Variety",
+       "url": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/"
       },
       {
-       "title": "Pitbull saapuu Viroon – supertähti esiintyy Tallinnan Laululavalla elokuussa",
-       "source": "ePressi",
-       "url": "https://www.epressi.com/tiedotteet/matkailu/pitbull-saapuu-viroon-supertahti-esiintyy-tallinnan-laululavalla-elokuussa.html"
+       "title": "See the New Harry Potter Cast Side-by-Side with the Original Movie Stars at Their First Premieres",
+       "source": "People.com",
+       "url": "https://people.com/see-harry-potter-tv-film-cast-side-by-side-first-premiere-12390632"
       }
      ],
-     "news24": 1,
+     "news24": 8,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 9,
-     "term": "teemu suninen",
-     "traffic": "1000+",
+     "term": "dundee united fc",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Iso MM-ralliuutinen Suomelle: Sopimus lähellä",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/ralli/a/d8061add-bf08-483e-bdde-019824c9e87e"
+       "title": "Uncapped Aussie duo combine for match winner in Scotland, Carpenter’s dream season gets even better",
+       "source": "football360.com.au",
+       "url": "https://football360.com.au/aussies-abroad-sapsford-carpenter-kennedy/"
       },
       {
-       "title": "Teemu Sunisesta mahtava uutinen",
-       "source": "Rallit.fi",
-       "url": "https://www.rallit.fi/teemu-sunisesta-mahtava-uutinen/"
+       "title": "How Dylan Tait return inspired Dundee United to pivotal triumph – and were big shoes filled by hungry loan star?",
+       "source": "The Courier",
+       "url": "https://www.thecourier.co.uk/fp/sport/football/dundee-united/5642865/dylan-tait-dundee-united-kilmarnock-abdoulaye-yoro/"
       },
       {
-       "title": "Lähde: Teemu Suniselle avautumassa paikka rallin MM-sarjan pääluokassa?",
-       "source": "SuomiF1",
-       "url": "https://www.suomif1.com/2026/12/lahde-teemu-suniselle-avautumassa-paikka-rallin-mm-sarjan-paaluokassa/"
+       "title": "Zac attack: wannabe Socceroo keeps scoring in Scotland",
+       "source": "The Canberra Times",
+       "url": "https://www.canberratimes.com.au/story/9412302/zac-attack-wannabe-socceroo-keeps-scoring-in-scotland/"
       }
      ],
-     "news24": 4,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "scifi",
-     "traffic": "1000+",
+     "term": "россия",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Nyt Netflixissä: Melkein viiden tähden scifi-elokuva kannattaa katsoa ainakin kahdesti",
-       "source": "Muropaketti.com",
-       "url": "https://muropaketti.com/elokuvat/elokuvauutiset/nyt-netflixissa-melkein-viiden-tahden-scifi-elokuva-kannattaa-katsoa-ainakin-kahdesti/"
+       "title": "Триумф Трусовой и все ужасы чемпионата России. Кадр за кадром невероятного турнира фигуристов",
+       "source": "Sport24.ru",
+       "url": "https://sport24.ru/figureskating/photo-906602-foto-triumf-trusovoy-i-vse-uzhasy-chempionata-rossii-kadr-za-kadrom-neveroyatnogo-turnira-figuristov"
       },
       {
-       "title": "Michael Fassbender esittää avaruusolentoa – neljän tähden scifileffa saapuu jo nyt Netflixiin",
-       "source": "Episodi",
-       "url": "https://www.episodi.fi/uutiset/michael-fassbender-esittaa-avaruusolentoa-neljan-tahden-scifileffa-saapuu-jo-nyt-netflixiin/"
+       "title": "«Игнатова будет бороться за победу на чемпионатах мира и Европы, если у нее будет шанс там выступить» — Губерниев",
+       "source": "Sportbox",
+       "url": "https://news.sportbox.ru/Vidy_sporta/Figurnoe_katanie/spbnews_NI2398266_Ignatova_budet_borotsa_za_pobedu_na_chempionatah_mira_i_Jevropy_jesli_u_neje_budet_shans_tam_vystupit__Gubernijev"
       },
       {
-       "title": "Alicia Vikanderin tähdittämä scifielokuva Hope nousi Netflixin top kymppiin – 2,1 miljoonaa katselukertaa viikossa",
-       "source": "Episodi",
-       "url": "https://www.episodi.fi/uutiset/alicia-vikanderin-tahdittama-scifielokuva-hope-nousi-netflixin-top-kymppiin-21-miljoonaa-katselukertaa-viikossa/"
+       "title": "Теперь — двукратная! Трусова разгромила всех и победила на чемпионате России",
+       "source": "sport-express.net",
+       "url": "https://www.sport-express.net/figure-skating/chempionat-rossii/reviews/chempionat-rossii-po-figurnomu-kataniyu-2027-aleksandra-trusova-vyigrala-zoloto-v-zhenskom-odinochnom-katanii-19-dekabrya-2026-2488118/"
       }
      ],
-     "news24": 4,
+     "news24": null,
      "is_new": true,
      "days7": 1
     }
@@ -258,169 +258,402 @@
    "wiki": [
     {
      "rank": 1,
-     "title": "Avengers: Doomsday",
-     "project": "en.wikipedia",
-     "views": 3200,
-     "is_new": false
+     "title": "Isaac Sene",
+     "project": "fi.wikipedia",
+     "views": 8100,
+     "is_new": true
     },
     {
      "rank": 2,
-     "title": "Riikka Räisänen",
+     "title": "Sanna-Kaisa Palo",
      "project": "fi.wikipedia",
-     "views": 3100,
-     "is_new": false
+     "views": 4500,
+     "is_new": true
     },
     {
      "rank": 3,
-     "title": "Harri Gustafsberg",
+     "title": "Jorma Lillbacka",
      "project": "fi.wikipedia",
-     "views": 2600,
+     "views": 3900,
      "is_new": true
     },
     {
      "rank": 4,
-     "title": "Timo Vornanen",
+     "title": "Aili Ikonen",
+     "project": "fi.wikipedia",
+     "views": 3800,
+     "is_new": true
+    },
+    {
+     "rank": 5,
+     "title": "Jukka Perko",
+     "project": "fi.wikipedia",
+     "views": 3400,
+     "is_new": true
+    },
+    {
+     "rank": 6,
+     "title": "Omar Tugarev",
+     "project": "fi.wikipedia",
+     "views": 3000,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "Sirpa Kähkönen",
+     "project": "fi.wikipedia",
+     "views": 2900,
+     "is_new": true
+    },
+    {
+     "rank": 8,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 2800,
+     "is_new": false
+    },
+    {
+     "rank": 9,
+     "title": "Niko Aikonen",
+     "project": "fi.wikipedia",
+     "views": 2800,
+     "is_new": true
+    },
+    {
+     "rank": 10,
+     "title": "Essi Hellén",
+     "project": "fi.wikipedia",
+     "views": 2800,
+     "is_new": true
+    },
+    {
+     "rank": 11,
+     "title": "Tham Luangin luolan pelastusoperaatio",
      "project": "fi.wikipedia",
      "views": 2500,
      "is_new": true
     },
     {
-     "rank": 5,
-     "title": "Maskotti (elokuva)",
+     "rank": 12,
+     "title": "Sexmane",
      "project": "fi.wikipedia",
      "views": 2400,
      "is_new": true
     },
     {
-     "rank": 6,
-     "title": "Joonas Nurmi",
-     "project": "fi.wikipedia",
-     "views": 2200,
-     "is_new": true
-    },
-    {
-     "rank": 7,
-     "title": "2027 PDC World Darts Championship",
-     "project": "en.wikipedia",
-     "views": 2000,
-     "is_new": true
-    },
-    {
-     "rank": 8,
-     "title": "Viisikko",
+     "rank": 13,
+     "title": "Sebastian Rejman",
      "project": "fi.wikipedia",
      "views": 2000,
      "is_new": true
     },
     {
-     "rank": 9,
-     "title": "Andy McCoy",
+     "rank": 14,
+     "title": "Theo Kolehmainen",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Matti Leino (näyttelijä)",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": true
+    },
+    {
+     "rank": 16,
+     "title": "Matti Nives",
      "project": "fi.wikipedia",
      "views": 1700,
      "is_new": true
     },
     {
-     "rank": 10,
-     "title": "ATMOS 2000",
-     "project": "en.wikipedia",
-     "views": 1400,
-     "is_new": false
+     "rank": 17,
+     "title": "Matti Pikkujämsä",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
     },
     {
-     "rank": 11,
-     "title": "Ossi Ketola",
+     "rank": 18,
+     "title": "Ice Cage Fighting",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Masked Singer Suomi (8. tuotantokausi)",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Olli Ahvenlahti",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "Aleksi Mäntykivi",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Irina (laulaja)",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Sani Brännfors",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 24,
+     "title": "Magamed Gadiev",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Tom Lindholm",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 26,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 27,
+     "title": "Teemu Packalén",
      "project": "fi.wikipedia",
      "views": 1300,
      "is_new": true
     },
     {
-     "rank": 12,
-     "title": "Jeffrey Epstein",
+     "rank": 28,
+     "title": "Elias Kaskinen",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 29,
+     "title": "Vaihtokaupat",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 30,
+     "title": "JonBenét Ramsey",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 31,
+     "title": "Antti Sarpila",
      "project": "fi.wikipedia",
      "views": 1200,
      "is_new": true
     },
     {
-     "rank": 13,
-     "title": "JonBenét Ramsey",
+     "rank": 32,
+     "title": "Harri Kivi",
      "project": "fi.wikipedia",
      "views": 1200,
-     "is_new": false
+     "is_new": true
     }
    ],
-   "wiki_date": "2026-12-18"
+   "wiki_date": "2026-12-19"
   },
   "US": {
    "trends": [
     {
      "rank": 1,
-     "term": "england vs south africa",
-     "traffic": "500+",
+     "term": "democrats warn social security recipients",
+     "traffic": "100+",
      "news": [
       {
-       "title": "South Africa vs England LIVE: First Test, day three, Johannesburg - cricket score & updates",
-       "source": "BBC",
-       "url": "https://www.bbc.com/sport/cricket/live/c4gyk2zez41t"
+       "title": "Oversight Democrats allege administration is hiding poor SSA customer service",
+       "source": "Nextgov/FCW",
+       "url": "https://www.nextgov.com/digital-government/2026/12/oversight-democrats-allege-administration-hiding-poor-ssa-customer-service/417770/"
       },
       {
-       "title": "England bowler Sonny Baker backs up 'absolutely remarkable' £2m IPL price tag with strong display vs South Africa",
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/cricket/news/13625393/england-bowler-sonny-baker-backs-up-absolutely-remarkable-lb2m-ipl-price-tag-with-strong-display-vs-south-africa"
+       "title": "Democrats Warn Social Security Recipients About Risk of Fraud and Abuse",
+       "source": "Newsweek",
+       "url": "https://www.newsweek.com/democrats-warn-social-security-recipients-about-risk-of-fraud-and-abuse-12842459"
       },
       {
-       "title": "England in control after Baker spearheads ruthless bowling display",
-       "source": "Cricinfo",
-       "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report"
+       "title": "Press Release: Amo Leads 139 House Democrats in Letter on Social Security Staffing Reductions",
+       "source": "Quiver Quantitative",
+       "url": "https://www.quiverquant.com/news/Press+Release%3A+Amo+Leads+139+House+Democrats+in+Letter+on+Social+Security+Staffing+Reductions"
       }
      ],
-     "news24": 19,
+     "news24": 3,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "weather miami",
+     "term": "new york state police",
      "traffic": "100+",
      "news": [
       {
-       "title": "FAA: Ground stop issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
-       "source": "WSVN",
-       "url": "https://wsvn.com/news/local/miami-dade/fort-lauderdale-airport-ground-stop/"
+       "title": "State trooper accused of violating court order, charged with criminal contempt",
+       "source": "WSYR",
+       "url": "https://www.localsyr.com/news/local-news/state-trooper-criminal-contempt/"
       },
       {
-       "title": "More heavy rain targets South Florida after Fort Lauderdale sees 3rd-wettest December day",
-       "source": "FOX Weather",
-       "url": "https://www.foxweather.com/weather-news/more-heavy-rain-targets-south-florida-after-fort-lauderdale-sees-3rd-wettest-december-day"
+       "title": "State Police arrest Trooper for Criminal Contempt",
+       "source": "Oswego County Today",
+       "url": "https://oswegocountytoday.com/news/state-police-arrest-trooper-for-criminal-contempt/"
       },
       {
-       "title": "Cooler, drier weather coming to South Florida this weekend",
-       "source": "Sun Sentinel",
-       "url": "https://www.sun-sentinel.com/2026/12/18/cooler-drier-weather-coming-to-south-florida-this-weekend/"
+       "title": "State Police Arrest Troop D Trooper",
+       "source": "WKTV",
+       "url": "https://www.wktv.com/news/crime/state-police-arrest-troop-d-trooper/article_93e01297-1db1-4b40-ab8d-bbed4a1f3deb.html"
       }
      ],
-     "news24": 1,
+     "news24": 30,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "andrew hayes case",
+     "term": "cnn news",
      "traffic": "200+",
      "news": [
       {
-       "title": "Andrew Hayes released after murder conviction dismissed",
-       "source": "WREG.com",
-       "url": "https://wreg.com/news/local/man-da-says-was-wrongfully-convicted-due-back-in-court/"
+       "title": "Trump Country Democrats will change the House — and the party",
+       "source": "CNN",
+       "url": "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election"
       },
       {
-       "title": "16 years after being wrongfully convicted, Andrew Hayes is going home for the holidays",
-       "source": "Daily Memphian",
-       "url": "https://dailymemphian.com/article/69617/andrew-hayes-memphis-public-safety-wrongful-conviction"
+       "title": "For the good of the Party",
+       "source": "Daily Kos",
+       "url": "https://www.dailykos.com/stories/2026/12/17/800143399/community/for-the-good-of-the-party/"
       },
       {
-       "title": "Nearly 20 years after murder conviction, Tennessee man exonerated",
-       "source": "NewsNation",
-       "url": "https://www.newsnationnow.com/crime/wrongly-convicted-man-exonerated-andrew-hayes/"
+       "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+      }
+     ],
+     "news24": 13,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "donald trump cuba",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+      },
+      {
+       "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
+       "source": "WSJ",
+       "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd"
+      },
+      {
+       "title": "Why a Cuba operation may not be as clean as the Venezuela raid",
+       "source": "CNN",
+       "url": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela"
+      }
+     ],
+     "news24": 8,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "ncis",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "‘NCIS’ Is Officially Returning in 2027 With a Very Big Twist",
+       "source": "Collider",
+       "url": "https://collider.com/ncis-franchise-2027-cbs-comeback/"
+      },
+      {
+       "title": "‘NCIS’ Just Made Its Most Frustrating Choice With Season 24",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/tv/articles/ncis-just-made-most-frustrating-191505600.html"
+      },
+      {
+       "title": "‘NCIS’ Photos: Knight Goes Undercover in a Women’s Prison",
+       "source": "TV Insider",
+       "url": "https://www.tvinsider.com/gallery/ncis-season-24-episode-9-knight-undercover-prison-photos/"
+      }
+     ],
+     "news24": 12,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "philadelphia phillies",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "This Area Could Be a Surprising Strength for Phillies Next Year",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/mlb/articles/area-could-surprising-strength-phillies-220002374.html"
+      },
+      {
+       "title": "2027 Dynasty Outlooks: Philadelphia Phillies",
+       "source": "Prospects Live",
+       "url": "https://www.prospectslive.com/2027-dynasty-outlooks-philadelphia-phillies/"
+      },
+      {
+       "title": "One Major Reason Phillies Will Be Better in 2027 Than 2026",
+       "source": "Sports Illustrated",
+       "url": "https://www.si.com/mlb/phillies/onsi/one-major-reason-phillies-will-be-better-in-2027-than-2026"
+      }
+     ],
+     "news24": 57,
+     "is_new": false,
+     "days7": 2
+    },
+    {
+     "rank": 7,
+     "term": "antti niemi died",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Antti Niemi, Blackhawks' goaltender during 2010 Stanley Cup run, dies at 43",
+       "source": "Chicago Sun-Times",
+       "url": "https://chicago.suntimes.com/blackhawks/2026/12/20/antti-niemi-death-blackhawks-goaltender-2010-stanley-cup"
+      },
+      {
+       "title": "Stanley Cup champion Antti Niemi dead at 43",
+       "source": "New York Post",
+       "url": "https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/"
+      },
+      {
+       "title": "Niemi, Long-Time Sharks Goalie, Dies at 43",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nhl/articles/niemi-long-time-sharks-goalie-113851716.html"
       }
      ],
      "news24": 4,
@@ -428,177 +661,77 @@
      "days7": 1
     },
     {
-     "rank": 4,
-     "term": "adrian sutil",
-     "traffic": "100+",
-     "news": [
-      {
-       "title": "Jail time looms for ex-F1 driver as Christian Horner to Ferrari problem raised – RacingNews365 Review",
-       "source": "RacingNews365",
-       "url": "https://racingnews365.com/jail-time-looms-for-exf1-driver-as-christian-horner-to-ferrari-problem-raised-racingnews365-review"
-      },
-      {
-       "title": "Ex-F1 Driver Could Face Six-Year Prison Sentence Amid Allegations of $51 Million Luxury Car Fraud",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/news/us/articles/ex-f1-driver-could-face-163502178.html"
-      },
-      {
-       "title": "F1 news: Ex-F1 driver faces six years in jail amid Elvis car mystery",
-       "source": "Speedcafe.com",
-       "url": "https://speedcafe.com/f1-news-2026-adrian-sutil-court-case-fraud-what-happened-elvis-car-mercedes-supercars-latest-why/"
-      }
-     ],
-     "news24": 19,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 5,
-     "term": "rosie o'donnell daughter chelsea released",
-     "traffic": "100+",
-     "news": [
-      {
-       "title": "Rosie O’Donnell Says She’s ‘So Proud’ of Daughter Chelsea After She Is Released from Prison",
-       "source": "People.com",
-       "url": "https://people.com/rosie-odonnell-says-so-proud-daughter-chelsea-after-she-is-released-from-prison-12395461"
-      },
-      {
-       "title": "Rosie O’Donnell celebrates daughter's release from prison: Why was she behind bars?",
-       "source": "The News International",
-       "url": "https://www.thenews.com.pk/amp/1428266-rosie-odonnell-celebrates-daughters-release-from-prison-why-was-she-behind-bars"
-      },
-      {
-       "title": "Rosie O’Donnell Celebrates Daughter Chelsea’s Release From Prison After Years of Estrangement",
-       "source": "JubileeCast",
-       "url": "https://www.jubileecast.com/articles/42016/20261219/rosie-o-donnell-celebrates-daughter-chelsea-s-release-from-prison-after-years-of-estrangement.htm"
-      }
-     ],
-     "news24": 1,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 6,
-     "term": "automatic military draft registration 2026",
-     "traffic": "5000+",
-     "news": [
-      {
-       "title": "Automatic draft registration to start Friday with no plan in place",
-       "source": "The Hill",
-       "url": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/"
-      },
-      {
-       "title": "Military draft 2026. Who is automatically registered, what is the age limit?",
-       "source": "Delawareonline.com",
-       "url": "https://www.delawareonline.com/story/news/2026/12/18/us-military-draft-2026-automatic-registration-age-limit-selective-service-exemptions-who-is-exempt/93296905007/"
-      },
-      {
-       "title": "The U.S. Will Automatically Register All Young Men in the Military Draft Database Starting Soon—Here’s What to Know",
-       "source": "Reader's Digest",
-       "url": "https://www.rd.com/article/automatically-register-military-draft-database/"
-      }
-     ],
-     "news24": 1,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 7,
-     "term": "william kate leaving christmas lunch",
-     "traffic": "2000+",
-     "news": [
-      {
-       "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
-       "source": "Town & Country Magazine",
-       "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/"
-      },
-      {
-       "title": "Why Prince George, Princess Charlotte and Prince Louis Didn’t Attend Grandpa King Charles’ Christmas Lunch",
-       "source": "People.com",
-       "url": "https://people.com/why-prince-george-princess-charlotte-prince-louis-did-not-attend-christmas-lunch-12385750"
-      },
-      {
-       "title": "Is this why Prince William and Princess Kate left King Charles's lunch in separate cars?",
-       "source": "HELLO!",
-       "url": "https://www.hellomagazine.com/royalty/941622/real-reason-prince-william-kate-middleton-left-buckingham-palace-separate-cars/"
-      }
-     ],
-     "news24": null,
-     "is_new": true,
-     "days7": 1
-    },
-    {
      "rank": 8,
-     "term": "brentford vs newcastle",
+     "term": "solstice 2026",
      "traffic": "500+",
      "news": [
       {
-       "title": "Brentford vs Newcastle LIVE! Premier League match updates, news and score",
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/live-blog/13610623/brentford-vs-newcastle-live-premier-league-match-updates-news-and-score"
+       "title": "Short Story",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html"
       },
       {
-       "title": "Brentford v Newcastle United: Premier League – live",
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live"
+       "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+       "source": "Phys.org",
+       "url": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html"
       },
       {
-       "title": "Brentford vs Newcastle United: Premier League preview, team news, stats & head-to-head",
-       "source": "BBC",
-       "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt"
+       "title": "11 winter solstice celebrations in Maine",
+       "source": "The Portland Press Herald",
+       "url": "https://www.pressherald.com/2026/12/16/11-winter-solstice-celebrations-in-maine/"
       }
      ],
-     "news24": 67,
+     "news24": 20,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 9,
-     "term": "philadelphia phillies",
-     "traffic": "200+",
+     "term": "weather miami",
+     "traffic": "100+",
      "news": [
       {
-       "title": "This Phillies Right-Hander Could Be Most Affected By MLB Lockout",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/mlb/articles/phillies-hander-could-most-affected-150004120.html"
+       "title": "A chilly but dry weekend ahead",
+       "source": "WTNH.com",
+       "url": "https://www.wtnh.com/weather/todays-connecticut-forecast/mostly-quiet-through-the-weekend/"
       },
       {
-       "title": "Phillies Face Nola Contract Concerns Amid MLB Lockout",
-       "source": "Limapagi",
-       "url": "https://www.limapagi.id/en/phillies-nola-contract-lockout"
+       "title": "Gorgeous Sunday ahead, already watching a storm for Christmas week",
+       "source": "WKRN News 2",
+       "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-19-2026/"
       },
       {
-       "title": "Phillies Veteran Pitcher Correctly Not on Worst Contract List",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/mlb/phillies/onsi/phillies-veteran-pitcher-correctly-not-on-worst-contract-list"
+       "title": "A warm weekend followed by snow?",
+       "source": "KVOA",
+       "url": "https://www.kvoa.com/weather/a-warm-weekend-followed-by-snow/article_27f434fe-bdcd-4426-954a-00a4dfa3ca20.html"
       }
      ],
-     "news24": 50,
-     "is_new": true,
-     "days7": 1
+     "news24": 3,
+     "is_new": false,
+     "days7": 2
     },
     {
      "rank": 10,
-     "term": "venezuelan oil shipments to china",
-     "traffic": "500+",
+     "term": "fiorentina vs bologna",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
-       "source": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-bound-tankers-with-venezuelan-oil-southeast-asia-nicolas-maduro"
+       "title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt"
       },
       {
-       "title": "US Pursues Venezuelan Oil Deals as China Reroutes Tankers",
-       "source": "Peradaban.id",
-       "url": "https://peradaban.id/en/venezuela-oil-china-tanker-rerouting"
+       "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
+       "source": "Sports Mole",
+       "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html"
       },
       {
-       "title": "Venezuelan Oil Tankers Divert From China to Southeast Asia",
-       "source": "BeritaJejaring.co.id",
-       "url": "https://beritajejaring.co.id/en/venezuelan-oil-tankers-divert-southeast-asia"
+       "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
+       "source": "OneFootball",
+       "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070"
       }
      ],
-     "news24": 1,
+     "news24": 27,
      "is_new": true,
      "days7": 1
     }
@@ -608,358 +741,357 @@
      "rank": 1,
      "title": "Avengers: Doomsday",
      "project": "en.wikipedia",
-     "views": 516800,
+     "views": 412000,
      "is_new": false
     },
     {
      "rank": 2,
-     "title": "Jeff Bezos",
+     "title": "Dune: Part Three",
      "project": "en.wikipedia",
-     "views": 115500,
+     "views": 122400,
      "is_new": false
     },
     {
      "rank": 3,
-     "title": "Dune: Part Three",
+     "title": "Going postal",
      "project": "en.wikipedia",
-     "views": 109300,
-     "is_new": false
+     "views": 118200,
+     "is_new": true
     },
     {
      "rank": 4,
-     "title": "Avengers: Secret Wars",
+     "title": "Bear Bachmeier",
      "project": "en.wikipedia",
-     "views": 101200,
-     "is_new": false
+     "views": 92800,
+     "is_new": true
     },
     {
      "rank": 5,
-     "title": "Killing of JonBenét Ramsey",
+     "title": "Avengers: Secret Wars",
      "project": "en.wikipedia",
-     "views": 66900,
+     "views": 83700,
      "is_new": false
     },
     {
      "rank": 6,
-     "title": "Harvest now, decrypt later",
+     "title": "Kirk Ferentz",
      "project": "en.wikipedia",
-     "views": 66500,
-     "is_new": false
+     "views": 77900,
+     "is_new": true
     },
     {
      "rank": 7,
-     "title": "Howard Lutnick",
+     "title": "Kalani Sitake",
      "project": "en.wikipedia",
-     "views": 66400,
-     "is_new": false
+     "views": 73000,
+     "is_new": true
     },
     {
      "rank": 8,
-     "title": "Deaths in 2026",
+     "title": "Luigi Mangione",
      "project": "en.wikipedia",
-     "views": 66300,
+     "views": 63100,
      "is_new": false
     },
     {
      "rank": 9,
-     "title": "Luigi Mangione",
+     "title": "Deaths in 2026",
      "project": "en.wikipedia",
-     "views": 61400,
-     "is_new": true
+     "views": 61600,
+     "is_new": false
     },
     {
      "rank": 10,
-     "title": "Lucille Ball",
+     "title": "Killing of JonBenét Ramsey",
      "project": "en.wikipedia",
-     "views": 49100,
-     "is_new": true
+     "views": 61300,
+     "is_new": false
     },
     {
      "rank": 11,
-     "title": "Ah Meng",
+     "title": "Geneviève Bujold",
      "project": "en.wikipedia",
-     "views": 46700,
+     "views": 50800,
      "is_new": false
     },
     {
      "rank": 12,
-     "title": "Roberto Martínez",
+     "title": "Jeff Bezos",
      "project": "en.wikipedia",
-     "views": 45200,
-     "is_new": true
-    },
-    {
-     "rank": 13,
-     "title": "Tommy Tuberville",
-     "project": "en.wikipedia",
-     "views": 44800,
+     "views": 47000,
      "is_new": false
     },
     {
-     "rank": 14,
-     "title": "List of Marvel Cinematic Universe films",
+     "rank": 13,
+     "title": "Nick Cannon",
      "project": "en.wikipedia",
-     "views": 39400,
+     "views": 46100,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Ray Gunn",
+     "project": "en.wikipedia",
+     "views": 42800,
      "is_new": false
     },
     {
      "rank": 15,
-     "title": "Desi Arnaz",
+     "title": "List of Marvel Cinematic Universe films",
      "project": "en.wikipedia",
-     "views": 37200,
-     "is_new": true
+     "views": 36800,
+     "is_new": false
     },
     {
      "rank": 16,
-     "title": "Anya Taylor-Joy",
+     "title": "Sylvester Stallone",
      "project": "en.wikipedia",
-     "views": 35600,
+     "views": 35000,
      "is_new": false
     },
     {
      "rank": 17,
-     "title": "Justin Timberlake",
+     "title": "Josh Heupel",
      "project": "en.wikipedia",
-     "views": 33300,
-     "is_new": false
+     "views": 35000,
+     "is_new": true
     },
     {
      "rank": 18,
-     "title": "Killing of Jacky Liang",
+     "title": "Justin Timberlake",
      "project": "en.wikipedia",
-     "views": 31900,
+     "views": 34000,
      "is_new": false
     },
     {
      "rank": 19,
-     "title": "Brock Purdy",
+     "title": "John McEntee (political aide)",
      "project": "en.wikipedia",
-     "views": 31200,
+     "views": 33600,
      "is_new": true
     },
     {
      "rank": 20,
-     "title": "Secret Wars",
-     "project": "en.wikipedia",
-     "views": 30700,
-     "is_new": true
-    },
-    {
-     "rank": 21,
-     "title": "Desi Arnaz Jr.",
-     "project": "en.wikipedia",
-     "views": 30300,
-     "is_new": true
-    },
-    {
-     "rank": 22,
      "title": "Dune (2021 film)",
      "project": "en.wikipedia",
-     "views": 29600,
+     "views": 32700,
      "is_new": false
     },
     {
-     "rank": 23,
-     "title": "Elizabeth Holmes",
+     "rank": 21,
+     "title": "Killing of Jacky Liang",
      "project": "en.wikipedia",
-     "views": 29300,
+     "views": 32100,
+     "is_new": false
+    },
+    {
+     "rank": 22,
+     "title": "Curt Cignetti",
+     "project": "en.wikipedia",
+     "views": 32000,
      "is_new": true
     },
     {
-     "rank": 24,
-     "title": "Tommy Castellanos",
+     "rank": 23,
+     "title": "Ansel Adams",
      "project": "en.wikipedia",
-     "views": 28900,
+     "views": 30700,
+     "is_new": false
+    },
+    {
+     "rank": 24,
+     "title": "Anya Taylor-Joy",
+     "project": "en.wikipedia",
+     "views": 30200,
      "is_new": false
     },
     {
      "rank": 25,
-     "title": "Anna's Archive",
+     "title": "Ah Meng",
      "project": "en.wikipedia",
-     "views": 28900,
+     "views": 29900,
      "is_new": false
     },
     {
      "rank": 26,
-     "title": "Doctor Doom",
+     "title": "Mariah Carey",
      "project": "en.wikipedia",
-     "views": 26900,
-     "is_new": false
+     "views": 29800,
+     "is_new": true
     },
     {
      "rank": 27,
      "title": "Dune: Part Two",
      "project": "en.wikipedia",
-     "views": 25500,
+     "views": 29400,
      "is_new": false
     },
     {
      "rank": 28,
-     "title": "John Bennett Ramsey",
+     "title": "Secret Wars",
      "project": "en.wikipedia",
-     "views": 25500,
+     "views": 28700,
      "is_new": false
     },
     {
      "rank": 29,
-     "title": "Bob Reynolds (Marvel Cinematic Universe)",
+     "title": "Jessica Biel",
      "project": "en.wikipedia",
-     "views": 25200,
-     "is_new": true
+     "views": 28200,
+     "is_new": false
     },
     {
      "rank": 30,
      "title": "Killing of Brian Thompson",
      "project": "en.wikipedia",
-     "views": 24300,
-     "is_new": true
+     "views": 26400,
+     "is_new": false
     },
     {
      "rank": 31,
-     "title": "Jessica Biel",
+     "title": "Dune Messiah",
      "project": "en.wikipedia",
-     "views": 24300,
-     "is_new": true
+     "views": 26100,
+     "is_new": false
     },
     {
      "rank": 32,
-     "title": "Kurt Wagner (Marvel Cinematic Universe)",
+     "title": "Doctor Doom",
      "project": "en.wikipedia",
-     "views": 24000,
-     "is_new": true
+     "views": 26000,
+     "is_new": false
     },
     {
      "rank": 33,
-     "title": "Kelsey Grammer",
+     "title": "Matt Entz",
      "project": "en.wikipedia",
-     "views": 23700,
+     "views": 24200,
      "is_new": true
     },
     {
      "rank": 34,
-     "title": "Patsy Ramsey",
+     "title": "Hank Bachmeier",
+     "project": "en.wikipedia",
+     "views": 24200,
+     "is_new": true
+    },
+    {
+     "rank": 35,
+     "title": "John Bennett Ramsey",
+     "project": "en.wikipedia",
+     "views": 24200,
+     "is_new": false
+    },
+    {
+     "rank": 36,
+     "title": "Florence Pugh",
      "project": "en.wikipedia",
      "views": 23100,
      "is_new": false
     },
     {
-     "rank": 35,
-     "title": "Lucie Arnaz",
-     "project": "en.wikipedia",
-     "views": 23000,
-     "is_new": true
-    },
-    {
-     "rank": 36,
-     "title": "Bucky Irving",
-     "project": "en.wikipedia",
-     "views": 23000,
-     "is_new": false
-    },
-    {
      "rank": 37,
-     "title": "Sylvester Stallone",
+     "title": "Patsy Ramsey",
      "project": "en.wikipedia",
-     "views": 22700,
+     "views": 22800,
      "is_new": false
     },
     {
      "rank": 38,
      "title": "Robert Downey Jr.",
      "project": "en.wikipedia",
-     "views": 22300,
+     "views": 22600,
      "is_new": false
     },
     {
      "rank": 39,
-     "title": ".xyz",
+     "title": "Zendaya",
      "project": "en.wikipedia",
      "views": 21900,
-     "is_new": false
+     "is_new": true
     },
     {
      "rank": 40,
-     "title": "Geneviève Bujold",
+     "title": "BYU Cougars football",
      "project": "en.wikipedia",
-     "views": 21800,
+     "views": 21200,
      "is_new": true
     },
     {
      "rank": 41,
-     "title": "Ansel Adams",
-     "project": "en.wikipedia",
-     "views": 21700,
-     "is_new": false
-    },
-    {
-     "rank": 42,
-     "title": "Dennis Prager",
-     "project": "en.wikipedia",
-     "views": 21600,
-     "is_new": true
-    },
-    {
-     "rank": 43,
-     "title": "Dune Messiah",
-     "project": "en.wikipedia",
-     "views": 21000,
-     "is_new": true
-    },
-    {
-     "rank": 44,
-     "title": "Florence Pugh",
-     "project": "en.wikipedia",
-     "views": 20900,
-     "is_new": false
-    },
-    {
-     "rank": 45,
-     "title": "Secret Wars (2015 comic book)",
+     "title": "A'ja Wilson",
      "project": "en.wikipedia",
      "views": 20700,
      "is_new": true
     },
     {
-     "rank": 46,
-     "title": "Werwulf",
+     "rank": 42,
+     "title": "Macaulay Culkin",
      "project": "en.wikipedia",
-     "views": 20400,
+     "views": 19900,
+     "is_new": true
+    },
+    {
+     "rank": 43,
+     "title": "Give Me Some Sugah",
+     "project": "en.wikipedia",
+     "views": 19900,
+     "is_new": true
+    },
+    {
+     "rank": 44,
+     "title": "Secret Wars (2015 comic book)",
+     "project": "en.wikipedia",
+     "views": 19800,
+     "is_new": false
+    },
+    {
+     "rank": 45,
+     "title": "Elizabeth Holmes",
+     "project": "en.wikipedia",
+     "views": 19700,
+     "is_new": false
+    },
+    {
+     "rank": 46,
+     "title": "Patrick Stewart",
+     "project": "en.wikipedia",
+     "views": 19300,
      "is_new": true
     },
     {
      "rank": 47,
-     "title": "Mystique (film character)",
+     "title": "Arch Manning",
      "project": "en.wikipedia",
-     "views": 20100,
+     "views": 19300,
      "is_new": true
     },
     {
      "rank": 48,
-     "title": "Killing of Jacky Jie Cai Liang",
+     "title": "John Paul Getty III",
      "project": "en.wikipedia",
-     "views": 19900,
-     "is_new": false
+     "views": 18900,
+     "is_new": true
     },
     {
      "rank": 49,
-     "title": "JSON-LD",
+     "title": "Howard Lutnick",
      "project": "en.wikipedia",
-     "views": 19400,
+     "views": 18700,
      "is_new": false
     },
     {
      "rank": 50,
-     "title": "Ray Gunn",
+     "title": "Leanne Morgan",
      "project": "en.wikipedia",
-     "views": 19200,
+     "views": 18700,
      "is_new": true
     }
    ],
-   "wiki_date": "2026-12-18"
+   "wiki_date": "2026-12-19"
   }
  },
  "errors": [
-  "news24 FI: 2/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests",
-  "news24 US: 1/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests"
+  "news24 FI: 1/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests"
  ]
 }
