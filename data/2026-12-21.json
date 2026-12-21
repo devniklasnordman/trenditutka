@@ -1,0 +1,1090 @@
+{
+ "date": "2026-12-21",
+ "fetched_at": "2026-12-21T15:13:13+00:00",
+ "geos": {
+  "FI": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "suomen valtioneuvosto",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Suomi allekirjoittaa tietoverkkorikollisuuden vastaisen YK:n yleissopimuksen",
+       "source": "Valtioneuvosto",
+       "url": "https://valtioneuvosto.fi/-/1410853/suomi-allekirjoittaa-tietoverkkorikollisuuden-vastaisen-yk-n-yleissopimuksen"
+      },
+      {
+       "title": "Sika-alalle uusi salmonellavahinkorahasto",
+       "source": "Valtioneuvosto",
+       "url": "https://valtioneuvosto.fi/-/1410837/sika-alalle-uusi-salmonellavahinkorahasto"
+      },
+      {
+       "title": "Sivuakkreditointi Burundiin",
+       "source": "Valtioneuvosto",
+       "url": "https://valtioneuvosto.fi/-/sivuakkreditointi-burundiin-1"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "satakunnan kansa",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "HIFK uudistaa rajusti joukkuettaan ensi kaudeksi – neljä kovaa liigapelaajaa siirtyy Nordenskiöldinkadulle",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20263446"
+      },
+      {
+       "title": "Siirrot | Yle: ”Kapinaseura” kahmaisi pelaajat Ässistä ja Lukosta",
+       "source": "Satakunnan Kansa",
+       "url": "https://www.satakunnankansa.fi/jaakiekko/art-2000012494476.html"
+      },
+      {
+       "title": "Yle: HIFK:lta isoja peliliikkeitä – neljä vahvistusta muista Liiga-seuroista!",
+       "source": "Leijonat",
+       "url": "https://www.leijonat.com/2026/12/21/yle-hifklta-isoja-peliliikkeita-nelja-vahvistusta-muista-liiga-seuroista/"
+      }
+     ],
+     "news24": 54,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "formula",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Andy Cowell departs as Aston Martin confirm new addition",
+       "source": "Formula 1",
+       "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l"
+      },
+      {
+       "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
+       "source": "Motorsport.com",
+       "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/"
+      },
+      {
+       "title": "Another Aston Martin F1 reshuffle as ex-CEO Cowell leaves",
+       "source": "The Race",
+       "url": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/"
+      }
+     ],
+     "news24": 10,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "sisustus",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Nämä suosikkiesineet päätyvät nyt ilmaislaareihin",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/sisustus/a/a83f9c7f-95b1-49d1-b380-ae5bdc49a9c2"
+      },
+      {
+       "title": "Pahvilaatikoissa lojui vuosikymmenten ajan ainutlaatuista tietoa Alvar Aallon valaisimista",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20260033"
+      },
+      {
+       "title": "Sisustus | ”Kuka enää tekisi tällaisia valaisimia?” – Alvar Aallon harvinaisuudet ensi kertaa esillä Suomessa | Paikalliset",
+       "source": "Länsiväylä",
+       "url": "https://www.lansivayla.fi/paikalliset/10054504"
+      }
+     ],
+     "news24": 3,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "richarlison",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/football/articles/cmdxx6kdr9p7o"
+      },
+      {
+       "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
+      },
+      {
+       "title": "Everton to miss out on Richarlison return with Tottenham star in advanced talks for alternative switch",
+       "source": "TEAMtalk",
+       "url": "https://www.teamtalk.com/everton/miss-out-richarlison-reunion-advanced-talks-tottenham-exit"
+      }
+     ],
+     "news24": 2,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "viron presidentti",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Raju väite Virossa – Nyt puhuu Alexander Stubb",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/politiikka/a/8196107c-6c2d-4f6c-9d14-73f0b5345e89"
+      },
+      {
+       "title": "Virossa levisi rajuja väitteitä Stubbista – Stubb IL:lle: ”Fake news”",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/politiikka/art-2000012495102.html"
+      },
+      {
+       "title": "Raju väite Stubbista leviää Virossa",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ulkomaat/a/f9c1627e-4a7f-4999-ab8c-536fe9edd6b3"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "uutissuomalainen",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "JYPin taustayhtiön puheenjohtaja sarjamullistuksesta: \"Tuskin JYPiä olisi edes pyydetty mukaan ilman uutta areenaa\"",
+       "source": "Keskisuomalainen",
+       "url": "https://www.ksml.fi/urheilu/10059721"
+      },
+      {
+       "title": "Emma Jolkkosen kolumni | Sinunkin poikasi saattaa kuristaa tyttöystäväänsä ilman lupaa | Pääkirjoitus & mielipide",
+       "source": "Savon Sanomat",
+       "url": "https://www.savonsanomat.fi/paakirjoitus-mielipide/10057390"
+      },
+      {
+       "title": "Pelicansin Pasi Nurminen kommentoi liigakohua – ihmettelee kuuden seuran toimintaa",
+       "source": "Etelä-Suomen Sanomat",
+       "url": "https://www.ess.fi/urheilu/10059779"
+      }
+     ],
+     "news24": 53,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "takamoto katsuta",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Takamoto Katsutalta kova peliliike – omaan talliin kaksi Toyotan lupausta",
+       "source": "Rallit.fi",
+       "url": "https://www.rallit.fi/takamoto-katsutalta-kova-peliliike-omaan-talliin-kaksi-toyotan-lupausta/"
+      },
+      {
+       "title": "Ott Tänak nosti esiin kilpailijoiden mahdollisen edun – \"Valtava haaste\"",
+       "source": "Rallit.fi",
+       "url": "https://www.rallit.fi/ott-tanak-nosti-esiin-kilpailijoiden-mahdollisen-edun-valtava-haaste/"
+      },
+      {
+       "title": "Toyotan uusi WRC-auto ei ole helppo ajettava – japanilaistähti paljasti syyn",
+       "source": "Rallit.fi",
+       "url": "https://www.rallit.fi/toyotan-uusi-wrc-auto-ei-ole-helppo-ajettava-japanilaistahti-paljasti-syyn/"
+      }
+     ],
+     "news24": 2,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "dwayne johnson",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Dwayne Johnson Movies and TV Shows and Where to Stream Each",
+       "source": "Digital Boom",
+       "url": "https://adigitalboom.com/culture/dwayne-johnson-movies-and-tv-shows/"
+      },
+      {
+       "title": "Jumanji-tähdet Jack Black ja Dwayne Johnson toivoivat ruotsalaista heviklassikkoa – katso video",
+       "source": "Episodi",
+       "url": "https://www.episodi.fi/uutiset/jumanji-tahdet-jack-black-ja-dwayne-johnson-toivoivat-ruotsalaista-heviklassikkoa-katso-video/"
+      },
+      {
+       "title": "Dwayne Johnson vannoo 1,8 miljardin dollarin elokuvasarjan loppuvan, mutta kukaan ei tunnu uskovan",
+       "source": "Muropaketti.com",
+       "url": "https://muropaketti.com/elokuvat/elokuvauutiset/dwayne-johnson-vannoo-18-miljardin-dollarin-elokuvasarjan-loppuvan-mutta-kukaan-ei-tunnu-uskovan/"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "koulukiusaaminen",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Koulukiusaaminen toi tuomiot 11 nuorelle Turussa – kiusatun pojan isä kertoo nyt, mitä tapahtui",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20261545"
+      },
+      {
+       "title": "Koulukiusaaminen ajoi Sini Kuuren Kotkaan opiskelemaan pursimieheksi – Palaaminen kotipaikkakunnalle ei ollut helppoa",
+       "source": "Kymen Sanomat",
+       "url": "https://www.kymensanomat.fi/paikalliset/10054162"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Isaac Sene",
+     "project": "fi.wikipedia",
+     "views": 8100,
+     "is_new": false
+    },
+    {
+     "rank": 2,
+     "title": "Sanna-Kaisa Palo",
+     "project": "fi.wikipedia",
+     "views": 4500,
+     "is_new": false
+    },
+    {
+     "rank": 3,
+     "title": "Jorma Lillbacka",
+     "project": "fi.wikipedia",
+     "views": 3900,
+     "is_new": false
+    },
+    {
+     "rank": 4,
+     "title": "Aili Ikonen",
+     "project": "fi.wikipedia",
+     "views": 3800,
+     "is_new": false
+    },
+    {
+     "rank": 5,
+     "title": "Jukka Perko",
+     "project": "fi.wikipedia",
+     "views": 3400,
+     "is_new": false
+    },
+    {
+     "rank": 6,
+     "title": "Omar Tugarev",
+     "project": "fi.wikipedia",
+     "views": 3000,
+     "is_new": false
+    },
+    {
+     "rank": 7,
+     "title": "Sirpa Kähkönen",
+     "project": "fi.wikipedia",
+     "views": 2900,
+     "is_new": false
+    },
+    {
+     "rank": 8,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 2800,
+     "is_new": false
+    },
+    {
+     "rank": 9,
+     "title": "Niko Aikonen",
+     "project": "fi.wikipedia",
+     "views": 2800,
+     "is_new": false
+    },
+    {
+     "rank": 10,
+     "title": "Essi Hellén",
+     "project": "fi.wikipedia",
+     "views": 2800,
+     "is_new": false
+    },
+    {
+     "rank": 11,
+     "title": "Tham Luangin luolan pelastusoperaatio",
+     "project": "fi.wikipedia",
+     "views": 2500,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Sexmane",
+     "project": "fi.wikipedia",
+     "views": 2400,
+     "is_new": false
+    },
+    {
+     "rank": 13,
+     "title": "Sebastian Rejman",
+     "project": "fi.wikipedia",
+     "views": 2000,
+     "is_new": false
+    },
+    {
+     "rank": 14,
+     "title": "Theo Kolehmainen",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "Matti Leino (näyttelijä)",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": false
+    },
+    {
+     "rank": 16,
+     "title": "Matti Nives",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": false
+    },
+    {
+     "rank": 17,
+     "title": "Matti Pikkujämsä",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "Ice Cage Fighting",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": false
+    },
+    {
+     "rank": 19,
+     "title": "Masked Singer Suomi (8. tuotantokausi)",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": false
+    },
+    {
+     "rank": 20,
+     "title": "Olli Ahvenlahti",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": false
+    },
+    {
+     "rank": 21,
+     "title": "Aleksi Mäntykivi",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": false
+    },
+    {
+     "rank": 22,
+     "title": "Irina (laulaja)",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": false
+    },
+    {
+     "rank": 23,
+     "title": "Sani Brännfors",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": false
+    },
+    {
+     "rank": 24,
+     "title": "Magamed Gadiev",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": false
+    },
+    {
+     "rank": 25,
+     "title": "Tom Lindholm",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": false
+    },
+    {
+     "rank": 26,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 1400,
+     "is_new": false
+    },
+    {
+     "rank": 27,
+     "title": "Teemu Packalén",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 28,
+     "title": "Elias Kaskinen",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 29,
+     "title": "Vaihtokaupat",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 30,
+     "title": "JonBenét Ramsey",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 31,
+     "title": "Antti Sarpila",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": false
+    },
+    {
+     "rank": 32,
+     "title": "Harri Kivi",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": false
+    }
+   ],
+   "wiki_date": "2026-12-19"
+  },
+  "US": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "emmy rossum",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Hulu’s Greatest Crime Thriller With 99% on Rotten Tomatoes Beats 'Mindhunter' At Its Own Game",
+       "source": "MovieWeb",
+       "url": "https://movieweb.com/furious-streaming-recommendation/"
+      },
+      {
+       "title": "‘Furious’ star Emmy Rossum felt drawn to darker roles after surviving child stardom",
+       "source": "Decider",
+       "url": "https://decider.com/2026/12/21/furious-star-emmy-rossum-felt-drawn-to-darker-roles-after-surviving-child-stardom/"
+      },
+      {
+       "title": "Emmy Rossum brought rage and despair to ‘Furious’",
+       "source": "CNN",
+       "url": "https://www.cnn.com/2026/12/14/entertainment/emmy-rossum-furious"
+      }
+     ],
+     "news24": 10,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "rklb",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Rocket Lab (RKLB) Lands A 160 Satellite Bus Order, Is The Stock Fully Valued?",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-lands-160-220932246.html"
+      },
+      {
+       "title": "Spice Sold at $57.71 Twelve Days Before the Buses",
+       "source": "Quantisnow",
+       "url": "https://www.quantisnow.com/desk/tom-hargrove/tom-spice-sold-at-57-71-twelve-days-before-the-2026-12-15"
+      },
+      {
+       "title": "Weekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 billion Iridium deal",
+       "source": "TradingView",
+       "url": "https://www.tradingview.com/news/tradingview:7354e38c42e1c:0-weekly-recap-rocket-lab-wins-591-million-viasat-contract-and-fcc-clears-8-billion-iridium-deal/"
+      }
+     ],
+     "news24": 25,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "pltr stock",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Will Palantir Be the Comeback Stock of the Year in 2027?",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-comeback-stock-2027-082002908.html"
+      },
+      {
+       "title": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
+       "source": "Investor's Business Daily",
+       "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/"
+      },
+      {
+       "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
+       "source": "The Motley Fool",
+       "url": "https://www.fool.com/investing/2026/12/19/palantir-stock-back-where-it-started-2026-business-isnt/"
+      }
+     ],
+     "news24": 8,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "katie miller",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "The Most Feared Woman in Washington",
+       "source": "The Atlantic",
+       "url": "https://www.theatlantic.com/politics/2026/12/katie-miller-powerful-republican-woman/689864/"
+      },
+      {
+       "title": "Stephen Miller confronts West Wing staff exodus after midterms",
+       "source": "The Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/"
+      },
+      {
+       "title": "Trump's White House has lost many of its highest-paid staffers. See the full list and how much they made.",
+       "source": "Business Insider",
+       "url": "https://www.businessinsider.com/trump-white-house-highest-paid-staffers-who-left"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "googl stock",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Google’s Cloud Business Could Change How Investors Value Alphabet",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/google-cloud-business-could-change-134746463.html"
+      },
+      {
+       "title": "Why Is Google Stock Rising in Premarket Trading Today, December 21?",
+       "source": "TipRanks",
+       "url": "https://www.tipranks.com/news/why-is-google-stock-rising-in-premarket-trading-today-december-21"
+      },
+      {
+       "title": "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade)",
+       "source": "Seeking Alpha",
+       "url": "https://seekingalpha.com/article/4979307-alphabet-neon-nano-banana-test-conviction-price-too-attractive"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "cholesterol",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "About That ‘Heart-Healthy’ Glass of Wine Every Night (and That Weed Habit)",
+       "source": "Medscape",
+       "url": "https://www.medscape.com/viewarticle/about-heart-healthy-glass-wine-every-night-and-weed-habit-2026a1001ct7"
+      },
+      {
+       "title": "We’re Starting Heart Disease Prevention Too Late",
+       "source": "Time Magazine",
+       "url": "https://time.com/article/2026/12/20/we-are-starting-heart-disease-prevention-too-late/"
+      },
+      {
+       "title": "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
+       "source": "The Conversation",
+       "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+      }
+     ],
+     "news24": 32,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "schd stock",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "SCHD: The 2022 Lead Did Not Last, And This Time It's Worse (NYSEARCA:SCHD)",
+       "source": "Seeking Alpha",
+       "url": "https://seekingalpha.com/article/4979345-schd-the-2022-lead-did-not-last-and-this-time-its-worse"
+      },
+      {
+       "title": "Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now.",
+       "source": "The Globe and Mail",
+       "url": "https://www.theglobeandmail.com/investing/markets/stocks/SCHW-N/pressreleases/9353322/schwab-s-dividend-etf-s-2026-payout-increase-was-its-smallest-ever-here-s-my-take-on-the-fund-now/"
+      },
+      {
+       "title": "I Just Bought More SCHD. Here's Where I Think It Will Be by 2035.",
+       "source": "The Motley Fool",
+       "url": "https://www.fool.com/investing/2026/12/19/i-just-bought-more-schd-here-s-where-i-think-it-will-be-by-2035/"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "what time does the stock market open",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+       "source": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07"
+      },
+      {
+       "title": "Wall Street Won’t Sleep",
+       "source": "The Atlantic",
+       "url": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/"
+      },
+      {
+       "title": "Coin Bureau founder: 23-hour trading benefits one group the most—and it’s not those doing the trading",
+       "source": "Fortune",
+       "url": "https://fortune.com/2026/12/11/23-hour-trading-exchanges-brokers-liquidity-retail-investors-buffett/"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "inheritance",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Hayden Panettiere’s Ex Wladimir Klitschko Files Petition to Protect Daughter Kaya’s Inheritance",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hayden-panettiere-ex-wladimir-klitschko-054436724.html"
+      },
+      {
+       "title": "Klitschko Secures Control of Daughter Kaya's Inheritance",
+       "source": "Limapagi",
+       "url": "https://www.limapagi.id/en/klitschko-kaya-inheritance-guardianship"
+      },
+      {
+       "title": "Verizon asks late Hayden Panettiere's estate to pay $1,500 balance",
+       "source": "Daily Mail",
+       "url": "https://www.dailymail.com/tvshowbiz/article-16379163/hayden-panettiere-death-verizon-bill.html"
+      }
+     ],
+     "news24": 68,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "karcher uk",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Fire crews tackle large blaze at Karcher UK in Banbury",
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/articles/cmy44yn00zpzo"
+      },
+      {
+       "title": "Fire crews remain at Karcher UK after roof fire",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/news/world/articles/fire-crews-remain-karcher-uk-110906360.html"
+      },
+      {
+       "title": "Firefighters help battle huge blaze that destroyed company HQ",
+       "source": "Northampton Chronicle and Echo",
+       "url": "https://www.northamptonchron.co.uk/news/northamptonshire-fire-and-rescue-service-karcher-banbury-oxfordshire-fire-and-rescue-service-brookhill-way-fire-thames-valley-police-9519820"
+      }
+     ],
+     "news24": 48,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 412000,
+     "is_new": false
+    },
+    {
+     "rank": 2,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 122400,
+     "is_new": false
+    },
+    {
+     "rank": 3,
+     "title": "Going postal",
+     "project": "en.wikipedia",
+     "views": 118200,
+     "is_new": false
+    },
+    {
+     "rank": 4,
+     "title": "Bear Bachmeier",
+     "project": "en.wikipedia",
+     "views": 92800,
+     "is_new": false
+    },
+    {
+     "rank": 5,
+     "title": "Avengers: Secret Wars",
+     "project": "en.wikipedia",
+     "views": 83700,
+     "is_new": false
+    },
+    {
+     "rank": 6,
+     "title": "Kirk Ferentz",
+     "project": "en.wikipedia",
+     "views": 77900,
+     "is_new": false
+    },
+    {
+     "rank": 7,
+     "title": "Kalani Sitake",
+     "project": "en.wikipedia",
+     "views": 73000,
+     "is_new": false
+    },
+    {
+     "rank": 8,
+     "title": "Luigi Mangione",
+     "project": "en.wikipedia",
+     "views": 63100,
+     "is_new": false
+    },
+    {
+     "rank": 9,
+     "title": "Deaths in 2026",
+     "project": "en.wikipedia",
+     "views": 61600,
+     "is_new": false
+    },
+    {
+     "rank": 10,
+     "title": "Killing of JonBenét Ramsey",
+     "project": "en.wikipedia",
+     "views": 61300,
+     "is_new": false
+    },
+    {
+     "rank": 11,
+     "title": "Geneviève Bujold",
+     "project": "en.wikipedia",
+     "views": 50800,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Jeff Bezos",
+     "project": "en.wikipedia",
+     "views": 47000,
+     "is_new": false
+    },
+    {
+     "rank": 13,
+     "title": "Nick Cannon",
+     "project": "en.wikipedia",
+     "views": 46100,
+     "is_new": false
+    },
+    {
+     "rank": 14,
+     "title": "Ray Gunn",
+     "project": "en.wikipedia",
+     "views": 42800,
+     "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "List of Marvel Cinematic Universe films",
+     "project": "en.wikipedia",
+     "views": 36800,
+     "is_new": false
+    },
+    {
+     "rank": 16,
+     "title": "Sylvester Stallone",
+     "project": "en.wikipedia",
+     "views": 35000,
+     "is_new": false
+    },
+    {
+     "rank": 17,
+     "title": "Josh Heupel",
+     "project": "en.wikipedia",
+     "views": 35000,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "Justin Timberlake",
+     "project": "en.wikipedia",
+     "views": 34000,
+     "is_new": false
+    },
+    {
+     "rank": 19,
+     "title": "John McEntee (political aide)",
+     "project": "en.wikipedia",
+     "views": 33600,
+     "is_new": false
+    },
+    {
+     "rank": 20,
+     "title": "Dune (2021 film)",
+     "project": "en.wikipedia",
+     "views": 32700,
+     "is_new": false
+    },
+    {
+     "rank": 21,
+     "title": "Killing of Jacky Liang",
+     "project": "en.wikipedia",
+     "views": 32100,
+     "is_new": false
+    },
+    {
+     "rank": 22,
+     "title": "Curt Cignetti",
+     "project": "en.wikipedia",
+     "views": 32000,
+     "is_new": false
+    },
+    {
+     "rank": 23,
+     "title": "Ansel Adams",
+     "project": "en.wikipedia",
+     "views": 30700,
+     "is_new": false
+    },
+    {
+     "rank": 24,
+     "title": "Anya Taylor-Joy",
+     "project": "en.wikipedia",
+     "views": 30200,
+     "is_new": false
+    },
+    {
+     "rank": 25,
+     "title": "Ah Meng",
+     "project": "en.wikipedia",
+     "views": 29900,
+     "is_new": false
+    },
+    {
+     "rank": 26,
+     "title": "Mariah Carey",
+     "project": "en.wikipedia",
+     "views": 29800,
+     "is_new": false
+    },
+    {
+     "rank": 27,
+     "title": "Dune: Part Two",
+     "project": "en.wikipedia",
+     "views": 29400,
+     "is_new": false
+    },
+    {
+     "rank": 28,
+     "title": "Secret Wars",
+     "project": "en.wikipedia",
+     "views": 28700,
+     "is_new": false
+    },
+    {
+     "rank": 29,
+     "title": "Jessica Biel",
+     "project": "en.wikipedia",
+     "views": 28200,
+     "is_new": false
+    },
+    {
+     "rank": 30,
+     "title": "Killing of Brian Thompson",
+     "project": "en.wikipedia",
+     "views": 26400,
+     "is_new": false
+    },
+    {
+     "rank": 31,
+     "title": "Dune Messiah",
+     "project": "en.wikipedia",
+     "views": 26100,
+     "is_new": false
+    },
+    {
+     "rank": 32,
+     "title": "Doctor Doom",
+     "project": "en.wikipedia",
+     "views": 26000,
+     "is_new": false
+    },
+    {
+     "rank": 33,
+     "title": "Matt Entz",
+     "project": "en.wikipedia",
+     "views": 24200,
+     "is_new": false
+    },
+    {
+     "rank": 34,
+     "title": "Hank Bachmeier",
+     "project": "en.wikipedia",
+     "views": 24200,
+     "is_new": false
+    },
+    {
+     "rank": 35,
+     "title": "John Bennett Ramsey",
+     "project": "en.wikipedia",
+     "views": 24200,
+     "is_new": false
+    },
+    {
+     "rank": 36,
+     "title": "Florence Pugh",
+     "project": "en.wikipedia",
+     "views": 23100,
+     "is_new": false
+    },
+    {
+     "rank": 37,
+     "title": "Patsy Ramsey",
+     "project": "en.wikipedia",
+     "views": 22800,
+     "is_new": false
+    },
+    {
+     "rank": 38,
+     "title": "Robert Downey Jr.",
+     "project": "en.wikipedia",
+     "views": 22600,
+     "is_new": false
+    },
+    {
+     "rank": 39,
+     "title": "Zendaya",
+     "project": "en.wikipedia",
+     "views": 21900,
+     "is_new": false
+    },
+    {
+     "rank": 40,
+     "title": "BYU Cougars football",
+     "project": "en.wikipedia",
+     "views": 21200,
+     "is_new": false
+    },
+    {
+     "rank": 41,
+     "title": "A'ja Wilson",
+     "project": "en.wikipedia",
+     "views": 20700,
+     "is_new": false
+    },
+    {
+     "rank": 42,
+     "title": "Macaulay Culkin",
+     "project": "en.wikipedia",
+     "views": 19900,
+     "is_new": false
+    },
+    {
+     "rank": 43,
+     "title": "Give Me Some Sugah",
+     "project": "en.wikipedia",
+     "views": 19900,
+     "is_new": false
+    },
+    {
+     "rank": 44,
+     "title": "Secret Wars (2015 comic book)",
+     "project": "en.wikipedia",
+     "views": 19800,
+     "is_new": false
+    },
+    {
+     "rank": 45,
+     "title": "Elizabeth Holmes",
+     "project": "en.wikipedia",
+     "views": 19700,
+     "is_new": false
+    },
+    {
+     "rank": 46,
+     "title": "Patrick Stewart",
+     "project": "en.wikipedia",
+     "views": 19300,
+     "is_new": false
+    },
+    {
+     "rank": 47,
+     "title": "Arch Manning",
+     "project": "en.wikipedia",
+     "views": 19300,
+     "is_new": false
+    },
+    {
+     "rank": 48,
+     "title": "John Paul Getty III",
+     "project": "en.wikipedia",
+     "views": 18900,
+     "is_new": false
+    },
+    {
+     "rank": 49,
+     "title": "Howard Lutnick",
+     "project": "en.wikipedia",
+     "views": 18700,
+     "is_new": false
+    },
+    {
+     "rank": 50,
+     "title": "Leanne Morgan",
+     "project": "en.wikipedia",
+     "views": 18700,
+     "is_new": false
+    }
+   ],
+   "wiki_date": "2026-12-19"
+  }
+ },
+ "errors": []
+}
