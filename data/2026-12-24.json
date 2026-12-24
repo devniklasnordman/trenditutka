@@ -1,0 +1,1088 @@
+{
+ "date": "2026-12-24",
+ "fetched_at": "2026-12-24T13:49:43+00:00",
+ "geos": {
+  "FI": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "k citymarket",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Nyt puhuu Ida, jonka kukkatempusta K-citymarket soitti poliisit",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/kotimaa/a/da6c3abe-48c1-4904-a8bd-eb7f38b64f17"
+      },
+      {
+       "title": "Hävikkikukat | Opiskelija Ida Korhonen otti roskiksesta myymättömiä kukkia: K-Citymarket teki rikosilmoituksen",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/alueet/art-2000012497654.html"
+      },
+      {
+       "title": "Ida otti Citymarketin roskiksesta ruusukimpun, pari neilikkaa ja harsokukkia – sitten alkoi tapahtua",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/taloussanomat/art-2000012498712.html"
+      }
+     ],
+     "news24": 7,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "harry potter",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "With ‘Harry Potter’ TV series, HBO seeks to cast a streaming spell",
+       "source": "Los Angeles Times",
+       "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-23/with-harry-potter-tv-series-hbo-seeks-to-cast-streaming-spell"
+      },
+      {
+       "title": "Expensive new Harry Potter series debuts on Christmas Day",
+       "source": "Morning Brew",
+       "url": "https://www.morningbrew.com/stories/expensive-new-harry-potter-series-debuts"
+      },
+      {
+       "title": "Is it too soon for a Harry Potter reboot?",
+       "source": "Vox",
+       "url": "https://www.vox.com/today-explained-newsletter/515602/harry-potter-reboot-pop-culture-stagnation"
+      }
+     ],
+     "news24": 11,
+     "is_new": true,
+     "days7": 2
+    },
+    {
+     "rank": 3,
+     "term": "arttu kärki",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Jukurit vapautti toisenkin nuoren puolustajan riveistään – Arttu Kärjen sopimus purettu - LIIGA",
+       "source": "Jatkoaika",
+       "url": "https://www.jatkoaika.com/Uutiset/Jukurit-vapautti-toisenkin-nuoren-puolustajan-riveist%C3%A4%C3%A4n-%E2%80%93-Arttu-K%C3%A4rjen-sopimus-purettu/189807"
+      },
+      {
+       "title": "Suomalainen NHL-varaus sai lähtöpassit SM-liigaseurastaan",
+       "source": "Sportti.com",
+       "url": "https://www.sportti.com/jaakiekko/sm-liiga/suomalainen-nhl-varaus-sai-lahtopassit-sm-liigaseurastaan/"
+      },
+      {
+       "title": "Puolustajalupauksen sopimus purettu SM-liigassa",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/sm-liiga/art-2000012493184.html"
+      }
+     ],
+     "news24": 6,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "airbnb",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Five Below vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
+       "source": "The Motley Fool",
+       "url": "https://www.fool.com/coverage/better-buy/2026/12/14/five-below-vs-shopify-which-stock-is-a-better-buy-for-2027/"
+      },
+      {
+       "title": "Airbnb vs. Five Below: Which Consumer-Driven Stock Had Higher Revenue the Past Two Years?",
+       "source": "The Motley Fool",
+       "url": "https://www.fool.com/coverage/charts/2026/12/17/airbnb-vs-five-below-which-consumer-driven-stock-had-higher-revenue-the-past-two-years/"
+      },
+      {
+       "title": "The article favors Five Below for 2027, citing faster expected sales growth and a lower valuation than Airbnb.",
+       "source": "Pluang",
+       "url": "https://pluang.com/en/news-feed/airbnb-vs-five-below-saham-mana-lebih-baik-untuk-2027"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "anthropic",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+       "source": "METR",
+       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      },
+      {
+       "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
+       "source": "The Atlantic",
+       "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/"
+      },
+      {
+       "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+       "source": "CNN",
+       "url": "https://www.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "manchester united fc",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/football/articles/cmvggd7dd0w6o"
+      },
+      {
+       "title": "Man United will win the title if Christmas history repeats",
+       "source": "talkSPORT",
+       "url": "https://talksport.com/football/4784941/manchester-united-win-premier-league-bottom-christmas-leicester-city/"
+      },
+      {
+       "title": "'We will stay up' - How many teams in bottom three at Christmas do this?",
+       "source": "Premier League",
+       "url": "https://www.premierleague.com/en/news/4802729/how-many-teams-in-premier-league-bottom-three-at-christmas-avoid-relegation"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 2
+    },
+    {
+     "rank": 7,
+     "term": "joululahja",
+     "traffic": "5000+",
+     "news": [
+      {
+       "title": "Tässä ovat julkkisten ikimuistoisimmat joululahjat: Helmi Loukasmäen paras joululahja saapui rusetti kaulassa",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/viihdeuutiset/a/9664a96a-a575-48e9-87a4-dde335931ef2"
+      },
+      {
+       "title": "Katsojat ylistävät Yle Areenaan tullutta ohjelmaa: ”Paras joululahja”",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/tv-ja-elokuvat/art-2000012501138.html"
+      },
+      {
+       "title": "Teinidraama O.C. nousi aikansa ilmiöksi – testaa, muistatko vielä sarjan hahmot",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20261216"
+      }
+     ],
+     "news24": 12,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "disney+",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Find all your family festive favourites on Disney+ from only £5.99 a month",
+       "source": "Radio Times",
+       "url": "https://www.radiotimes.com/technology/technology-deals/family-festive-favourites-disney-plus/"
+      },
+      {
+       "title": "The 25 best Christmas movies on Disney+ in December 2026",
+       "source": "Entertainment Weekly",
+       "url": "https://ew.com/best-christmas-movies-on-disney-plus-12207992"
+      },
+      {
+       "title": "Disney+ Christmas sale sees price drop to 20p a day to stream Home Alone, Grinch and more",
+       "source": "Wales Online",
+       "url": "https://www.walesonline.co.uk/whats-on/shopping/disney-plus-christmas-movies-deal-35089451"
+      }
+     ],
+     "news24": 8,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "ilma-alus",
+     "traffic": "20000+",
+     "news": [
+      {
+       "title": "Puolustusministeri Häkkänen STT:lle: Tavallista vakavampaa",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/kotimaa/a/159c2de8-9047-4065-b503-001d0379a53d"
+      },
+      {
+       "title": "Viranomaislähde: Lähtökohta on, että drooni tai ohjus oli ukrainalainen",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/suomi/art-2000012500406.html"
+      },
+      {
+       "title": "Venäjä tuhoaa määrätietoisesti Dnipron siltoja uusilla risteilyohjuksillaan",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20263882"
+      }
+     ],
+     "news24": 24,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "jääkiekko",
+     "traffic": "5000+",
+     "news": [
+      {
+       "title": "Kapinaliigalta melkoisia puheita – agentti antaa palaa",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/sm-liiga/art-2000012500542.html"
+      },
+      {
+       "title": "SM-liiga | Analyysi: Tämä paperi repi suomalaisen jääkiekon kahtia – Näin SM-liigan valta jakautuisi",
+       "source": "Satakunnan Kansa",
+       "url": "https://www.satakunnankansa.fi/jaakiekko/art-2000012501947.html"
+      },
+      {
+       "title": "SM-liigakapinasta tuli härski, parahtaa Ismo Lehkonen – nyt isoilla päätöksillä on valtava kiire",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20263938"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Clint Eastwood",
+     "project": "fi.wikipedia",
+     "views": 39900,
+     "is_new": true
+    },
+    {
+     "rank": 2,
+     "title": "Sami Pitkämö",
+     "project": "fi.wikipedia",
+     "views": 21100,
+     "is_new": true
+    },
+    {
+     "rank": 3,
+     "title": "AIM-120 AMRAAM",
+     "project": "fi.wikipedia",
+     "views": 7600,
+     "is_new": true
+    },
+    {
+     "rank": 4,
+     "title": "Haapajärven varikko",
+     "project": "fi.wikipedia",
+     "views": 6600,
+     "is_new": true
+    },
+    {
+     "rank": 5,
+     "title": "Pihtipudas",
+     "project": "fi.wikipedia",
+     "views": 4300,
+     "is_new": true
+    },
+    {
+     "rank": 6,
+     "title": "Clint Eastwoodin filmografia",
+     "project": "fi.wikipedia",
+     "views": 3800,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "Scott Eastwood",
+     "project": "fi.wikipedia",
+     "views": 3400,
+     "is_new": true
+    },
+    {
+     "rank": 8,
+     "title": "Clint Eastwood filmography",
+     "project": "en.wikipedia",
+     "views": 3300,
+     "is_new": true
+    },
+    {
+     "rank": 9,
+     "title": "Pieni luutatyttö",
+     "project": "fi.wikipedia",
+     "views": 2700,
+     "is_new": true
+    },
+    {
+     "rank": 10,
+     "title": "Riitta Hämäläinen (näyttelijä)",
+     "project": "fi.wikipedia",
+     "views": 2300,
+     "is_new": true
+    },
+    {
+     "rank": 11,
+     "title": "2027 PDC World Darts Championship",
+     "project": "en.wikipedia",
+     "views": 2200,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Timo Ahopelto",
+     "project": "fi.wikipedia",
+     "views": 2200,
+     "is_new": false
+    },
+    {
+     "rank": 13,
+     "title": "Charly Salonius-Pasternak",
+     "project": "fi.wikipedia",
+     "views": 2100,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Ossi Ketola",
+     "project": "fi.wikipedia",
+     "views": 2100,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Kyösti Mäkimattila",
+     "project": "fi.wikipedia",
+     "views": 2100,
+     "is_new": true
+    },
+    {
+     "rank": 16,
+     "title": "Poju Zabludowicz",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": false
+    },
+    {
+     "rank": 17,
+     "title": "Joulutarina",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 18,
+     "title": "Joulu",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Arja Saijonmaa",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": false
+    },
+    {
+     "rank": 20,
+     "title": "Sondra Locke",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "Timo Herranen",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "GypsyCrusader",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Kaihon Karavaani",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 24,
+     "title": "Salatut elämät – 29. esityskausi (2026–2027)",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 1500,
+     "is_new": false
+    },
+    {
+     "rank": 26,
+     "title": "Joulupukki ja noitarumpu (elokuva)",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 27,
+     "title": "Vantaan vankilan matkasellisurma",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 28,
+     "title": "Hyvät, pahat ja rumat",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 29,
+     "title": "The Grand Budapest Hotel",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 30,
+     "title": "Antti Kuronen",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
+    },
+    {
+     "rank": 31,
+     "title": "Pyhäjärvi",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
+    }
+   ],
+   "wiki_date": "2026-12-23"
+  },
+  "US": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "karolyn grimes",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "‘It’s a Wonderful Life’ child star takes aim at ‘not nice’ co-stars she had to avoid on movie sets",
+       "source": "Page Six",
+       "url": "https://pagesix.com/2026/12/24/entertainment/its-a-wonderful-life-child-star-takes-aim-at-not-nice-co-stars-she-had-to-avoid-on-movie-sets/"
+      },
+      {
+       "title": "'It's a Wonderful Life' screening provides perspective in South Bend",
+       "source": "South Bend Tribune",
+       "url": "https://www.southbendtribune.com/story/business/2026/12/24/its-a-wonderful-life-screening-provides-perspective-in-south-bend/93332913007/"
+      },
+      {
+       "title": "We Asked Some of the Biggest Fans of ‘It’s a Wonderful Life’ What It Would Be Like if the Movie Never Existed",
+       "source": "Smithsonian Magazine",
+       "url": "https://www.smithsonianmag.com/arts-culture/we-asked-some-big-fans-its-wonderful-lie-what-it-would-be-like-if-movie-never-existed-180990098/"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "cuban military",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html"
+      },
+      {
+       "title": "Cuba on edge as rumors of potential U.S. military action rattle island",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/world/americas/cuba-edge-rumors-potential-us-military-action-rattle-island-2026-12-24/"
+      },
+      {
+       "title": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way"
+      }
+     ],
+     "news24": 14,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "india national cricket team vs sri lanka national cricket team match scorecard",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+       "source": "Cricinfo",
+       "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-preview"
+      },
+      {
+       "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international"
+      },
+      {
+       "title": "India vs SL, 1st T20 Win: Why Rajkot is special for Axar Patel",
+       "source": "Rediff.com",
+       "url": "https://www.rediff.com/cricket/report/india-vs-sl-1st-t20-win-why-rajkot-is-special-for-axar-patel/20261223.htm"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "rand paul festivus report",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Rand Paul highlights $2 trillion in government waste in annual ‘Festivus’ report",
+       "source": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6299414-rand-rand-paul-festivus-report/"
+      },
+      {
+       "title": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
+       "source": "Fox News",
+       "url": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report"
+      },
+      {
+       "title": "Rand Paul rips GOP for spending over $230K to study wine moms, $2.2M on beagle gastric bypass pills in his $2T Festivus report",
+       "source": "New York Post",
+       "url": "https://nypost.com/2026/12/23/us-news/rand-paul-rips-republicans-for-spending-like-joe-biden-was-president-in-2t-festivus-report/"
+      }
+     ],
+     "news24": 10,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "angie lassman",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "'Saturday Today' meteorologist Angie Lassman engaged, reveals mystery fiancé",
+       "source": "USA Today",
+       "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/22/angie-lassman-today-meteorologist-engaged-fiance/93352273007/"
+      },
+      {
+       "title": "'Today' Star Announces Surprise Engagement Ahead of the Holidays",
+       "source": "TV Insider",
+       "url": "https://www.tvinsider.com/swooon/1344878/today-host-angie-lassman-announces-surprise-engagement/"
+      },
+      {
+       "title": "‘Today’ Star Announces Surprise Engagement: See How Craig Melvin & More Reacted",
+       "source": "IMDb",
+       "url": "https://www.imdb.com/news/ni66162927/?ref_=nwc_art_perm"
+      }
+     ],
+     "news24": 2,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "kim putin military cooperation slowdown",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
+       "source": "Bloomberg.com",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts"
+      },
+      {
+       "title": "Arms deliveries from North Korea to Russia have all but ground to a halt - Bloomberg",
+       "source": "Українські Національні Новини (УНН)",
+       "url": "https://unn.ua/en/news/arms-deliveries-from-north-korea-to-russia-have-effectively-ground-to-a-halt-bloomberg"
+      },
+      {
+       "title": "Satellite Images Show North Korean Arms Route to Russia Slowing to Just 5 Shipments This Year",
+       "source": "Kyiv Post",
+       "url": "https://www.kyivpost.com/post/93843"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "fantasy football rankings",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Quarterbacks for Week 16",
+       "source": "NFL.com",
+       "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-quarterbacks-for-week-16"
+      },
+      {
+       "title": "6 Fantasy Football Smash Starts: Week 16 (2026)",
+       "source": "FantasyPros",
+       "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-smash-starts-week-16-2026/"
+      },
+      {
+       "title": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
+       "source": "ESPN",
+       "url": "https://www.espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "jenny marrs",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "The Complete Transformation Of Jenny Marrs",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/complete-transformation-jenny-marrs-133500004.html"
+      },
+      {
+       "title": "Why HGTV’s Dave Marrs Went Solo for New CBS Series ‘TradeMasters’",
+       "source": "IMDb",
+       "url": "https://www.imdb.com/news/ni66164646/?ref_=nwc_art_perm"
+      },
+      {
+       "title": "HGTV’s Dave & Jenny Marrs Talk Family Life and the Power of Prayer",
+       "source": "TV Insider",
+       "url": "https://www.tvinsider.com/1344306/hgtvs-dave-jenny-marrs-talk-family-life-and-the-power-of-prayer/"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "local news",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Top 10: #6 - F-16 crashes near Grawn",
+       "source": "Traverse City Record-Eagle",
+       "url": "https://www.record-eagle.com/news/local_news/top-10-6---f-16-crashes-near-grawn/article_7f397bee-01bc-43d9-ab2d-7db1d0be09bd.html"
+      },
+      {
+       "title": "Holland business funds new 3D printers for student tech center",
+       "source": "WOODTV.com",
+       "url": "https://www.woodtv.com/westmichiganguide/holland-business-funds-new-3d-printers-for-student-tech-center/"
+      },
+      {
+       "title": "Trans-Matic donates 3D printers to Careerline Tech Center",
+       "source": "Newsradio WOOD 1300 and 106.9 FM",
+       "url": "https://woodradio.iheart.com/featured/wood-radio-local-news/content/2026-12-24-trans-matic-donates-3d-printers-to-careerline-tech-center/"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "nfl football schedule",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Patriots flexed into Sunday Night Football for Jan. 3 showdown with Broncos at Gillette Stadium",
+       "source": "The Boston Globe",
+       "url": "https://www.bostonglobe.com/2026/12/22/sports/nfl-patriots-week-17-broncos-sunday-night-flex/"
+      },
+      {
+       "title": "NFL gives NBC an early Christmas present by flexing the Eagles out of Sunday Night Football",
+       "source": "Fox News",
+       "url": "https://www.foxnews.com/outkick-sports/nfl-gives-nbc-early-christmas-present-flexing-eagles-out-sunday-night-football"
+      },
+      {
+       "title": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Clint Eastwood",
+     "project": "en.wikipedia",
+     "views": 2392900,
+     "is_new": true
+    },
+    {
+     "rank": 2,
+     "title": "Clint Eastwood filmography",
+     "project": "en.wikipedia",
+     "views": 320200,
+     "is_new": true
+    },
+    {
+     "rank": 3,
+     "title": "Sondra Locke",
+     "project": "en.wikipedia",
+     "views": 186100,
+     "is_new": true
+    },
+    {
+     "rank": 4,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 185700,
+     "is_new": false
+    },
+    {
+     "rank": 5,
+     "title": "Scott Eastwood",
+     "project": "en.wikipedia",
+     "views": 183000,
+     "is_new": true
+    },
+    {
+     "rank": 6,
+     "title": "Personal life of Clint Eastwood",
+     "project": "en.wikipedia",
+     "views": 157200,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "Frances Fisher",
+     "project": "en.wikipedia",
+     "views": 117200,
+     "is_new": true
+    },
+    {
+     "rank": 8,
+     "title": "Francesca Eastwood",
+     "project": "en.wikipedia",
+     "views": 116200,
+     "is_new": true
+    },
+    {
+     "rank": 9,
+     "title": "Deaths in 2026",
+     "project": "en.wikipedia",
+     "views": 98600,
+     "is_new": false
+    },
+    {
+     "rank": 10,
+     "title": "Kyle Eastwood",
+     "project": "en.wikipedia",
+     "views": 98100,
+     "is_new": true
+    },
+    {
+     "rank": 11,
+     "title": "Alison Eastwood",
+     "project": "en.wikipedia",
+     "views": 93900,
+     "is_new": true
+    },
+    {
+     "rank": 12,
+     "title": "Dina Eastwood",
+     "project": "en.wikipedia",
+     "views": 93500,
+     "is_new": true
+    },
+    {
+     "rank": 13,
+     "title": "Carmel-by-the-Sea, California",
+     "project": "en.wikipedia",
+     "views": 75300,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 69200,
+     "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "Werwulf",
+     "project": "en.wikipedia",
+     "views": 65800,
+     "is_new": false
+    },
+    {
+     "rank": 16,
+     "title": "Dina Ruiz",
+     "project": "en.wikipedia",
+     "views": 60100,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "The Legend of Zelda (film)",
+     "project": "en.wikipedia",
+     "views": 58700,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "Juror No. 2",
+     "project": "en.wikipedia",
+     "views": 58100,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Nick Cannon",
+     "project": "en.wikipedia",
+     "views": 52800,
+     "is_new": false
+    },
+    {
+     "rank": 20,
+     "title": "Gran Torino",
+     "project": "en.wikipedia",
+     "views": 48800,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "Frankie Valli",
+     "project": "en.wikipedia",
+     "views": 48400,
+     "is_new": false
+    },
+    {
+     "rank": 22,
+     "title": "Unforgiven",
+     "project": "en.wikipedia",
+     "views": 48300,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Gordon Anderson (sculptor)",
+     "project": "en.wikipedia",
+     "views": 44600,
+     "is_new": true
+    },
+    {
+     "rank": 24,
+     "title": "Cry Macho (film)",
+     "project": "en.wikipedia",
+     "views": 43900,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Jeff Bezos",
+     "project": "en.wikipedia",
+     "views": 42700,
+     "is_new": false
+    },
+    {
+     "rank": 26,
+     "title": "Scott Fisher (basketball)",
+     "project": "en.wikipedia",
+     "views": 41700,
+     "is_new": true
+    },
+    {
+     "rank": 27,
+     "title": "John McEntee (political aide)",
+     "project": "en.wikipedia",
+     "views": 40700,
+     "is_new": false
+    },
+    {
+     "rank": 28,
+     "title": "Avengers: Secret Wars",
+     "project": "en.wikipedia",
+     "views": 39700,
+     "is_new": false
+    },
+    {
+     "rank": 29,
+     "title": "Million Dollar Baby",
+     "project": "en.wikipedia",
+     "views": 37500,
+     "is_new": true
+    },
+    {
+     "rank": 30,
+     "title": "Mariah Carey",
+     "project": "en.wikipedia",
+     "views": 36600,
+     "is_new": false
+    },
+    {
+     "rank": 31,
+     "title": ".xyz",
+     "project": "en.wikipedia",
+     "views": 36500,
+     "is_new": false
+    },
+    {
+     "rank": 32,
+     "title": "Killing of JonBenét Ramsey",
+     "project": "en.wikipedia",
+     "views": 36300,
+     "is_new": false
+    },
+    {
+     "rank": 33,
+     "title": "Bo Bragason",
+     "project": "en.wikipedia",
+     "views": 35900,
+     "is_new": false
+    },
+    {
+     "rank": 34,
+     "title": "Jacelyn Reeves",
+     "project": "en.wikipedia",
+     "views": 35400,
+     "is_new": true
+    },
+    {
+     "rank": 35,
+     "title": "Political life of Clint Eastwood",
+     "project": "en.wikipedia",
+     "views": 34000,
+     "is_new": true
+    },
+    {
+     "rank": 36,
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "project": "en.wikipedia",
+     "views": 33700,
+     "is_new": true
+    },
+    {
+     "rank": 37,
+     "title": "Ray Gunn",
+     "project": "en.wikipedia",
+     "views": 32800,
+     "is_new": false
+    },
+    {
+     "rank": 38,
+     "title": "The Good, the Bad and the Ugly",
+     "project": "en.wikipedia",
+     "views": 32500,
+     "is_new": true
+    },
+    {
+     "rank": 39,
+     "title": "Tommy DeVito (American football)",
+     "project": "en.wikipedia",
+     "views": 31100,
+     "is_new": false
+    },
+    {
+     "rank": 40,
+     "title": "List of awards and nominations received by Clint Eastwood",
+     "project": "en.wikipedia",
+     "views": 30800,
+     "is_new": true
+    },
+    {
+     "rank": 41,
+     "title": "Sam Neill",
+     "project": "en.wikipedia",
+     "views": 30100,
+     "is_new": false
+    },
+    {
+     "rank": 42,
+     "title": "List of Marvel Cinematic Universe films",
+     "project": "en.wikipedia",
+     "views": 28400,
+     "is_new": false
+    },
+    {
+     "rank": 43,
+     "title": "Richard Portnow",
+     "project": "en.wikipedia",
+     "views": 28000,
+     "is_new": false
+    },
+    {
+     "rank": 44,
+     "title": "Amanda Bynes",
+     "project": "en.wikipedia",
+     "views": 27900,
+     "is_new": false
+    },
+    {
+     "rank": 45,
+     "title": "Benjamin Evan Ainsworth",
+     "project": "en.wikipedia",
+     "views": 27800,
+     "is_new": false
+    },
+    {
+     "rank": 46,
+     "title": "John Tuggle",
+     "project": "en.wikipedia",
+     "views": 27700,
+     "is_new": false
+    },
+    {
+     "rank": 47,
+     "title": "Ansel Adams",
+     "project": "en.wikipedia",
+     "views": 27000,
+     "is_new": false
+    },
+    {
+     "rank": 48,
+     "title": "The Mule (2018 film)",
+     "project": "en.wikipedia",
+     "views": 27000,
+     "is_new": true
+    },
+    {
+     "rank": 49,
+     "title": "Dirty Harry",
+     "project": "en.wikipedia",
+     "views": 26400,
+     "is_new": true
+    },
+    {
+     "rank": 50,
+     "title": "List of currencies in Asia",
+     "project": "en.wikipedia",
+     "views": 26000,
+     "is_new": true
+    }
+   ],
+   "wiki_date": "2026-12-23"
+  }
+ },
+ "errors": []
+}
