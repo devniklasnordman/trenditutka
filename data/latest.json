@@ -1,137 +1,153 @@
 {
- "date": "2026-12-28",
- "fetched_at": "2026-12-28T16:34:20+00:00",
+ "date": "2026-12-29",
+ "fetched_at": "2026-12-29T14:58:33+00:00",
  "geos": {
   "FI": {
    "trends": [
     {
      "rank": 1,
-     "term": "rauman lukko",
-     "traffic": "100+",
+     "term": "auri salminen",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Sport-valmentajat näkivät hyvät merkit jo aamujäällä: \"Yleensä on joulun jälkeen tahmeaa\"",
-       "source": "Ilkka-Pohjalainen",
-       "url": "https://www.ilkkapohjalainen.fi/sport-valmentajat-nakivat-hyvat-merkit-jo-aamujaal/13823881"
+       "title": "Aivokasvaimen saanut Auri Kananen leikattiin – julkaisi kuvan sairaalavuoteelta",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/viihde/art-2000012508184.html"
       },
       {
-       "title": "Helsingin Jokerit lähestyy putoamisviivaa",
-       "source": "Helsingin Uutiset",
-       "url": "https://www.helsinginuutiset.fi/incoming/10073907"
+       "title": "Auri Salminen leikattiin – Julkaisi kuvia sairaalasta",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/viihdeuutiset/a/1b8402e5-ae2c-4432-8cbe-cd2e21732937"
       },
       {
-       "title": "SM-liiga | Lukon synkkä putki sai jatkoa – ”Ei ollut meillä eväitä voittaa”",
-       "source": "Satakunnan Kansa",
-       "url": "https://www.satakunnankansa.fi/jaakiekko/art-2000012503680.html"
+       "title": "Auri Kananen julkaisi kuvan sairaalasta: \"Elossa\"",
+       "source": "Seiska.fi",
+       "url": "https://www.seiska.fi/kotimaa/auri-kananen-julkaisi-kuvan-sairaalasta-elossa/2364009"
       }
      ],
-     "news24": 1,
+     "news24": 4,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "suoratoisto",
-     "traffic": "100+",
-     "news": [],
-     "news24": 10,
+     "term": "mika aaltola",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Asiantuntija Yhdysvaltojen Kuuban iskuista: ”Eihän tämä ole Suomen etujen mukaista”",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264256"
+      },
+      {
+       "title": "Pääkirjoitus: Trumpilta kylmäävä viesti Suomelle ja Putinille",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/paakirjoitus/a/e4172cb1-bb00-4a0b-b1b2-c3dd3d95dcc1"
+      },
+      {
+       "title": "Trump, Putin ja Xi ajavat etupiiripolitiikkaa – Tyyneys on nyt valttia",
+       "source": "Kauppalehti",
+       "url": "https://www.kauppalehti.fi/uutiset/a/702aabcc-24f7-4396-b8b7-722c098e8afd"
+      }
+     ],
+     "news24": 5,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "vladimir putin",
-     "traffic": "5000+",
+     "term": "nigeria",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Stubb puhui Putinin kanssa",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/kotimaa/a/c9a99210-afac-4fca-86a5-3ccb6e26d600"
+       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/articles/cw200dg3jmzyo"
       },
       {
-       "title": "Stubb puhui Putinin kanssa – Putin myönsi virheen",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/politiikka/art-2000012506670.html"
+       "title": "4 People Dead After Plane Crashes While Approaching Runway",
+       "source": "People.com",
+       "url": "https://people.com/4-dead-after-plane-crashes-while-approaching-runway-airport-12426727"
       },
       {
-       "title": "Presidentti Stubb kävi puhelinkeskustelun Putinin kanssa",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20264241"
+       "title": "Airplane crash in southeastern Nigeria kills 4 people and injures 1",
+       "source": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146"
       }
      ],
-     "news24": 24,
+     "news24": 5,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "tulipalo",
-     "traffic": "200+",
+     "term": "palkka",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "Yksi kuollut omakotitalon tulipalossa Eurajoella",
-       "source": "mtvuutiset.fi",
-       "url": "https://www.mtvuutiset.fi/artikkeli/omakotitalon-palossa-eurajoella-kuolonuhri/9440348"
-      },
-      {
-       "title": "Eurajoella paloi asuinrakennus",
+       "title": "Nyt saat tietää työkaveriesi palkkatason – tasa-arvovaltuutettu kritisoi vesittynyttä palkka-avoimuusdirektiiviä",
        "source": "Yle",
-       "url": "https://yle.fi/a/74-20264137"
+       "url": "https://yle.fi/a/74-20261230"
       },
       {
-       "title": "Tulipalo | Eurajoen rakennuspalossa kuoli yksi ihminen",
-       "source": "Satakunnan Kansa",
-       "url": "https://www.satakunnankansa.fi/satakunta/art-2000012504840.html"
+       "title": "Moni saa nyt yllättäen palkankorotuksen",
+       "source": "Talouselämä",
+       "url": "https://www.talouselama.fi/uutiset/a/b80ce1ed-5a50-4808-bc88-d29820c88b70"
+      },
+      {
+       "title": "Työpaikkojen palkkapuhe muuttuu pian – Näihin kysymyksiin työnantajan kannattaa varautua",
+       "source": "Kauppalehti",
+       "url": "https://www.kauppalehti.fi/uutiset/a/c8ed0176-0b1a-43b1-be4f-7b7690a888d7"
       }
      ],
-     "news24": 22,
+     "news24": 11,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "kouvolan sanomat",
-     "traffic": "500+",
+     "term": "terveys",
+     "traffic": "1000+",
      "news": [
       {
-       "title": "Kesämökki paloi täydellä liekillä Kouvolassa | Paikalliset",
-       "source": "Kouvolan Sanomat",
-       "url": "https://www.kouvolansanomat.fi/paikalliset/10075072"
+       "title": "Terveys ja hyvinvointi eivät ole luksustuotteita – miksi täyttynyt lääkekatto on syytä hyödyntää?",
+       "source": "Puheenvuoro",
+       "url": "https://puheenvuoro.iltalehti.fi/elina-nykyri/terveys-ja-hyvinvointi-eivat-ole-luksustuotteita-miksi-tayttynyt-laakekatto-on-syyta-hyodyntaa/"
       },
       {
-       "title": "Kouvolassa kaksi rakennuspaloa aamupäivän ja iltapäivän aikana - Aamupäivällä paloi kesämökki ja iltapäivällä yksiö",
-       "source": "Tilannemedia",
-       "url": "https://tilannemedia.fi/kouvolassa-kaksi-rakennuspaloa-aamupaivan-ja-iltapaivan-aikana-aamupaivalla-paloi-kesamokki-ja-iltapaivalla-yksio/"
+       "title": "Vuotavat ikenet | Hampaat irrottavaa sairautta esiintyy jo nuorilla aikuisilla",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/tiede/art-2000012457135.html"
       },
       {
-       "title": "Kouvolan Pyöräpajan Juuso Rämä joutui yrittäjäuransa vaikeimpaan paikkaan | Paikalliset",
-       "source": "Kouvolan Sanomat",
-       "url": "https://www.kouvolansanomat.fi/paikalliset/10073144"
+       "title": "Hammaslääkäri voi löytää suustasi merkin sairaudesta, josta et itse tiedä",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/hammaslaakari-voi-loytaa-suustasi-merkin-sairaudesta-josta-et-itse-tieda/9434460"
       }
      ],
-     "news24": 58,
+     "news24": 27,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "manse pp",
+     "term": "paul newman",
      "traffic": "500+",
      "news": [
       {
-       "title": "Manse PP palkkasi uuden kakkospelinjohtajan sekä miehille että naisille",
-       "source": "Aamulehti",
-       "url": "https://www.aamulehti.fi/urheilu/art-2000012506046.html"
+       "title": "Martha Stewart Recalls a Catering Disaster Involving Paul Newman That She Kept Secret for Decades",
+       "source": "Taste of Home",
+       "url": "https://www.tasteofhome.com/article/martha-stewart-dog-ate-paul-newmans-meal/"
       },
       {
-       "title": "Omien kasvattien kotouttamista ja nousijan huippuhankintoja – tässä ovat Miesten Superpesiksen viisi mielenkiintoisinta pelaajasiirtoa",
-       "source": "https://www.vuohi.fi/",
-       "url": "https://www.meksi.fi/a/10074346"
+       "title": "Martha Stewart Reveals Dog Ate Pies for Paul Newman Dinner",
+       "source": "Peradaban.id",
+       "url": "https://peradaban.id/en/martha-stewart-dog-paul-newman"
       },
       {
-       "title": "Tähtilukkarin siirto huippujoukkueeseen ja legendan seuran vaihto – tässä ovat Naisten Superpesiksen viisi mielenkiintoisinta pelaajasiirtoa",
-       "source": "Karjalainen",
-       "url": "https://www.karjalainen.fi/urheilu/10074355"
+       "title": "Martha Stewart Reveals Her Biggest Catering Mishap Ever (and It Was for a Major Celebrity!)",
+       "source": "People.com",
+       "url": "https://people.com/martha-stewart-reveals-her-biggest-catering-mishap-and-it-was-for-paul-newman-12403188"
       }
      ],
      "news24": 3,
@@ -140,48 +156,48 @@
     },
     {
      "rank": 7,
-     "term": "lentoyhtiö",
-     "traffic": "200+",
+     "term": "talviurheilu",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Onko People's maailman oudoin lentoyhtiö? - Se eläköitti juuri ainoan koneensa, Finnairin entisen Embraer E170:n, jolla se on lentänyt 21 kilometrin mittaista kansainvälistä lentoreittiä",
-       "source": "Moottori",
-       "url": "https://moottori.fi/uutinen/onko-peoples-maailman-oudoin-lentoyhtio-se-elakoitti-juuri-ainoan-koneensa-finnairin-entisen-embraer-e170n-jolla-se-on-lentanyt-21-kilometrin-mittaista-kansainvalista-lentoreittia/"
+       "title": "Ristomatti Hakola ja Tiia Olkkonen eivät lähde Tour de Ski -kiertueelle",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264295"
       },
       {
-       "title": "Matkustajia oli lähtiessä 361 ja perillä 362 – lentoyhtiö antoi uudelle tulokkaalle poikkeuksellisen lahjan",
-       "source": "Voice.fi",
-       "url": "https://www.voice.fi/uutiset/matkustajia-oli-lahtiessa-361-ja-perilla-362-lentoyhtio-antoi-uudelle-tulokkaalle-poikkeuksellisen-lahjan"
+       "title": "Norjan supermies ulos Tour de Skiltä",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/talviurheilu/a/974d6728-ad55-4777-87ea-d5da783ff0d6"
       },
       {
-       "title": "Kymmenentuhannen metrin korkeudessa syntyneelle poikavauvalle annettiin ilmaiset lentoliput 25-vuotiaaksi asti.",
-       "source": "Vietnam.vn",
-       "url": "https://www.vietnam.vn/fi/be-trai-sinh-o-do-cao-10-000m-duoc-hang-bay-tang-ve-mien-phi-den-25-tuoi"
+       "title": "Norjalle uusi raju isku: Toinenkin olympiavoittaja sivuun Tour de Skiltä",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/norjalle-uusi-raju-isku-toinenkin-olympiavoittaja-sivuun-tour-de-skilta/9440312"
       }
      ],
-     "news24": 6,
+     "news24": 25,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 8,
-     "term": "sylvester stallone",
+     "term": "александр стубб",
      "traffic": "100+",
      "news": [
       {
-       "title": "Sylvester Stallone Biopic Officially Removed From Most Theaters Following Digital Debut",
-       "source": "Collider",
-       "url": "https://collider.com/i-play-rocky-sylvester-stallone-biopic-removed-from-2400-theaters-box-office/"
+       "title": "Путин позвонил Стуббу и извинился за российскую ракету в воздушном пространстве Финляндии",
+       "source": "BBC",
+       "url": "https://www.bbc.com/russian/articles/c9144n4v34mmo"
       },
       {
-       "title": "Here’s how actual footage from ‘Rocky’ was used in ‘I Play Rocky’",
-       "source": "befores & afters",
-       "url": "https://beforesandafters.com/2026/12/21/heres-how-actual-footage-from-rocky-was-used-in-i-play-rocky/"
+       "title": "Уловка Путина?",
+       "source": "Радио Свобода",
+       "url": "https://www.svoboda.org/a/ulovka-putina/33930058.html"
       },
       {
-       "title": "At the Lincoln",
-       "source": "The Lincoln County News",
-       "url": "https://lcnme.com/371523/arts/at-the-lincoln-506/"
+       "title": "Путин впервые признал, что российская ракета залетела на территорию страны НАТО. Он позвонил Стуббу и объяснил инцидент с Х-101 в Финляндии «техническим сбоем»",
+       "source": "Meduza",
+       "url": "https://meduza.io/news/2026/12/28/putin-pozvonil-stubbu-iz-za-rossiyskoy-rakety-sbitoy-v-finlyandii-on-ob-yasnil-intsident-tehnicheskoy-neispravnostyu-utverzhdayut-v-helsinki"
       }
      ],
      "news24": 0,
@@ -190,48 +206,38 @@
     },
     {
      "rank": 9,
-     "term": "kookoo",
-     "traffic": "2000+",
+     "term": "daryl gurney",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Heittikö Liigan jumbojoukkue pyyhkeen kehään?",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/vedonlyonti/a/cd640548-d027-4d2c-805c-c1c759a7a5e0"
+       "title": "PDC World Darts Championship results: Second seed Gian van Veen stunned by brilliant Daryl Gurney comeback",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/darts/articles/crwyywd0p0d7o"
       },
       {
-       "title": "Kokoonpano | KooKoo vs. Kärpät 28.12.",
-       "source": "Kärpät",
-       "url": "https://www.karpat.fi/uutiset/kokoonpano-kookoo-vs.-k%C3%A4rp%C3%A4t-28.12"
+       "title": "World Darts Championship: Daryl Gurney stuns Gian van Veen as Luke Humphries and Ross Smith win in third round",
+       "source": "Sky Sports",
+       "url": "https://www.skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round"
       },
       {
-       "title": "Viikkoinfo 53/2026: Vuosi päätetään kahdella kotiottelulla ja uusi vuosi alkaa vierasottelulla Raumalla",
-       "source": "KooKoo",
-       "url": "https://www.kookoo.fi/artikkelit/viikkoinfo-53-2026-vuosi-paatetaan-kahdella-kotiottelulla-ja-uusi-vuosi-alkaa-vierasottelulla-raumalla/"
+       "title": "Gurney cuts off reporter & kisses her as fans hail 'funniest interview ever'",
+       "source": "The Sun",
+       "url": "https://www.thesun.co.uk/sport/41538087/daryl-gurney-kisses-polly-james-interview-world-darts-championship/"
       }
      ],
-     "news24": 18,
+     "news24": 3,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "puolustusvaliokunta",
-     "traffic": "10000+",
+     "term": "kolesteroli",
+     "traffic": "5000+",
      "news": [
       {
-       "title": "Putin: Ohjus tuli Suomeen teknisen vian vuoksi – Stubb pitää tiedotustilaisuuden, erikoislähetys kello 18.25",
+       "title": "Kolesterolia voi hoitaa nyt uudella tavalla – turkulainen lääkäri kertoo toimineensa uuden ohjeen mukaan jo pitkään",
        "source": "Yle",
-       "url": "https://yle.fi/a/74-20263911"
-      },
-      {
-       "title": "Päätyikö Venäjän risteilyohjus Suomeen vahingossa? ”Isosta joukosta yksi oli lähtenyt aivan toiseen suuntaan”",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/politiikka/art-2000012504978.html"
-      },
-      {
-       "title": "Hannu oli ensimmäisenä ohjuksen putoamispaikalla – Kuvat paljastavat mielenkiintoisen asian",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/kotimaa/a/1bf373ff-a0aa-45c5-8536-ef809a61d4d9"
+       "url": "https://yle.fi/a/74-20262741"
       }
      ],
      "news24": 10,
@@ -242,557 +248,438 @@
    "wiki": [
     {
      "rank": 1,
-     "title": "Eppu Normaali",
+     "title": "Kuuba",
      "project": "fi.wikipedia",
-     "views": 12300,
+     "views": 9500,
      "is_new": true
     },
     {
      "rank": 2,
-     "title": "Martti Syrjä",
+     "title": "Ben Zyskowicz",
      "project": "fi.wikipedia",
-     "views": 7200,
+     "views": 5200,
      "is_new": true
     },
     {
      "rank": 3,
-     "title": "Pantse Syrjä",
+     "title": "Big Brother Suomi",
      "project": "fi.wikipedia",
-     "views": 6300,
-     "is_new": true
+     "views": 3200,
+     "is_new": false
     },
     {
      "rank": 4,
-     "title": "Big Brother Suomi",
-     "project": "fi.wikipedia",
-     "views": 5400,
-     "is_new": true
+     "title": "2027 PDC World Darts Championship",
+     "project": "en.wikipedia",
+     "views": 2800,
+     "is_new": false
     },
     {
      "rank": 5,
-     "title": "Niskavuori (elokuva)",
+     "title": "Annina Holmberg",
      "project": "fi.wikipedia",
-     "views": 5300,
+     "views": 2700,
      "is_new": true
     },
     {
      "rank": 6,
-     "title": "Oliver Suvanto",
+     "title": "Matias Vanhanen",
      "project": "fi.wikipedia",
-     "views": 5000,
+     "views": 2400,
      "is_new": false
     },
     {
      "rank": 7,
-     "title": "Aku Syrjä",
+     "title": "Kalle Holmberg",
      "project": "fi.wikipedia",
-     "views": 4500,
+     "views": 2400,
      "is_new": true
     },
     {
      "rank": 8,
-     "title": "Mikko Saarela",
-     "project": "fi.wikipedia",
-     "views": 3500,
-     "is_new": true
-    },
-    {
-     "rank": 9,
-     "title": "Juha Torvinen",
-     "project": "fi.wikipedia",
-     "views": 3300,
-     "is_new": true
-    },
-    {
-     "rank": 10,
-     "title": "Big Brother 2026",
-     "project": "fi.wikipedia",
-     "views": 3200,
-     "is_new": true
-    },
-    {
-     "rank": 11,
-     "title": "Kiljusen herrasväen uudet seikkailut",
-     "project": "fi.wikipedia",
-     "views": 2900,
-     "is_new": true
-    },
-    {
-     "rank": 12,
-     "title": "H-101",
-     "project": "fi.wikipedia",
-     "views": 2700,
-     "is_new": false
-    },
-    {
-     "rank": 13,
-     "title": "Niskavuori",
-     "project": "fi.wikipedia",
-     "views": 2600,
-     "is_new": true
-    },
-    {
-     "rank": 14,
-     "title": "Poika ja ilves",
-     "project": "fi.wikipedia",
-     "views": 2600,
-     "is_new": true
-    },
-    {
-     "rank": 15,
-     "title": "Harry Potter (TV series)",
-     "project": "en.wikipedia",
-     "views": 2600,
-     "is_new": false
-    },
-    {
-     "rank": 16,
-     "title": "Sami Ruusukallio",
-     "project": "fi.wikipedia",
-     "views": 2500,
-     "is_new": true
-    },
-    {
-     "rank": 17,
-     "title": "2027 PDC World Darts Championship",
-     "project": "en.wikipedia",
-     "views": 2400,
-     "is_new": true
-    },
-    {
-     "rank": 18,
-     "title": "Viidakkokirja (vuoden 1967 elokuva)",
-     "project": "fi.wikipedia",
-     "views": 2400,
-     "is_new": true
-    },
-    {
-     "rank": 19,
-     "title": "David Attenborough",
-     "project": "fi.wikipedia",
-     "views": 2200,
-     "is_new": true
-    },
-    {
-     "rank": 20,
-     "title": "Jussi Salonoja",
+     "title": "2 hauskaa vekkulia",
      "project": "fi.wikipedia",
      "views": 2100,
      "is_new": true
     },
     {
-     "rank": 21,
-     "title": "Harry Potter (televisiosarja)",
+     "rank": 9,
+     "title": "H-101",
      "project": "fi.wikipedia",
      "views": 2000,
      "is_new": false
     },
     {
-     "rank": 22,
-     "title": "Satu Silvo",
-     "project": "fi.wikipedia",
-     "views": 2000,
+     "rank": 10,
+     "title": "2026 United States attack on Cuba",
+     "project": "en.wikipedia",
+     "views": 1900,
      "is_new": true
     },
     {
-     "rank": 23,
-     "title": "Macaulay Culkin",
+     "rank": 11,
+     "title": "Fidel Castro",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 12,
+     "title": "Oliver Suvanto",
      "project": "fi.wikipedia",
      "views": 1900,
      "is_new": false
     },
     {
-     "rank": 24,
-     "title": "Rauni Luoma",
-     "project": "fi.wikipedia",
-     "views": 1800,
+     "rank": 13,
+     "title": "Cuba",
+     "project": "en.wikipedia",
+     "views": 1900,
      "is_new": true
     },
     {
-     "rank": 25,
-     "title": "Maija-Liisa Márton",
+     "rank": 14,
+     "title": "Big Brother 2026",
      "project": "fi.wikipedia",
-     "views": 1800,
+     "views": 1700,
+     "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "Harry Potter (TV series)",
+     "project": "en.wikipedia",
+     "views": 1700,
+     "is_new": false
+    },
+    {
+     "rank": 16,
+     "title": "Ritva Holmberg",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "Oscar Hemming",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "Sikojenlahden maihinnousu",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Terminaali (elokuva)",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Raúl Castro",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "Teivo Teivainen",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Miguel Díaz-Canel",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Clint Eastwood",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": false
+    },
+    {
+     "rank": 24,
+     "title": "Kh-101",
+     "project": "en.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 25,
+     "title": "Marco Rubio",
+     "project": "fi.wikipedia",
+     "views": 1300,
      "is_new": true
     },
     {
      "rank": 26,
-     "title": "Esko Salminen",
-     "project": "fi.wikipedia",
-     "views": 1700,
-     "is_new": true
-    },
-    {
-     "rank": 27,
-     "title": "Kiljusen herrasväki (elokuva)",
-     "project": "fi.wikipedia",
-     "views": 1700,
-     "is_new": true
-    },
-    {
-     "rank": 28,
-     "title": "Madonna",
-     "project": "fi.wikipedia",
-     "views": 1700,
-     "is_new": true
-    },
-    {
-     "rank": 29,
-     "title": "Kh-101",
-     "project": "en.wikipedia",
-     "views": 1600,
-     "is_new": false
-    },
-    {
-     "rank": 30,
-     "title": "Lauri Porra",
-     "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": false
-    },
-    {
-     "rank": 31,
-     "title": "Oscar Hemming",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": false
-    },
-    {
-     "rank": 32,
-     "title": "Haapajärven varikko",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": false
-    },
-    {
-     "rank": 33,
-     "title": "Niko Saarinen",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": true
-    },
-    {
-     "rank": 34,
-     "title": "Konsta Hietanen",
-     "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 35,
-     "title": "Beau Greaves",
-     "project": "en.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 36,
-     "title": "Michael Jordan",
-     "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 37,
-     "title": "Rauli Badding Somerjoki",
+     "title": "Harry Potter (televisiosarja)",
      "project": "fi.wikipedia",
      "views": 1300,
-     "is_new": false
-    },
-    {
-     "rank": 38,
-     "title": "Aliisa Syrjä",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 39,
-     "title": "Matias Vanhanen",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": false
-    },
-    {
-     "rank": 40,
-     "title": "Frank Abagnale",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 41,
-     "title": "Jukka Sipilä",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 42,
-     "title": "Kirsi Kunnas",
-     "project": "fi.wikipedia",
-     "views": 1200,
-     "is_new": true
-    },
-    {
-     "rank": 43,
-     "title": "Clint Eastwood",
-     "project": "fi.wikipedia",
-     "views": 1200,
      "is_new": false
     }
    ],
-   "wiki_date": "2026-12-27"
+   "wiki_date": "2026-12-28"
   },
   "US": {
    "trends": [
     {
      "rank": 1,
-     "term": "gabriel soto",
-     "traffic": "200+",
+     "term": "ticketmaster",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Gabriel Soto y su ex Geraldine Bazán se unen y claman ayuda para su hija Miranda: \"Está desconsolada\"",
-       "source": "Univision",
-       "url": "https://www.univision.com/famosos/gabriel-soto-y-su-ex-geraldine-bazan-se-unen-y-claman-ayuda-para-su-hija-miranda-esta-desconsolada-video"
+       "title": "One Direction alum Niall Horan cancels Hartford show",
+       "source": "CTPost",
+       "url": "https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php"
       },
       {
-       "title": "Gabriel Soto pide ayuda tras denunciar el ROBO de una maleta en Uber y exhibe los datos del conductor | VIDEO",
-       "source": "Milenio",
-       "url": "https://www.milenio.com/espectaculos/gabriel-soto-pide-ayuda-robo-maleta-expone-datos-conductor"
+       "title": "Niall Horan Cancels Five Spring 2027 US Tour Dates via Ticketmaster With No Specific Explanation Given",
+       "source": "International Business Times UK",
+       "url": "https://www.ibtimes.co.uk/niall-horan-cancels-five-us-tour-dates-2027-1841347"
       },
       {
-       "title": "Gabriel Soto y Geraldine Bazán estallan contra aplicación tras perder las pertenencias de su hija",
-       "source": "El Grafico",
-       "url": "https://www.elgrafico.mx/espectaculos/2026/12/28/gabriel-soto-y-geraldine-bazan-estallan-contra-aplicacion-tras-perder-las-pertenencias-de-su-hija/"
+       "title": "Niall Horan Sparks ‘Serious Worries About His Health’ After Suddenly Canceling 5 Shows Without Detailed Explanation, Source Says",
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://www.newsbreak.com/ok-magazine-561398/5093496097129-niall-horan-sparks-serious-worries-about-his-health-after-suddenly-canceling-5-shows-without-detailed-explanation-source-says"
       }
      ],
-     "news24": 9,
+     "news24": 28,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 2,
-     "term": "carlos gimenez",
-     "traffic": "500+",
+     "term": "rich reese minnesota twins veteran",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Top Miami Republican: More Cuba strikes possible ‘if there isn't a real change’",
-       "source": "Politico",
-       "url": "https://www.politico.com/news/2026/12/28/mario-diaz-balart-cuba-strikes-01228212"
+       "title": "Rich Reese Passes Away",
+       "source": "MLB Trade Rumors",
+       "url": "https://www.mlbtraderumors.com/2026/12/rich-reese-passes-away.html"
       },
       {
-       "title": "South Florida Rep. Mario Diaz Balart reacts to U.S. military strikes on Cuba",
-       "source": "CBS News",
-       "url": "https://www.cbsnews.com/miami/video/south-florida-rep-mario-diaz-balart-reacts-to-u-s-military-strikes-on-cuba/"
+       "title": "Former Twins infielder Rich Reese dead at 85",
+       "source": "New York Post",
+       "url": "https://nypost.com/2026/12/28/sports/former-twins-infielder-rich-reese-dead-at-85/"
       },
       {
-       "title": "GOP US Rep. Gimenez hopes for regime change in Cuba amid US military buildup. Democrats decry risk",
-       "source": "WLRN",
-       "url": "https://www.wlrn.org/americas/2026-12-27/gop-us-rep-gimenez-hopes-for-regime-change-in-cuba-amid-us-military-buildup-democrats-decry-risk"
+       "title": "Twins Mourn the Loss Of Former First Baseman Rich Reese",
+       "source": "Twins Daily",
+       "url": "https://twinsdaily.com/minnesota-twins-rumors/twins-notes/twins-mourn-the-loss-of-former-first-baseman-rich-reese-r584/"
       }
      ],
-     "news24": 20,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 3,
-     "term": "mock draft",
-     "traffic": "500+",
+     "term": "francesca eastwood tribute clint eastwood",
+     "traffic": "200+",
      "news": [
       {
-       "title": "NFL Draft order: Eagles in position for a top 5 pick",
-       "source": "Bleeding Green Nation",
-       "url": "https://www.bleedinggreennation.com/philadelphia-eagles-draft/195450/nfl-draft-order-eagles-in-position-for-a-top-5-pick"
+       "title": "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
+       "source": "People.com",
+       "url": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769"
       },
       {
-       "title": "Eagles move into top 5 of 2027 NFL draft order after Week 16 results",
-       "source": "Eagles Wire",
-       "url": "https://theeagleswire.usatoday.com/story/sports/nfl/eagles/2026/12/27/eagles-2027-nfl-draft-order-top-five-pick-week-16-jaguars-howie-roseman/93390340007/"
+       "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+       "source": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"
       },
       {
-       "title": "Eagles 3-Round Mock Draft: Howie Roseman builds both lines, while landing QB",
-       "source": "Inside the Iggles",
-       "url": "https://insidetheiggles.com/eagles-3-round-mock-draft-howie-roseman-builds-both-lines-while-landing-qb"
+       "title": "Clint Eastwood's cause of death at 96 is revealed",
+       "source": "USA Today",
+       "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/23/clint-eastwood-cause-of-death/93355936007/"
       }
      ],
-     "news24": 71,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 4,
-     "term": "january 2027 calendar",
-     "traffic": "1000+",
+     "term": "is drew mestemaker playing in the bowl game",
+     "traffic": "200+",
      "news": [
       {
-       "title": "The best PTO days to request in 2027",
-       "source": "Axios",
-       "url": "https://www.axios.com/2026/12/27/vacation-days-pto-maximize"
+       "title": "Will Drew Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-play-pop-tarts-110658125.html"
       },
       {
-       "title": "Confirmed by the official calendar | The U.S. changes the date of three holidays in 2027: when they will be",
-       "source": "El Cronista",
-       "url": "https://www.cronista.com/en/today/confirmed-by-the-official-calendar-the-us-changes-the-date-of-three-holidays-in-2027-when-they-will-be/"
+       "title": "Drew Mestemaker Identifies His Biggest NFL Challenge",
+       "source": "roundtable.io",
+       "url": "https://roundtable.io/sports/ncaa/oklahoma-state/football/drew-mestemaker-identifies-his-biggest-nfl-challenge"
       },
       {
-       "title": "These are all the 2027 public holidays In California — and the best dates to stretch your PTO this year",
-       "source": "Secret Los Angeles",
-       "url": "https://secretlosangeles.com/2027-california-public-holiday-calendar-to-maximize-pto/"
+       "title": "Drew Mestemaker embracing coaching role for Oklahoma State football in Pop-Tarts Bowl",
+       "source": "The Oklahoman",
+       "url": "https://www.oklahoman.com/story/sports/college/cowboys/2026/12/29/oklahoma-state-football-drew-mestemaker-pop-tarts-bowl-coach-sideline-osu-cowboys/93397868007/"
       }
      ],
-     "news24": 6,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 5,
-     "term": "chicago cubs",
-     "traffic": "2000+",
+     "term": "car chase",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Chicago Cubs Announce Release of 4 Players From Organization",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-announce-release-4-220506037.html"
+       "title": "Suspect dies after shooting at Irving police during West Oak Cliff SWAT standoff",
+       "source": "FOX 4 News Dallas-Fort Worth",
+       "url": "https://www.fox4news.com/news/swat-standoff-underway-west-oak-cliff"
       },
       {
-       "title": "Chicago Cubs Sign Reliever Reiss Knehr",
-       "source": "Bleacher Nation",
-       "url": "https://www.bleachernation.com/cubs/2026/12/28/chicago-cubs-sign-reliever-reiss-knehr/"
+       "title": "Suspect killed in officer-involved shooting in Dallas after police chase from Irving",
+       "source": "NBC 5 Dallas-Fort Worth",
+       "url": "https://www.nbcdfw.com/news/local/suspect-killed-in-officer-involved-shooting-in-dallas-after-police-chase-from-irving/4122331/"
       },
       {
-       "title": "Cubs Acquire Brewers Castoff Shortly After World Series Championship",
-       "source": "Forbes",
-       "url": "https://www.forbes.com/sites/peterchawaga/2026/12/28/cubs-acquire-brewers-castoff-shortly-after-world-series-championship/"
+       "title": "Irving DWI suspect shot, killed by officers after police chase, standoff and exchange of gunfire in Dallas, officials say",
+       "source": "CBS News",
+       "url": "https://www.cbsnews.com/texas/news/irving-dui-suspect-shot-killed-police-chase-standoff-shooting-dallas-texas-12-28-26/"
       }
      ],
-     "news24": 61,
+     "news24": 15,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "spx",
+     "term": "today show",
      "traffic": "200+",
      "news": [
       {
-       "title": "MS: Morgan Stanley sets SPX buffered securities due January 2029",
-       "source": "Quantisnow",
-       "url": "https://www.quantisnow.com/insight/sec-form-fwp-filed-by-morgan-stanley-6841036"
+       "title": "Best Shop TODAY Finds From 2026: Astercook, Carhartt, More!",
+       "source": "TODAY.com",
+       "url": "https://www.today.com/video/best-shop-today-finds-from-2026-astercook-carhartt-more-276024389939"
       },
       {
-       "title": "S&P 500 sees an unusually ordinary year despite market swings (SP500)",
-       "source": "Seeking Alpha",
-       "url": "https://seekingalpha.com/news/4686962-sp-500-sees-an-unusually-ordinary-year-despite-market-swings"
+       "title": "We Tried Hundreds of Amazon Products in 2026 — These Are the Best, From $8",
+       "source": "TODAY.com",
+       "url": "https://www.today.com/shop/amazon-bestselling-products-2026-rcna616730"
       },
       {
-       "title": "S&P 500 Could Set Record Despite Eight Losing Months in 2026",
-       "source": "Limapagi",
-       "url": "https://www.limapagi.id/en/sp500-eight-losing-months-record"
+       "title": "37 Beauty Products From Amazon Our Readers Loved In 2026",
+       "source": "Yahoo",
+       "url": "https://shopping.yahoo.com/beauty/articles/37-beauty-products-amazon-readers-123103459.html"
       }
      ],
-     "news24": 100,
+     "news24": 49,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 7,
-     "term": "jay clayton",
-     "traffic": "500+",
+     "term": "sitcom",
+     "traffic": "2000+",
      "news": [
       {
-       "title": "Clayton: Feds will ‘step in’ on crime if New York City ‘can’t deliver safety’",
-       "source": "The Hill",
-       "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
+       "title": "‘The King of Queens’ writer says working on sitcom was a ‘nightmare’",
+       "source": "Entertainment Weekly",
+       "url": "https://ew.com/king-of-queens-writer-recalls-nightmare-experience-on-sitcom-12364066"
       },
       {
-       "title": "The left’s patience with Mamdani-Trump is wearing thin",
-       "source": "Politico",
-       "url": "https://www.politico.com/news/2026/12/23/is-the-left-in-nyc-finally-fed-up-with-mamdanis-trump-bromance-01226384"
+       "title": "Writer slams ‘nightmare’ sitcom and star",
+       "source": "News.com.au",
+       "url": "https://www.news.com.au/entertainment/tv/flashback/the-king-of-queens-writer-slams-nightmare-sitcom-and-star-kevin-james/news-story/c127a5d56357dd16329248393f849eb3"
       },
       {
-       "title": "Mamdani’s NYC-DSA allies demand end to NYPD-FBI subway crime partnership, challenging mayor over Trump collaboration | amNewYork",
-       "source": "amNewYork",
-       "url": "https://www.amny.com/news/mamdani-dsa-nypd-subway-crime-partnership/"
+       "title": "‘King of Queens’ writer slams sitcom as a ‘nightmare,’ names beloved A-lister she ‘did not get along with’",
+       "source": "Page Six",
+       "url": "https://pagesix.com/2026/12/28/entertainment/king-of-queens-writer-slams-nightmare-sitcom-names-a-lister-she-didnt-get-along-with/"
       }
      ],
-     "news24": 14,
+     "news24": 41,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 8,
-     "term": "dni",
+     "term": "today's bowl game matchups",
      "traffic": "200+",
      "news": [
       {
-       "title": "Długie weekendy 2027 dla pracujących z niepełnosprawnościami",
-       "source": "Radio Bezpieczna Podróż",
-       "url": "https://bezpiecznapodroz.org/jak-zaplanowac-dlugie-weekendy-w-2027-roku-praktyczny-kalendarz-dla-pracujacych-z-niepelnosprawnosciami-i-ich-opiekunow/"
+       "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+       "source": "NCAA.com",
+       "url": "https://www.ncaa.com/news/football/article/2026-12-28/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
       },
       {
-       "title": "Czy Sylwester jest dniem wolnym od pracy 2026?",
-       "source": "Głogów Nasze Miasto",
-       "url": "https://glogow.naszemiasto.pl/czy-sylwester-jest-dniem-wolnym-od-pracy-2026-czego-nie-robic-w-sylwestra-i-nowy-rok-dni-wolne-od-pracy-w-2027-roku/ar/c15p2-29614107"
+       "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Oregon, Oklahoma",
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/betting/news/college-football-bowl-cfp-quarterfinal-2026-27-score-predictions-picks-best-bets-today/"
       },
       {
-       "title": "Wolne dzieci nie zawsze pokrywa się z urlopem rodziców. Tak warto zaplanować 2027 rok",
-       "source": "eDziecko.pl",
-       "url": "https://www.edziecko.pl/rodzice/7,79361,33186512,rodzice-moga-juz-planowac-rodzinne-wyjazdy-na-2027-rok-warto.html"
+       "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Houston-Oregon",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-houston-oregon-001825657.html"
       }
      ],
-     "news24": 10,
+     "news24": 1,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 9,
-     "term": "gunshot wound",
-     "traffic": "200+",
+     "term": "jonathan haight",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Woman found shot following crash into house in Brockton, investigation underway",
-       "source": "WHDH",
-       "url": "https://whdh.com/news/woman-found-shot-following-crash-into-house-in-brockton-investigation-underway/"
+       "title": "St. Petersburg man accused of killing ex-wife, 3 children dies in hospital",
+       "source": "Tampa Bay Times",
+       "url": "https://www.tampabay.com/news/crime/2026/12/29/st-petersburg-family-stabbing-suspect-jonathan-haight-dies/"
       },
       {
-       "title": "Police investigating Brockton crash, shooting that left woman injured",
-       "source": "WCVB",
-       "url": "https://www.wcvb.com/article/police-investigating-brockton-crash-shooting-that-left-woman-injured/74798316"
+       "title": "St. Pete man accused of killing estranged wife, 3 kids dies in hospital",
+       "source": "FOX 13 Tampa Bay",
+       "url": "https://www.fox13news.com/news/st-pete-man-accused-killing-estranged-wife-3-kids-dies-hospital"
       },
       {
-       "title": "Woman Found With Gunshot Wound After Car Crashes Into House: Reports",
-       "source": "Patch",
-       "url": "https://patch.com/massachusetts/brockton/woman-found-gunshot-wound-after-car-crashes-house-reports"
+       "title": "Vigil planned for St. Pe­tersburg mother, 3 children killed in domestic violence attack",
+       "source": "Bay News 9",
+       "url": "https://baynews9.com/fl/tampa/news/2026/12/29/vigil-planned-for-st-petersburg-mother-3-children-killed-in-domestic-violence-attack"
       }
      ],
-     "news24": 72,
+     "news24": 24,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "vgt",
+     "term": "wnba",
      "traffic": "200+",
      "news": [
       {
-       "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-       "source": "The Motley Fool",
-       "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+       "title": "‘It Looks Dumb,’ ‘It Looks Petty’ — ESPN Legend Blasts Sue Bird, Alex Morgan’s Company Over Sophie Cunningham Snub",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/wnba/articles/looks-dumb-looks-petty-espn-014312470.html"
       },
       {
-       "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-       "source": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/invest-300-month-vanguard-morningstar-222501983.html"
+       "title": "Women's sports outlet leaves Sophie Cunningham off its list of the year's most viral female athletes | OutKick",
+       "source": "Fox News",
+       "url": "https://www.foxnews.com/outkick-sports/womens-sports-outlet-leaves-sophie-cunningham-off-list-years-most-viral-female-athletes"
       },
       {
-       "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-       "source": "Nasdaq",
-       "url": "https://www.nasdaq.com/articles/vanguards-tech-etf-leaves-out-4-magnificent-seven-stocks-heres-fund-id-pair-it-2027"
+       "title": "Was Angel Reese involved? Fans wonder if she had anything to do with Caitlin Clark and Sophie Cunningham being snubbed from most viral list",
+       "source": "MARCA",
+       "url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/28/was-angel-reese-involved-fans-wonder-if-she-had-anything-to-do-with-caitlin-clark-and-sophie-cunningham-being-snubbed-from-most-viral-list.html"
       }
      ],
-     "news24": 5,
+     "news24": 100,
      "is_new": true,
      "days7": 1
     }
@@ -802,354 +689,354 @@
      "rank": 1,
      "title": "Werwulf",
      "project": "en.wikipedia",
-     "views": 220500,
+     "views": 159400,
      "is_new": false
     },
     {
      "rank": 2,
      "title": "Avengers: Doomsday",
      "project": "en.wikipedia",
-     "views": 137000,
+     "views": 117000,
      "is_new": false
     },
     {
      "rank": 3,
-     "title": "Harry Potter (TV series)",
+     "title": "2026 United States attack on Cuba",
      "project": "en.wikipedia",
-     "views": 133500,
-     "is_new": false
+     "views": 110300,
+     "is_new": true
     },
     {
      "rank": 4,
-     "title": "Clint Eastwood",
+     "title": "Cuba",
      "project": "en.wikipedia",
-     "views": 109200,
-     "is_new": false
+     "views": 107900,
+     "is_new": true
     },
     {
      "rank": 5,
-     "title": "The Further Mis-Adventures of Cliff Booth",
+     "title": "Harry Potter (TV series)",
      "project": "en.wikipedia",
-     "views": 91700,
+     "views": 98500,
      "is_new": false
     },
     {
      "rank": 6,
-     "title": "Deaths in 2026",
+     "title": "Paul Anka",
      "project": "en.wikipedia",
-     "views": 65800,
-     "is_new": false
+     "views": 93700,
+     "is_new": true
     },
     {
      "rank": 7,
-     "title": "Dune: Part Three",
+     "title": "Clint Eastwood",
      "project": "en.wikipedia",
-     "views": 63500,
+     "views": 86700,
      "is_new": false
     },
     {
      "rank": 8,
-     "title": "Ah Meng",
+     "title": "David Foster",
      "project": "en.wikipedia",
-     "views": 62500,
-     "is_new": false
+     "views": 79500,
+     "is_new": true
     },
     {
      "rank": 9,
-     "title": "Elizabeth Debicki",
+     "title": "The Further Mis-Adventures of Cliff Booth",
      "project": "en.wikipedia",
-     "views": 52700,
+     "views": 72100,
      "is_new": false
     },
     {
      "rank": 10,
-     "title": "Robert Eggers",
+     "title": "Deaths in 2026",
      "project": "en.wikipedia",
-     "views": 52300,
+     "views": 70700,
      "is_new": false
     },
     {
      "rank": 11,
-     "title": "John Tuggle",
+     "title": "Marco Rubio",
      "project": "en.wikipedia",
-     "views": 50800,
-     "is_new": false
+     "views": 67300,
+     "is_new": true
     },
     {
      "rank": 12,
-     "title": "Bel Powley",
+     "title": "Miguel Díaz-Canel",
      "project": "en.wikipedia",
-     "views": 44400,
-     "is_new": false
+     "views": 65700,
+     "is_new": true
     },
     {
      "rank": 13,
-     "title": "Dominic McLaughlin",
+     "title": "Barbara Mandrell",
      "project": "en.wikipedia",
-     "views": 43100,
-     "is_new": false
+     "views": 65400,
+     "is_new": true
     },
     {
      "rank": 14,
-     "title": "John Lithgow",
+     "title": "Fidel Castro",
      "project": "en.wikipedia",
-     "views": 42400,
-     "is_new": false
+     "views": 56900,
+     "is_new": true
     },
     {
      "rank": 15,
-     "title": "Jumanji: Open World",
+     "title": "Dune: Part Three",
      "project": "en.wikipedia",
-     "views": 42400,
+     "views": 55800,
      "is_new": false
     },
     {
      "rank": 16,
-     "title": "Arabella Stanton",
+     "title": "Raúl Castro",
+     "project": "en.wikipedia",
+     "views": 46300,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "Andy Garcia",
+     "project": "en.wikipedia",
+     "views": 44800,
+     "is_new": true
+    },
+    {
+     "rank": 18,
+     "title": "David Mamet",
+     "project": "en.wikipedia",
+     "views": 44600,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Robert Eggers",
      "project": "en.wikipedia",
      "views": 42200,
      "is_new": false
     },
     {
-     "rank": 17,
-     "title": "Will Howard (American football)",
+     "rank": 20,
+     "title": "Bay of Pigs Invasion",
      "project": "en.wikipedia",
-     "views": 41900,
+     "views": 41700,
      "is_new": true
     },
     {
-     "rank": 18,
+     "rank": 21,
+     "title": "Elizabeth Debicki",
+     "project": "en.wikipedia",
+     "views": 41000,
+     "is_new": false
+    },
+    {
+     "rank": 22,
      "title": "Killing of JonBenét Ramsey",
-     "project": "en.wikipedia",
-     "views": 38600,
-     "is_new": false
-    },
-    {
-     "rank": 19,
-     "title": "Nick Frost",
-     "project": "en.wikipedia",
-     "views": 38500,
-     "is_new": false
-    },
-    {
-     "rank": 20,
-     "title": "Nick Cannon",
      "project": "en.wikipedia",
      "views": 35300,
      "is_new": false
     },
     {
-     "rank": 21,
-     "title": "Aaron Taylor-Johnson",
-     "project": "en.wikipedia",
-     "views": 34900,
-     "is_new": false
-    },
-    {
-     "rank": 22,
-     "title": "Lily Collins",
-     "project": "en.wikipedia",
-     "views": 33200,
-     "is_new": true
-    },
-    {
      "rank": 23,
-     "title": "Paapa Essiedu",
+     "title": "Dominic McLaughlin",
      "project": "en.wikipedia",
-     "views": 33000,
+     "views": 35000,
      "is_new": false
     },
     {
      "rank": 24,
-     "title": "Kirk Cousins",
+     "title": "Katharine McPhee",
      "project": "en.wikipedia",
-     "views": 32900,
+     "views": 33300,
      "is_new": true
     },
     {
      "rank": 25,
-     "title": "Janet McTeer",
+     "title": "Trevor Lawrence",
      "project": "en.wikipedia",
-     "views": 31800,
-     "is_new": false
+     "views": 32600,
+     "is_new": true
     },
     {
      "rank": 26,
-     "title": "Ray Gunn",
+     "title": "Aaron Taylor-Johnson",
      "project": "en.wikipedia",
-     "views": 31800,
+     "views": 31500,
      "is_new": false
     },
     {
      "rank": 27,
-     "title": "Sylvester Stallone",
+     "title": "John Lithgow",
      "project": "en.wikipedia",
-     "views": 31600,
+     "views": 31300,
      "is_new": false
     },
     {
      "rank": 28,
-     "title": "Kwanzaa",
+     "title": "Jumanji: Open World",
      "project": "en.wikipedia",
-     "views": 29600,
+     "views": 30900,
      "is_new": false
     },
     {
      "rank": 29,
-     "title": "Brock Purdy",
+     "title": "Bel Powley",
      "project": "en.wikipedia",
-     "views": 29600,
-     "is_new": true
+     "views": 30200,
+     "is_new": false
     },
     {
      "rank": 30,
-     "title": "Mr. Irrelevant (film)",
+     "title": "Lily Collins",
      "project": "en.wikipedia",
-     "views": 29600,
+     "views": 30200,
      "is_new": false
     },
     {
      "rank": 31,
-     "title": "Verity (film)",
+     "title": "John Tuggle",
      "project": "en.wikipedia",
-     "views": 28700,
-     "is_new": true
+     "views": 29900,
+     "is_new": false
     },
     {
      "rank": 32,
-     "title": "Avengers: Secret Wars",
+     "title": "Arabella Stanton",
      "project": "en.wikipedia",
-     "views": 28500,
-     "is_new": true
+     "views": 29600,
+     "is_new": false
     },
     {
      "rank": 33,
-     "title": "Ansel Adams",
+     "title": "Nick Cannon",
      "project": "en.wikipedia",
-     "views": 28300,
+     "views": 28700,
      "is_new": false
     },
     {
      "rank": 34,
-     "title": "J. K. Rowling",
+     "title": "Ray Gunn",
      "project": "en.wikipedia",
-     "views": 28100,
-     "is_new": true
+     "views": 27800,
+     "is_new": false
     },
     {
      "rank": 35,
-     "title": "Scott Caan",
+     "title": "Nick Frost",
      "project": "en.wikipedia",
-     "views": 27800,
-     "is_new": true
+     "views": 27100,
+     "is_new": false
     },
     {
      "rank": 36,
-     "title": "Heart of the Beast",
+     "title": "Goliath (TV series)",
      "project": "en.wikipedia",
-     "views": 27500,
-     "is_new": true
+     "views": 26700,
+     "is_new": false
     },
     {
      "rank": 37,
-     "title": "Drew Allar",
+     "title": "Verity (film)",
      "project": "en.wikipedia",
-     "views": 27200,
-     "is_new": true
+     "views": 26600,
+     "is_new": false
     },
     {
      "rank": 38,
-     "title": "Goliath (TV series)",
+     "title": "Jerry Jones",
      "project": "en.wikipedia",
-     "views": 27200,
+     "views": 25900,
      "is_new": true
     },
     {
      "rank": 39,
-     "title": "Macaulay Culkin",
+     "title": "Avengers: Secret Wars",
      "project": "en.wikipedia",
-     "views": 26400,
+     "views": 25400,
      "is_new": false
     },
     {
      "rank": 40,
-     "title": "Cade Klubnik",
+     "title": "Paapa Essiedu",
      "project": "en.wikipedia",
-     "views": 26100,
-     "is_new": true
+     "views": 24700,
+     "is_new": false
     },
     {
      "rank": 41,
-     "title": "Mariah Carey",
-     "project": "en.wikipedia",
-     "views": 26000,
-     "is_new": false
-    },
-    {
-     "rank": 42,
-     "title": "Clint Eastwood filmography",
-     "project": "en.wikipedia",
-     "views": 25600,
-     "is_new": false
-    },
-    {
-     "rank": 43,
-     "title": "Nosferatu (2024 film)",
-     "project": "en.wikipedia",
-     "views": 24500,
-     "is_new": true
-    },
-    {
-     "rank": 44,
-     "title": "King (2026 film)",
+     "title": "Ansel Adams",
      "project": "en.wikipedia",
      "views": 24200,
      "is_new": false
     },
     {
-     "rank": 45,
-     "title": "James Stewart",
-     "project": "en.wikipedia",
-     "views": 23900,
-     "is_new": false
-    },
-    {
-     "rank": 46,
-     "title": "Lox Pratt",
+     "rank": 42,
+     "title": "Sylvester Stallone",
      "project": "en.wikipedia",
      "views": 23800,
      "is_new": false
     },
     {
-     "rank": 47,
-     "title": "Boxing Day",
+     "rank": 43,
+     "title": "Kendra Scott",
      "project": "en.wikipedia",
-     "views": 23600,
+     "views": 23700,
+     "is_new": true
+    },
+    {
+     "rank": 44,
+     "title": "Vanessa Kirby",
+     "project": "en.wikipedia",
+     "views": 23200,
+     "is_new": true
+    },
+    {
+     "rank": 45,
+     "title": "Richard Marx",
+     "project": "en.wikipedia",
+     "views": 23100,
+     "is_new": true
+    },
+    {
+     "rank": 46,
+     "title": "Janet McTeer",
+     "project": "en.wikipedia",
+     "views": 22800,
+     "is_new": false
+    },
+    {
+     "rank": 47,
+     "title": "J. K. Rowling",
+     "project": "en.wikipedia",
+     "views": 22700,
      "is_new": false
     },
     {
      "rank": 48,
-     "title": "Brad Pitt",
+     "title": "Cade Klubnik",
      "project": "en.wikipedia",
-     "views": 23600,
-     "is_new": true
+     "views": 22600,
+     "is_new": false
     },
     {
      "rank": 49,
-     "title": "Lily-Rose Depp",
+     "title": "List of Marvel Cinematic Universe films",
      "project": "en.wikipedia",
-     "views": 23600,
+     "views": 22400,
      "is_new": true
     },
     {
      "rank": 50,
-     "title": "Once Upon a Time in Hollywood",
+     "title": "Scott Caan",
      "project": "en.wikipedia",
-     "views": 23500,
-     "is_new": true
+     "views": 21400,
+     "is_new": false
     }
    ],
-   "wiki_date": "2026-12-27"
+   "wiki_date": "2026-12-28"
   }
  },
  "errors": []
