@@ -1,0 +1,1086 @@
+{
+ "date": "2026-12-30",
+ "fetched_at": "2026-12-30T14:16:29+00:00",
+ "geos": {
+  "FI": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "sergei lavrov",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "Lavrov insists NATO must return to 1997 borders",
+       "source": "Українська правда",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069863/"
+      },
+      {
+       "title": "Sybiha challenges Russia to return to its 1997 borders in response to Lavrov’s NATO demands",
+       "source": "The New Voice of Ukraine",
+       "url": "https://english.nv.ua/nation/sybiha-urges-russia-to-leave-ukraine-and-georgia-in-response-to-lavrov-s-nato-demands-50671725.html"
+      },
+      {
+       "title": "Russian Victory Could Push NATO Back to 1997 Borders",
+       "source": "Военное дело",
+       "url": "https://voennoedelo.com/en/posts/id24116-russian-victory-could-push-nato-back-to-1997-borders"
+      }
+     ],
+     "news24": 5,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "tnt",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Dana White: UFC programming could start appearing on TNT, TBS in 2027",
+       "source": "Sports Business Journal",
+       "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/29/dana-white-ufc-programming-could-start-appearing-on-tnt-tbs-in-2027/"
+      },
+      {
+       "title": "Dana White Says The Plan Is For UFC To Simulcast On TNT Or TBS In 2027",
+       "source": "Fightful",
+       "url": "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027/"
+      },
+      {
+       "title": "UFC on TNT? Dana White and Co. ‘absolutely’ headed to cable television in 2027",
+       "source": "MMA Mania",
+       "url": "https://www.mmamania.com/ufc-programming/494540/ufc-on-tnt-dana-white-absolutely-headed-cable-television-2027"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "tesla",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/combined-more-powerful-force-says-145225850.html"
+      },
+      {
+       "title": "Musk’s SpaceX-Tesla Megamerger Isn’t Dead. It’s Just Shelved",
+       "source": "Forbes",
+       "url": "https://www.forbes.com/sites/alanohnsman/2026/12/28/musks-spacex-tesla-megamerger-isnt-dead-its-just-shelved/"
+      },
+      {
+       "title": "ARK’s Brett Winton Calls Tesla’s FSD 15 ‘Alien Technology,’ Predicts Merger Talks With SpaceX to Resume W",
+       "source": "Benzinga",
+       "url": "https://www.benzinga.com/markets/tech/26/12/64497527/arks-brett-winton-calls-teslas-fsd-15-alien-technology-predicts-merger-talks-with-spacex-to-resume-within-3-to-6-months"
+      }
+     ],
+     "news24": 10,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "wetteri",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Asiakkaat kertovat Wetterin ongelmista: autot viipyvät, loppuvelat jäävät maksamatta",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264284"
+      },
+      {
+       "title": "Tunnetun autoliikkeen miljonääripomo ulos",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/autouutiset/a/9c77692e-8ce9-4c13-80a9-a7352dff5521"
+      },
+      {
+       "title": "Autokauppa | Wetterin toimitusjohtajalle lähtöpassit",
+       "source": "Satakunnan Kansa",
+       "url": "https://www.satakunnankansa.fi/talous/art-2000012506109.html"
+      }
+     ],
+     "news24": 2,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "sander pärn",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Virolainen MM-rallikuski kadonnut",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ralli/a/eff212c2-64a7-4435-8f6d-54a067bfa4f5"
+      },
+      {
+       "title": "Poliisi etsii kadonnutta virolaista rallikuskia",
+       "source": "Rallit.fi",
+       "url": "https://www.rallit.fi/poliisi-etsii-kadonnutta-virolaista-rallikuskia/"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "koira",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "Poliisia avustanut Sokka-koira kuoli, koska autoilija ei hidastanut tarpeeksi varoituksista huolimatta",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264174"
+      },
+      {
+       "title": "Sudet tappoivat Outin Niisku-koiran kotipihassa",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/kotimaa/art-2000012507189.html"
+      },
+      {
+       "title": "Kuuden suden lauma tappoi koiran kotipihan tuntumassa Vampulassa",
+       "source": "Alueviesti",
+       "url": "https://alueviesti.fi/2026/12/29/kuuden-suden-lauma-tappoi-koiran-kotipihan-tuntumassa-vampulassa/"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "verkkouutiset",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "”Moskova kaatuu Krimin kautta” – Ukraina paljasti operaationsa nimen",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/moskova-kaatuu-krimin-kautta-ukraina-paljasti-operaationsa-nimen/"
+      },
+      {
+       "title": "Ukraina haluaa Venäjän \"potentiaalin\" Krimillä nollaan",
+       "source": "mtvuutiset.fi",
+       "url": "https://www.mtvuutiset.fi/artikkeli/ukraina-haluaa-venajan-potentiaalin-krimilla-nollaan/9440714"
+      },
+      {
+       "title": "Ukraina kertoo heikentäneensä iskuillaan Venäjän joukkojen toimintamahdollisuuksia Krimillä.\n\n👉 https://www.mtvuutiset.fi/artikkeli/ukraina-haluaa-venajan-potentiaalin-krimilla-nollaan/9440714",
+       "source": "Facebook",
+       "url": "https://www.facebook.com/mtvuutiset/posts/ukraina-kertoo-heikent%C3%A4neens%C3%A4-iskuillaan-ven%C3%A4j%C3%A4n-joukkojen-toimintamahdollisuuks/1675978084557439/"
+      }
+     ],
+     "news24": 72,
+     "is_new": true,
+     "days7": 2
+    },
+    {
+     "rank": 8,
+     "term": "jari-matti latvala",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Kimi Räikkösen ökytalo vedettiin mukaan Jari-Matti Latvalan verosoppaan",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ralli/a/45cb2ed2-fb34-4391-925b-bb0fa0058ebf"
+      },
+      {
+       "title": "Jari-Matti Latvala maalasi karun skenaarion – pelissä muutakin kuin Toyota-pesti",
+       "source": "Rallit.fi",
+       "url": "https://www.rallit.fi/jari-matti-latvala-maalasi-karun-skenaarion-pelissa-muutakin-kuin-toyota-pesti/"
+      },
+      {
+       "title": "Rallilegendalta erikoista vihjailua Jari-Matti Latvalan oikeustapauksesta – \"Muissa maissa\"",
+       "source": "SporttiUutiset.fi",
+       "url": "https://sporttiuutiset.fi/ralli/rallilegendalta-erikoista-vihjailua-jari-matti-latvalan-oikeustapauksesta-muissa-maissa/"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "lara gut-behrami",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "Retired Swiss Ski Racer Lara Gut-Behrami Reportedly Pregnant",
+       "source": "SnowBrains",
+       "url": "https://snowbrains.com/retired-swiss-ski-racer-lara-gut-behrami-reportedly-pregnant/"
+      },
+      {
+       "title": "Lara Gut-Behrami and Valon Behrami Are Expecting Their First Child Together",
+       "source": "upday News",
+       "url": "https://www.upday.com/uk/lara-gut-behrami-and-valon-behrami-are-expecting-their-first-child-together/pte7yp4"
+      },
+      {
+       "title": "Former ski star Lara Gut-Behrami is expecting her first child",
+       "source": "blue News",
+       "url": "https://www.bluewin.ch/en/sport/ski/former-ski-star-lara-gut-behrami-is-expecting-her-first-child-li.3733484"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "riikka suominen",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "KK: Riikka Suominen – ero!",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/viihde/art-2000012510482.html"
+      },
+      {
+       "title": "Riikka Suominen: ”Vertasin, olenko kumppanistani yhtä fiiliksissä kuin vanhempani olivat toisistaan”",
+       "source": "Kodin Kuvalehti",
+       "url": "https://www.kodinkuvalehti.fi/artikkeli/lue/ihmiset/riikka-suominen-vertasin-olenko-kumppanistani-yhta-fiiliksissa-kuin"
+      },
+      {
+       "title": "KK: Riikka Suominen erosi",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/viihdeuutiset/a/80219f0a-37ae-4539-a2b1-d7839b5df206"
+      }
+     ],
+     "news24": 3,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Ralf Gothóni",
+     "project": "fi.wikipedia",
+     "views": 11700,
+     "is_new": true
+    },
+    {
+     "rank": 2,
+     "title": "Kaj Chydenius",
+     "project": "fi.wikipedia",
+     "views": 5500,
+     "is_new": true
+    },
+    {
+     "rank": 3,
+     "title": "Kalle Chydenius",
+     "project": "fi.wikipedia",
+     "views": 5300,
+     "is_new": true
+    },
+    {
+     "rank": 4,
+     "title": "Jussi Chydenius",
+     "project": "fi.wikipedia",
+     "views": 4500,
+     "is_new": true
+    },
+    {
+     "rank": 5,
+     "title": "Kirsi Aaltola",
+     "project": "fi.wikipedia",
+     "views": 4000,
+     "is_new": true
+    },
+    {
+     "rank": 6,
+     "title": "Mika Aaltola",
+     "project": "fi.wikipedia",
+     "views": 3500,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "Elina Vähälä",
+     "project": "fi.wikipedia",
+     "views": 3200,
+     "is_new": true
+    },
+    {
+     "rank": 8,
+     "title": "Olin nahjuksen vaimo",
+     "project": "fi.wikipedia",
+     "views": 3000,
+     "is_new": true
+    },
+    {
+     "rank": 9,
+     "title": "2027 PDC World Darts Championship",
+     "project": "en.wikipedia",
+     "views": 2900,
+     "is_new": false
+    },
+    {
+     "rank": 10,
+     "title": "Oscar Hemming",
+     "project": "fi.wikipedia",
+     "views": 2800,
+     "is_new": false
+    },
+    {
+     "rank": 11,
+     "title": "Oliver Suvanto",
+     "project": "fi.wikipedia",
+     "views": 2600,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Kuuba",
+     "project": "fi.wikipedia",
+     "views": 2600,
+     "is_new": false
+    },
+    {
+     "rank": 13,
+     "title": "Kaisa Korhonen",
+     "project": "fi.wikipedia",
+     "views": 2400,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Onnen maa",
+     "project": "fi.wikipedia",
+     "views": 2200,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Emil Hemming",
+     "project": "fi.wikipedia",
+     "views": 2000,
+     "is_new": true
+    },
+    {
+     "rank": 16,
+     "title": "Max Westergård",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "Suomen alle 20-vuotiaiden jääkiekkomaajoukkue",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 18,
+     "title": "Big Brother Suomi",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": false
+    },
+    {
+     "rank": 19,
+     "title": "Maris Gothóni",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Matias Vanhanen",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": false
+    },
+    {
+     "rank": 21,
+     "title": "Paul Newman",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Harry Potter (TV series)",
+     "project": "en.wikipedia",
+     "views": 1400,
+     "is_new": false
+    },
+    {
+     "rank": 23,
+     "title": "Veeti Ruotsalainen",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 24,
+     "title": "Ville Mäntymaa",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Alexi Laiho",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 26,
+     "title": "Jesse Pärssinen",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 27,
+     "title": "Michael Penttilä",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 28,
+     "title": "H-101",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 29,
+     "title": "Beau Greaves",
+     "project": "en.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 30,
+     "title": "Elina Pohjanpää",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
+    },
+    {
+     "rank": 31,
+     "title": "Jere Somervuori",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
+    }
+   ],
+   "wiki_date": "2026-12-29"
+  },
+  "US": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "debt crisis",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+       "source": "The Atlantic",
+       "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/"
+      },
+      {
+       "title": "Democrats waver on playing debt-limit hardball",
+       "source": "Politico",
+       "url": "https://www.politico.com/news/2026/12/28/democrats-debt-limit-default-01227727"
+      },
+      {
+       "title": "Debt Ceiling Fight Awaits Democrats and White House Next Year",
+       "source": "Bloomberg Government News",
+       "url": "https://news.bgov.com/bloomberg-government-news/debt-ceiling-fight-awaits-democrats-and-white-house-next-year"
+      }
+     ],
+     "news24": 17,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "kering",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/articles/c68jj04n48meo"
+      },
+      {
+       "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+      },
+      {
+       "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "collin gosselin disputes kate",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Kate Gosselin Shares Rare Snap with 7 of Her 8 Kids as She Recaps How She Spent the Holidays",
+       "source": "People.com",
+       "url": "https://people.com/kate-gosselin-shares-rare-snap-with-her-children-12427514"
+      },
+      {
+       "title": "Furious Collin Gosselin accuses mom Kate of lying about Christmas reunion with siblings: ‘It’s damaging’",
+       "source": "Page Six",
+       "url": "https://pagesix.com/2026/12/29/celebrity-news/collin-gosselin-accuses-mom-kate-of-lying-about-christmas-reunion-with-siblings/"
+      },
+      {
+       "title": "Kate Gosselin Shares How She and 7 of Her 8 Kids Celebrated Christmas Without Son Collin Gosselin",
+       "source": "E! News",
+       "url": "https://www.eonline.com/news/1439142/kate-gosselin-shares-photo-of-christmas-without-son-collin-gosselin"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "connections hint today mashable",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Unofficial GTA 6 PC port mods are already spiraling out of control, literally",
+       "source": "Mashable",
+       "url": "https://mashable.com/entertainment/unofficial-gta-6-pc-port-mods-katamari-ai"
+      },
+      {
+       "title": "Ambitious GTA VI PC mod lets players roll up everything from hydrants to hotels",
+       "source": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/Ambitious-GTA-VI-PC-mod-lets-players-roll-up-everything-from-hydrants-to-hotels.1490876.0.html"
+      },
+      {
+       "title": "GTAmari Mod Brings Katamari-Style Chaos to Leaked GTA VI Windows Build",
+       "source": "Windows Forum",
+       "url": "https://windowsforum.com/news/gtamari-mod-brings-katamari-style-chaos-to-leaked-gta-vi-windows-build.458959/"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "good morning america",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Expert picks for your New Year's Eve outfit",
+       "source": "Good Morning America",
+       "url": "https://www.goodmorningamerica.com/shop/story/expert-picks-new-years-eve-outfit-139211460"
+      },
+      {
+       "title": "Still need a New Year's Eve outfit? A Free People stylist shares 3 easy styling tricks",
+       "source": "USA Today",
+       "url": "https://www.usatoday.com/story/shopping/style/apparel/2026/12/29/free-people-stylist-easy-styling-tricks-new-years-eve/93399552007/"
+      },
+      {
+       "title": "Eight easy New Year’s Eve style updates – for under £50",
+       "source": "The Telegraph",
+       "url": "https://www.telegraph.co.uk/fashion/style/new-years-eve-style-updates/"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "winter storm warning",
+     "traffic": "5000+",
+     "news": [
+      {
+       "title": "NorCal storm live updates: Thousands lose power; Streets flood, Sierra snow piles up",
+       "source": "KCRA",
+       "url": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287"
+      },
+      {
+       "title": "California winter storm: chain controls, ski resort closures and flood watch",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/news/weather-news/articles/california-winter-storm-chain-controls-130148882.html"
+      },
+      {
+       "title": "Operations Update: Wednesday, December 30 Mountain Closure",
+       "source": "Palisades Tahoe",
+       "url": "https://blog.palisadestahoe.com/operations/december-29-operations-update/"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "today show",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Beloved NBC News star welcomes first child on Christmas Day",
+       "source": "Cleveland.com",
+       "url": "https://www.cleveland.com/entertainment/2026/12/beloved-nbc-news-star-welcomes-first-child-on-christmas-day.html"
+      },
+      {
+       "title": "‘Today’ Correspondent Emilie Ikeda Reveals She Welcomed Baby Girl with Husband Patrick McGuire on Christmas Day",
+       "source": "People.com",
+       "url": "https://people.com/today-correspondent-emilie-ikeda-welcomes-first-baby-with-husband-patrick-mcguire-12426812"
+      },
+      {
+       "title": "'Today' host Emilie Ikeda welcomes first baby after surprise pregnancy reveal",
+       "source": "USA Today",
+       "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/29/emilie-ikeda-welcomes-baby-today-show-husband-patrick-mcguire/93409009007/"
+      }
+     ],
+     "news24": null,
+     "is_new": false,
+     "days7": 2
+    },
+    {
+     "rank": 8,
+     "term": "secretary of state",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Jocelyn Benson leaves behind a secretary of state’s office that is much different than she found it",
+       "source": "Michigan Advance",
+       "url": "https://michiganadvance.com/2026/12/27/jocelyn-benson-leaves-behind-a-secretary-of-states-office-that-is-much-different-than-she-found-it/"
+      },
+      {
+       "title": "Michigan's next secretary of state names leadership team",
+       "source": "Spectrum News",
+       "url": "https://spectrumlocalnews.com/mi/michigan/news/2026/12/22/michigan-sos-chooses-leadership"
+      },
+      {
+       "title": "Caroleene Dobson will take aim at small business fees, red tape: 'Part of the problem is even figuring out what tape there is'",
+       "source": "Yellowhammer News",
+       "url": "https://yellowhammernews.com/caroleene-dobson-will-take-aim-at-small-business-fees-red-tape-part-of-the-problem-is-even-figuring-out-what-tape-there-is/"
+      }
+     ],
+     "news24": null,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "kelce swift first married christmas",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married",
+       "source": "People.com",
+       "url": "https://people.com/travis-kelce-shares-touching-gifts-he-and-taylor-swift-received-for-their-first-christmas-married-12430200"
+      },
+      {
+       "title": "Taylor Swift and Travis Kelce's First Christmas as a Married Couple Comes With a Sweet Surprise",
+       "source": "Sports Illustrated",
+       "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-travis-kelce-first-christmas-married-couple-sweet-surprise"
+      },
+      {
+       "title": "Taylor Swift’s dad won Christmas, giving Travis Kelce the ‘best’ gift",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nfl/articles/taylor-swift-dad-won-christmas-120543405.html"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "rob gronkowski",
+     "traffic": "5000+",
+     "news": [
+      {
+       "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+       "source": "ESPN",
+       "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
+      },
+      {
+       "title": "13 players advance to final stage for Pro Football Hall of Fame Class of 2027",
+       "source": "Pro Football Hall of Fame",
+       "url": "https://www.profootballhof.com/news/13-players-advance-to-final-stage-for-pro-football-hall-of-fame-class-of-2027"
+      },
+      {
+       "title": "Eli Manning and Frank Gore miss out on final list for Pro Football Hall of Fame Class of 2027",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nfl/article/eli-manning-and-frank-gore-miss-out-on-final-list-for-pro-football-hall-of-fame-class-of-2027-234310416.html"
+      }
+     ],
+     "news24": 51,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Werwulf",
+     "project": "en.wikipedia",
+     "views": 124300,
+     "is_new": false
+    },
+    {
+     "rank": 2,
+     "title": "Clint Eastwood",
+     "project": "en.wikipedia",
+     "views": 110400,
+     "is_new": false
+    },
+    {
+     "rank": 3,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 98900,
+     "is_new": false
+    },
+    {
+     "rank": 4,
+     "title": "2026 United States attack on Cuba",
+     "project": "en.wikipedia",
+     "views": 70400,
+     "is_new": false
+    },
+    {
+     "rank": 5,
+     "title": "Deaths in 2026",
+     "project": "en.wikipedia",
+     "views": 69500,
+     "is_new": false
+    },
+    {
+     "rank": 6,
+     "title": "Fidel Castro",
+     "project": "en.wikipedia",
+     "views": 69400,
+     "is_new": false
+    },
+    {
+     "rank": 7,
+     "title": "Cuba",
+     "project": "en.wikipedia",
+     "views": 68600,
+     "is_new": false
+    },
+    {
+     "rank": 8,
+     "title": "Harry Potter (TV series)",
+     "project": "en.wikipedia",
+     "views": 67400,
+     "is_new": false
+    },
+    {
+     "rank": 9,
+     "title": "Kendra Scott",
+     "project": "en.wikipedia",
+     "views": 57300,
+     "is_new": false
+    },
+    {
+     "rank": 10,
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "project": "en.wikipedia",
+     "views": 54200,
+     "is_new": false
+    },
+    {
+     "rank": 11,
+     "title": "Raúl Castro",
+     "project": "en.wikipedia",
+     "views": 47100,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Eve Brenner",
+     "project": "en.wikipedia",
+     "views": 46200,
+     "is_new": true
+    },
+    {
+     "rank": 13,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 45600,
+     "is_new": false
+    },
+    {
+     "rank": 14,
+     "title": "Mazzy Star",
+     "project": "en.wikipedia",
+     "views": 44200,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Miguel Díaz-Canel",
+     "project": "en.wikipedia",
+     "views": 43700,
+     "is_new": false
+    },
+    {
+     "rank": 16,
+     "title": "Marco Rubio",
+     "project": "en.wikipedia",
+     "views": 43100,
+     "is_new": false
+    },
+    {
+     "rank": 17,
+     "title": "Zac Brown",
+     "project": "en.wikipedia",
+     "views": 42300,
+     "is_new": true
+    },
+    {
+     "rank": 18,
+     "title": "J. J. McCarthy",
+     "project": "en.wikipedia",
+     "views": 39600,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Jahmyr Gibbs",
+     "project": "en.wikipedia",
+     "views": 36000,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Robert Eggers",
+     "project": "en.wikipedia",
+     "views": 35400,
+     "is_new": false
+    },
+    {
+     "rank": 21,
+     "title": "Draymond Green",
+     "project": "en.wikipedia",
+     "views": 34900,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Elizabeth Holmes",
+     "project": "en.wikipedia",
+     "views": 32000,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Elizabeth Debicki",
+     "project": "en.wikipedia",
+     "views": 31200,
+     "is_new": false
+    },
+    {
+     "rank": 24,
+     "title": "Hope Sandoval",
+     "project": "en.wikipedia",
+     "views": 30000,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Anthony Davis",
+     "project": "en.wikipedia",
+     "views": 29400,
+     "is_new": true
+    },
+    {
+     "rank": 26,
+     "title": "Killing of JonBenét Ramsey",
+     "project": "en.wikipedia",
+     "views": 28700,
+     "is_new": false
+    },
+    {
+     "rank": 27,
+     "title": "Aaron Taylor-Johnson",
+     "project": "en.wikipedia",
+     "views": 27600,
+     "is_new": false
+    },
+    {
+     "rank": 28,
+     "title": "Jumanji: Open World",
+     "project": "en.wikipedia",
+     "views": 27400,
+     "is_new": false
+    },
+    {
+     "rank": 29,
+     "title": "Spider-Man: Brand New Day",
+     "project": "en.wikipedia",
+     "views": 27200,
+     "is_new": true
+    },
+    {
+     "rank": 30,
+     "title": "Nick Cannon",
+     "project": "en.wikipedia",
+     "views": 27000,
+     "is_new": false
+    },
+    {
+     "rank": 31,
+     "title": "Goliath (TV series)",
+     "project": "en.wikipedia",
+     "views": 26300,
+     "is_new": false
+    },
+    {
+     "rank": 32,
+     "title": "Lily Collins",
+     "project": "en.wikipedia",
+     "views": 26300,
+     "is_new": false
+    },
+    {
+     "rank": 33,
+     "title": "Fulgencio Batista",
+     "project": "en.wikipedia",
+     "views": 26300,
+     "is_new": true
+    },
+    {
+     "rank": 34,
+     "title": "John Tuggle",
+     "project": "en.wikipedia",
+     "views": 26000,
+     "is_new": false
+    },
+    {
+     "rank": 35,
+     "title": "Ansel Adams",
+     "project": "en.wikipedia",
+     "views": 25600,
+     "is_new": false
+    },
+    {
+     "rank": 36,
+     "title": "Che Guevara",
+     "project": "en.wikipedia",
+     "views": 25200,
+     "is_new": true
+    },
+    {
+     "rank": 37,
+     "title": "Julián Quiñones",
+     "project": "en.wikipedia",
+     "views": 25000,
+     "is_new": true
+    },
+    {
+     "rank": 38,
+     "title": "Bay of Pigs Invasion",
+     "project": "en.wikipedia",
+     "views": 24800,
+     "is_new": false
+    },
+    {
+     "rank": 39,
+     "title": "Jared Goff",
+     "project": "en.wikipedia",
+     "views": 24200,
+     "is_new": true
+    },
+    {
+     "rank": 40,
+     "title": "Dominic McLaughlin",
+     "project": "en.wikipedia",
+     "views": 23400,
+     "is_new": false
+    },
+    {
+     "rank": 41,
+     "title": "Alina Fernández",
+     "project": "en.wikipedia",
+     "views": 23000,
+     "is_new": true
+    },
+    {
+     "rank": 42,
+     "title": "Amon-Ra St. Brown",
+     "project": "en.wikipedia",
+     "views": 22800,
+     "is_new": true
+    },
+    {
+     "rank": 43,
+     "title": "Cassadee Pope",
+     "project": "en.wikipedia",
+     "views": 22600,
+     "is_new": true
+    },
+    {
+     "rank": 44,
+     "title": "Ray Gunn",
+     "project": "en.wikipedia",
+     "views": 22600,
+     "is_new": false
+    },
+    {
+     "rank": 45,
+     "title": "John Lithgow",
+     "project": "en.wikipedia",
+     "views": 22200,
+     "is_new": false
+    },
+    {
+     "rank": 46,
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "project": "en.wikipedia",
+     "views": 22100,
+     "is_new": true
+    },
+    {
+     "rank": 47,
+     "title": "Verity (film)",
+     "project": "en.wikipedia",
+     "views": 22000,
+     "is_new": false
+    },
+    {
+     "rank": 48,
+     "title": "Avengers: Secret Wars",
+     "project": "en.wikipedia",
+     "views": 21600,
+     "is_new": false
+    },
+    {
+     "rank": 49,
+     "title": "Personal life of Clint Eastwood",
+     "project": "en.wikipedia",
+     "views": 21300,
+     "is_new": true
+    },
+    {
+     "rank": 50,
+     "title": "Arabella Stanton",
+     "project": "en.wikipedia",
+     "views": 21200,
+     "is_new": false
+    }
+   ],
+   "wiki_date": "2026-12-29"
+  }
+ },
+ "errors": [
+  "news24 FI: 3/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests",
+  "news24 US: 5/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests"
+ ]
+}
