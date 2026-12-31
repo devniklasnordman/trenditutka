@@ -1,53 +1,28 @@
 {
- "date": "2026-12-30",
- "fetched_at": "2026-12-30T14:16:29+00:00",
+ "date": "2026-12-31",
+ "fetched_at": "2026-12-31T14:29:02+00:00",
  "geos": {
   "FI": {
    "trends": [
     {
      "rank": 1,
-     "term": "sergei lavrov",
-     "traffic": "2000+",
+     "term": "satakunnan käräjäoikeus",
+     "traffic": "100+",
      "news": [
       {
-       "title": "Lavrov insists NATO must return to 1997 borders",
-       "source": "Українська правда",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069863/"
+       "title": "Varusmies osoitteli aseella ja uhkaili – oikeus tuomitsi kolmesta rikoksesta",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264370"
       },
       {
-       "title": "Sybiha challenges Russia to return to its 1997 borders in response to Lavrov’s NATO demands",
-       "source": "The New Voice of Ukraine",
-       "url": "https://english.nv.ua/nation/sybiha-urges-russia-to-leave-ukraine-and-georgia-in-response-to-lavrov-s-nato-demands-50671725.html"
+       "title": "Viisi nuorta piiritti ja yksi hakkasi alaikäistä baseball-mailalla Porissa – oikeus tuomitsi ehdolliseen vankeuteen",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264470"
       },
       {
-       "title": "Russian Victory Could Push NATO Back to 1997 Borders",
-       "source": "Военное дело",
-       "url": "https://voennoedelo.com/en/posts/id24116-russian-victory-could-push-nato-back-to-1997-borders"
-      }
-     ],
-     "news24": 5,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 2,
-     "term": "tnt",
-     "traffic": "500+",
-     "news": [
-      {
-       "title": "Dana White: UFC programming could start appearing on TNT, TBS in 2027",
-       "source": "Sports Business Journal",
-       "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/29/dana-white-ufc-programming-could-start-appearing-on-tnt-tbs-in-2027/"
-      },
-      {
-       "title": "Dana White Says The Plan Is For UFC To Simulcast On TNT Or TBS In 2027",
-       "source": "Fightful",
-       "url": "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027/"
-      },
-      {
-       "title": "UFC on TNT? Dana White and Co. ‘absolutely’ headed to cable television in 2027",
-       "source": "MMA Mania",
-       "url": "https://www.mmamania.com/ufc-programming/494540/ufc-on-tnt-dana-white-absolutely-headed-cable-television-2027"
+       "title": "Rikos | Vuoden vaihtuessa Porissa tapahtui nuorten välinen julma väkivallanteko",
+       "source": "Satakunnan Kansa",
+       "url": "https://www.satakunnankansa.fi/satakunta/art-2000012496664.html"
       }
      ],
      "news24": 1,
@@ -55,49 +30,49 @@
      "days7": 1
     },
     {
-     "rank": 3,
-     "term": "tesla",
-     "traffic": "500+",
+     "rank": 2,
+     "term": "фейерверк",
+     "traffic": "100+",
      "news": [
       {
-       "title": "‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume",
-       "source": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/combined-more-powerful-force-says-145225850.html"
+       "title": "Что обязательно надо сделать перед запуском фейерверка, чтобы не уехать в больницу",
+       "source": "URA.RU",
+       "url": "https://ura.news/news/1053157946"
       },
       {
-       "title": "Musk’s SpaceX-Tesla Megamerger Isn’t Dead. It’s Just Shelved",
-       "source": "Forbes",
-       "url": "https://www.forbes.com/sites/alanohnsman/2026/12/28/musks-spacex-tesla-megamerger-isnt-dead-its-just-shelved/"
+       "title": "Нижегородцам объяснили, как оказать ребенку помощь при ожоге от петарды",
+       "source": "НИА «Нижний Новгород",
+       "url": "https://www.niann.ru/?id=650374"
       },
       {
-       "title": "ARK’s Brett Winton Calls Tesla’s FSD 15 ‘Alien Technology,’ Predicts Merger Talks With SpaceX to Resume W",
-       "source": "Benzinga",
-       "url": "https://www.benzinga.com/markets/tech/26/12/64497527/arks-brett-winton-calls-teslas-fsd-15-alien-technology-predicts-merger-talks-with-spacex-to-resume-within-3-to-6-months"
+       "title": "В Советске предпринимателей оштрафовали после проверок продажи пиротехники",
+       "source": "Newsroom24",
+       "url": "https://newsroom24.ru/kaliningrad/news/criminal/2026/news_403704/"
       }
      ],
-     "news24": 10,
+     "news24": 0,
      "is_new": true,
      "days7": 1
     },
     {
-     "rank": 4,
-     "term": "wetteri",
-     "traffic": "1000+",
+     "rank": 3,
+     "term": "martin herem",
+     "traffic": "500+",
      "news": [
       {
-       "title": "Asiakkaat kertovat Wetterin ongelmista: autot viipyvät, loppuvelat jäävät maksamatta",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20264284"
+       "title": "Russia is restoring Second World War-era airfields near Estonian border – Estonian defence minister",
+       "source": "Українська правда",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070207/"
       },
       {
-       "title": "Tunnetun autoliikkeen miljonääripomo ulos",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/autouutiset/a/9c77692e-8ce9-4c13-80a9-a7352dff5521"
+       "title": "Russia moves to restore World War II-era airfields near Estonian border, minister says",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/news/world/articles/russia-moves-restore-world-war-125908381.html"
       },
       {
-       "title": "Autokauppa | Wetterin toimitusjohtajalle lähtöpassit",
-       "source": "Satakunnan Kansa",
-       "url": "https://www.satakunnankansa.fi/talous/art-2000012506109.html"
+       "title": "Putin revives WW2 bases on Nato’s doorstep in sinister military build-up sparking fears of kamikaze drone blitz on West",
+       "source": "The Sun",
+       "url": "https://www.thesun.co.uk/news/41569659/putin-revives-ww2-bases-nato/"
       }
      ],
      "news24": 2,
@@ -105,44 +80,492 @@
      "days7": 1
     },
     {
+     "rank": 4,
+     "term": "2027",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Vuoden 1999 kalenterin voi kaivaa esiin – myös ainakin yhdeksän muuta vuosikertaa kelpaa",
+       "source": "Como.fi",
+       "url": "https://www.como.fi/uutiset/vuoden-1999-kalenterin-voi-kaivaa-esiin-myos-ainakin-yhdeksan-muuta-vuosikertaa-kelpaa/"
+      },
+      {
+       "title": "Hyytävä ennustus vuodelle 2027: Putin jättää tehtävänsä – Seuraus uhkaa Eurooppaa",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ulkomaat/a/ac40b1db-775a-46b4-ba46-9e21c9bd08f5"
+      },
+      {
+       "title": "Ennustaja Athos Salomé ensi vuodesta: ”Kokonaiset kaupungit voivat pimentyä”",
+       "source": "Stara.fi",
+       "url": "https://www.stara.fi/2026/12/30/ennustaja-athos-salome-ensi-vuodesta-kokonaiset-kaupungit-voivat-pimentya/"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
      "rank": 5,
-     "term": "sander pärn",
+     "term": "verkkouutiset",
+     "traffic": "5000+",
+     "news": [
+      {
+       "title": "Venäläiskapteeni piileskeli seitsemän kuukautta metsässä ja söi kaatopaikoilta",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/venalaiskapteeni-piileskeli-seitseman-kuukautta-metsassa-ja-soi-kaatopaikoilta/"
+      },
+      {
+       "title": "Ukrainan ylipäällikkö: Venäjä häviää – ainoa kysymys on kuinka pian",
+       "source": "Verkkouutiset",
+       "url": "https://www.verkkouutiset.fi/a/ukrainan-ylipaallikko-venaja-haviaa-ainoa-kysymys-on-kuinka-pian/"
+      },
+      {
+       "title": "Ukrainan rintamilla luvassa käänne? ”Nyt on tullut uusia nyansseja”",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/kotimaa/art-2000012508279.html"
+      }
+     ],
+     "news24": 59,
+     "is_new": false,
+     "days7": 3
+    },
+    {
+     "rank": 6,
+     "term": "raviurheilu",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Suomalainen ravimies väitti hankkineensa hirveän määrän ainetta hevoselleen – Tämä ei mennyt läpi",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ravit/a/afacb86d-106b-4e26-a19b-3cd0eba70153"
+      },
+      {
+       "title": "Hippos määräsi ravivalmentajan kilpailukieltoon",
+       "source": "Maaseudun Tulevaisuus",
+       "url": "https://www.maaseuduntulevaisuus.fi/hevoset/b25cee50-35d7-4c48-98fb-6e89fb9becd2"
+      },
+      {
+       "title": "Pitkän linjan raviharrastaja sai tuomion ampuma-aserikoksesta ja lääkerikoksesta",
+       "source": "Hevosurheilu",
+       "url": "https://www.hevosurheilu.fi/ravit/uutiset/pitkan-linjan-raviharrastaja-sai-tuomion-ampuma-aserikoksesta-ja-laakerikoksesta"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "mustafa suleyman",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/"
+      },
+      {
+       "title": "Tech predictions for 2027: More talking, more AI gadgets and more chaos",
+       "source": "NBC News",
+       "url": "https://www.nbcnews.com/tech/tech-news/tech-predictions-2027-talking-ai-gadgets-chaos-rcna616995"
+      },
+      {
+       "title": "Opinion | This May Be the Year of an Intelligence Explosion. Then What?",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/opinion/ai-2027.html"
+      }
+     ],
+     "news24": 6,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "väkivaltarikos",
      "traffic": "1000+",
      "news": [
       {
-       "title": "Virolainen MM-rallikuski kadonnut",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/ralli/a/eff212c2-64a7-4435-8f6d-54a067bfa4f5"
+       "title": "Poliisi epäilee tappoa Vantaan Havukoskella – uhri ja epäilty olivat samassa seurueessa",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264666"
       },
       {
-       "title": "Poliisi etsii kadonnutta virolaista rallikuskia",
-       "source": "Rallit.fi",
-       "url": "https://www.rallit.fi/poliisi-etsii-kadonnutta-virolaista-rallikuskia/"
+       "title": "Poliisi tutkii epäiltyä tappoa Vantaalla – uhri ja epäilty samasta seurueesta",
+       "source": "ts.fi",
+       "url": "https://www.ts.fi/a/7178021"
+      },
+      {
+       "title": "Epäily: Vakava väkivaltarikos Vantaalla",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/kotimaa/art-2000012512828.html"
       }
      ],
-     "news24": null,
+     "news24": 7,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "tulipalo",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Iso palo Forssassa – Kaivinkone hälytettiin avuksi",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/kotimaa/a/ea9df24b-31e1-470a-affd-02fb8b4b563f"
+      },
+      {
+       "title": "Vanha huoltamorakennus tuhoutui täysin tulipalossa Forssassa",
+       "source": "Forssan Lehti",
+       "url": "https://www.forssanlehti.fi/paikalliset/10084202"
+      },
+      {
+       "title": "Huoltoasemarakennus tuhoutui tulipalossa Forssassa",
+       "source": "Etelä-Suomen Sanomat",
+       "url": "https://www.ess.fi/uutissuomalainen/10084193"
+      }
+     ],
+     "news24": 11,
+     "is_new": true,
+     "days7": 2
+    },
+    {
+     "rank": 10,
+     "term": "happy new year 2027",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "South Pacific islands first to welcome 2027, as fireworks light up Auckland and Sydney",
+       "source": "AP News",
+       "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02"
+      },
+      {
+       "title": "New Zealand welcomes 2027 with fireworks over Auckland's Sky Tower",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/news/world/articles/zealand-welcomes-2027-fireworks-over-133932427.html"
+      },
+      {
+       "title": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
+       "source": "NBC News",
+       "url": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Kalle Chydenius",
+     "project": "fi.wikipedia",
+     "views": 4400,
+     "is_new": false
+    },
+    {
+     "rank": 2,
+     "title": "Kaisa Korhonen",
+     "project": "fi.wikipedia",
+     "views": 4400,
+     "is_new": false
+    },
+    {
+     "rank": 3,
+     "title": "Osmo Soininvaara",
+     "project": "fi.wikipedia",
+     "views": 4300,
+     "is_new": true
+    },
+    {
+     "rank": 4,
+     "title": "Elvis Presley",
+     "project": "fi.wikipedia",
+     "views": 3900,
+     "is_new": true
+    },
+    {
+     "rank": 5,
+     "title": "Jussi Chydenius",
+     "project": "fi.wikipedia",
+     "views": 3600,
+     "is_new": false
+    },
+    {
+     "rank": 6,
+     "title": "Kaj Chydenius",
+     "project": "fi.wikipedia",
+     "views": 3100,
+     "is_new": false
+    },
+    {
+     "rank": 7,
+     "title": "2027 PDC World Darts Championship",
+     "project": "en.wikipedia",
+     "views": 3100,
+     "is_new": false
+    },
+    {
+     "rank": 8,
+     "title": "Lumikki ja 7 jätkää",
+     "project": "fi.wikipedia",
+     "views": 2600,
+     "is_new": true
+    },
+    {
+     "rank": 9,
+     "title": "Ville Komsi",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 10,
+     "title": "Lisa Marie Presley",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 11,
+     "title": "Mikael Granlund",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 12,
+     "title": "Raili Mäki",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 13,
+     "title": "Jingo Viitala",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Olivia Newton-John",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Daniel Sazonov",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 16,
+     "title": "Rissalan lentoturma",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "Jari Sarasvuo",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 18,
+     "title": "Kirsi Aaltola",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": false
+    },
+    {
+     "rank": 19,
+     "title": "John Travolta",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Eija Inkeri",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "Priscilla Presley",
+     "project": "fi.wikipedia",
+     "views": 1300,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Tom Parker",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Sinikka Nopola",
+     "project": "fi.wikipedia",
+     "views": 1200,
+     "is_new": true
+    }
+   ],
+   "wiki_date": "2026-12-30"
+  },
+  "US": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "crime",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "America's historic homicide decline could change the fortunes of a generation",
+       "source": "Axios",
+       "url": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026"
+      },
+      {
+       "title": "A historic decline in crime continued in 2026. Trump wants credit.",
+       "source": "The Washington Post",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/31/historic-crime-decline-continued-2026-trump-wants-credit/"
+      },
+      {
+       "title": "What’s Causing America’s Murder Decline?",
+       "source": "City Journal",
+       "url": "https://www.city-journal.org/article/bleeding-out-thomas-abt-american-way-of-killing-malcolm-gladwell"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "bryant wesco",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Star Clemson WR to enter transfer portal",
+       "source": "TigerNet",
+       "url": "https://www.tigernet.com/clemson-football/news/clemson-wr-bryant-wesco-jr.-to-enter-transfer-portal-50448"
+      },
+      {
+       "title": "Clemson WR Bryant Wesco plans to enter NCAA transfer portal",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/college-football/articles/clemson-wr-bryant-wesco-plans-135903059.html"
+      },
+      {
+       "title": "Clemson’s leading receiver makes surprise transfer portal decision",
+       "source": "Post and Courier",
+       "url": "https://www.postandcourier.com/sports/clemson/clemson-lead-receiver-makes-transfer-decision-surprise/article_8313c4a8-b021-401a-8b98-8e9032c0fe4c.html"
+      }
+     ],
+     "news24": 8,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "sovereign trust guernsey pilot payout",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Ex-pilot calls for apology after $15m judgement",
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/articles/c5vggwgzr2v1o"
+      },
+      {
+       "title": "Sovereign Trust Guernsey pilot payout: why the court put the losses at $15.8m, and what happens next",
+       "source": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/sovereign-trust-guernsey-pilot-payout-15-8-million-emirates-pilots-appeal"
+      },
+      {
+       "title": "Pilots left waiting for an apology",
+       "source": "Bailiwick Express",
+       "url": "https://www.bailiwickexpress.com/news-ge/pilots-left-waiting-for-an-apology/"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "soap opera",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "General Hospital Spoilers: Britt And Jude’s New Year’s Eve Romance Ruined By An Unwelcome Visitor?",
+       "source": "IMDb",
+       "url": "https://www.imdb.com/news/ni66171139/?ref_=int_nwr_1"
+      },
+      {
+       "title": "General Hospital Spoilers Video: Emma Wants to Shut Down Digital Esme",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/tv/articles/general-hospital-spoilers-video-emma-120000593.html"
+      },
+      {
+       "title": "General Hospital Wednesday Recap: Kevin Returns Home, But Will He Stay?",
+       "source": "Soaps.com",
+       "url": "https://soaps.sheknows.com/general-hospital/recaps/856878/wednesday-recap-kevin-returns-home-but-will-he-stay/"
+      }
+     ],
+     "news24": 49,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "kelly ripa",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Kelly Ripa’s daughter Lola poses in plunging corset for big music news",
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://www.newsbreak.com/the-us-sun-513995/5099638898829-kelly-ripa-s-daughter-lola-poses-in-plunging-corset-for-big-music-news"
+      },
+      {
+       "title": "Kelly Ripa supports daughter Lola’s big music news as singer, 25, poses in plunging corset",
+       "source": "The Sun",
+       "url": "https://www.the-sun.com/tv/17508233/kelly-ripa-supports-daughter-lola-music-corset/"
+      },
+      {
+       "title": "Kelly Ripa is Lola Consuelos' biggest fan as her daughter shares exciting career news",
+       "source": "HOLA",
+       "url": "https://www.hola.com/us/celebrities/20261230943699/kelly-ripa-supports-daughter-lola-consuelos-london-show/"
+      }
+     ],
+     "news24": 7,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 6,
-     "term": "koira",
-     "traffic": "2000+",
+     "term": "will compton",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Poliisia avustanut Sokka-koira kuoli, koska autoilija ei hidastanut tarpeeksi varoituksista huolimatta",
-       "source": "Yle",
-       "url": "https://yle.fi/a/74-20264174"
+       "title": "Josh Hokit challenges former NFL linebacker Will Compton to wrestle",
+       "source": "Sherdog",
+       "url": "https://www.sherdog.com/news/news/Josh-Hokit-challenges-former-NFL-linebacker-Will-Compton-to-wrestle-204129"
       },
       {
-       "title": "Sudet tappoivat Outin Niisku-koiran kotipihassa",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/kotimaa/art-2000012507189.html"
+       "title": "Josh Hokit and 'fake tough guys in the UFC' targeted by ex-NFL star Will Compton over callout",
+       "source": "Bloody Elbow",
+       "url": "https://bloodyelbow.com/2026/12/30/josh-hokit-and-fake-tough-guys-in-the-ufc-targeted-by-ex-nfl-star-will-compton-over-callout/"
       },
       {
-       "title": "Kuuden suden lauma tappoi koiran kotipihan tuntumassa Vampulassa",
-       "source": "Alueviesti",
-       "url": "https://alueviesti.fi/2026/12/29/kuuden-suden-lauma-tappoi-koiran-kotipihan-tuntumassa-vampulassa/"
+       "title": "Will Compton Reveals Forgotten Wrestling Career as Josh Hokit RAF Rivalry Heats Up",
+       "source": "MMA Sucka",
+       "url": "https://mmasucka.com/news/will-compton-reveals-forgotten-wrestling-career-as-josh-hokit-raf-rivalry-heats-up/"
       }
      ],
      "news24": 9,
@@ -151,575 +574,101 @@
     },
     {
      "rank": 7,
-     "term": "verkkouutiset",
-     "traffic": "2000+",
-     "news": [
-      {
-       "title": "”Moskova kaatuu Krimin kautta” – Ukraina paljasti operaationsa nimen",
-       "source": "Verkkouutiset",
-       "url": "https://www.verkkouutiset.fi/a/moskova-kaatuu-krimin-kautta-ukraina-paljasti-operaationsa-nimen/"
-      },
-      {
-       "title": "Ukraina haluaa Venäjän \"potentiaalin\" Krimillä nollaan",
-       "source": "mtvuutiset.fi",
-       "url": "https://www.mtvuutiset.fi/artikkeli/ukraina-haluaa-venajan-potentiaalin-krimilla-nollaan/9440714"
-      },
-      {
-       "title": "Ukraina kertoo heikentäneensä iskuillaan Venäjän joukkojen toimintamahdollisuuksia Krimillä.\n\n👉 https://www.mtvuutiset.fi/artikkeli/ukraina-haluaa-venajan-potentiaalin-krimilla-nollaan/9440714",
-       "source": "Facebook",
-       "url": "https://www.facebook.com/mtvuutiset/posts/ukraina-kertoo-heikent%C3%A4neens%C3%A4-iskuillaan-ven%C3%A4j%C3%A4n-joukkojen-toimintamahdollisuuks/1675978084557439/"
-      }
-     ],
-     "news24": 72,
-     "is_new": true,
-     "days7": 2
-    },
-    {
-     "rank": 8,
-     "term": "jari-matti latvala",
+     "term": "the price is right at night",
      "traffic": "200+",
      "news": [
       {
-       "title": "Kimi Räikkösen ökytalo vedettiin mukaan Jari-Matti Latvalan verosoppaan",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/ralli/a/45cb2ed2-fb34-4391-925b-bb0fa0058ebf"
+       "title": "Drew Carey wants to compete on 'The Price is Right': 'I'll see you at the showcase'",
+       "source": "KATU",
+       "url": "https://katu.com/news/entertainment/drew-carey-wants-to-compete-on-the-price-is-right-ill-see-you-at-the-showcase"
       },
       {
-       "title": "Jari-Matti Latvala maalasi karun skenaarion – pelissä muutakin kuin Toyota-pesti",
-       "source": "Rallit.fi",
-       "url": "https://www.rallit.fi/jari-matti-latvala-maalasi-karun-skenaarion-pelissa-muutakin-kuin-toyota-pesti/"
-      },
-      {
-       "title": "Rallilegendalta erikoista vihjailua Jari-Matti Latvalan oikeustapauksesta – \"Muissa maissa\"",
-       "source": "SporttiUutiset.fi",
-       "url": "https://sporttiuutiset.fi/ralli/rallilegendalta-erikoista-vihjailua-jari-matti-latvalan-oikeustapauksesta-muissa-maissa/"
-      }
-     ],
-     "news24": null,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 9,
-     "term": "lara gut-behrami",
-     "traffic": "2000+",
-     "news": [
-      {
-       "title": "Retired Swiss Ski Racer Lara Gut-Behrami Reportedly Pregnant",
-       "source": "SnowBrains",
-       "url": "https://snowbrains.com/retired-swiss-ski-racer-lara-gut-behrami-reportedly-pregnant/"
-      },
-      {
-       "title": "Lara Gut-Behrami and Valon Behrami Are Expecting Their First Child Together",
-       "source": "upday News",
-       "url": "https://www.upday.com/uk/lara-gut-behrami-and-valon-behrami-are-expecting-their-first-child-together/pte7yp4"
-      },
-      {
-       "title": "Former ski star Lara Gut-Behrami is expecting her first child",
-       "source": "blue News",
-       "url": "https://www.bluewin.ch/en/sport/ski/former-ski-star-lara-gut-behrami-is-expecting-her-first-child-li.3733484"
-      }
-     ],
-     "news24": null,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 10,
-     "term": "riikka suominen",
-     "traffic": "2000+",
-     "news": [
-      {
-       "title": "KK: Riikka Suominen – ero!",
-       "source": "Ilta-Sanomat",
-       "url": "https://www.is.fi/viihde/art-2000012510482.html"
-      },
-      {
-       "title": "Riikka Suominen: ”Vertasin, olenko kumppanistani yhtä fiiliksissä kuin vanhempani olivat toisistaan”",
-       "source": "Kodin Kuvalehti",
-       "url": "https://www.kodinkuvalehti.fi/artikkeli/lue/ihmiset/riikka-suominen-vertasin-olenko-kumppanistani-yhta-fiiliksissa-kuin"
-      },
-      {
-       "title": "KK: Riikka Suominen erosi",
-       "source": "Iltalehti",
-       "url": "https://www.iltalehti.fi/viihdeuutiset/a/80219f0a-37ae-4539-a2b1-d7839b5df206"
-      }
-     ],
-     "news24": 3,
-     "is_new": true,
-     "days7": 1
-    }
-   ],
-   "wiki": [
-    {
-     "rank": 1,
-     "title": "Ralf Gothóni",
-     "project": "fi.wikipedia",
-     "views": 11700,
-     "is_new": true
-    },
-    {
-     "rank": 2,
-     "title": "Kaj Chydenius",
-     "project": "fi.wikipedia",
-     "views": 5500,
-     "is_new": true
-    },
-    {
-     "rank": 3,
-     "title": "Kalle Chydenius",
-     "project": "fi.wikipedia",
-     "views": 5300,
-     "is_new": true
-    },
-    {
-     "rank": 4,
-     "title": "Jussi Chydenius",
-     "project": "fi.wikipedia",
-     "views": 4500,
-     "is_new": true
-    },
-    {
-     "rank": 5,
-     "title": "Kirsi Aaltola",
-     "project": "fi.wikipedia",
-     "views": 4000,
-     "is_new": true
-    },
-    {
-     "rank": 6,
-     "title": "Mika Aaltola",
-     "project": "fi.wikipedia",
-     "views": 3500,
-     "is_new": true
-    },
-    {
-     "rank": 7,
-     "title": "Elina Vähälä",
-     "project": "fi.wikipedia",
-     "views": 3200,
-     "is_new": true
-    },
-    {
-     "rank": 8,
-     "title": "Olin nahjuksen vaimo",
-     "project": "fi.wikipedia",
-     "views": 3000,
-     "is_new": true
-    },
-    {
-     "rank": 9,
-     "title": "2027 PDC World Darts Championship",
-     "project": "en.wikipedia",
-     "views": 2900,
-     "is_new": false
-    },
-    {
-     "rank": 10,
-     "title": "Oscar Hemming",
-     "project": "fi.wikipedia",
-     "views": 2800,
-     "is_new": false
-    },
-    {
-     "rank": 11,
-     "title": "Oliver Suvanto",
-     "project": "fi.wikipedia",
-     "views": 2600,
-     "is_new": false
-    },
-    {
-     "rank": 12,
-     "title": "Kuuba",
-     "project": "fi.wikipedia",
-     "views": 2600,
-     "is_new": false
-    },
-    {
-     "rank": 13,
-     "title": "Kaisa Korhonen",
-     "project": "fi.wikipedia",
-     "views": 2400,
-     "is_new": true
-    },
-    {
-     "rank": 14,
-     "title": "Onnen maa",
-     "project": "fi.wikipedia",
-     "views": 2200,
-     "is_new": true
-    },
-    {
-     "rank": 15,
-     "title": "Emil Hemming",
-     "project": "fi.wikipedia",
-     "views": 2000,
-     "is_new": true
-    },
-    {
-     "rank": 16,
-     "title": "Max Westergård",
-     "project": "fi.wikipedia",
-     "views": 1900,
-     "is_new": true
-    },
-    {
-     "rank": 17,
-     "title": "Suomen alle 20-vuotiaiden jääkiekkomaajoukkue",
-     "project": "fi.wikipedia",
-     "views": 1700,
-     "is_new": true
-    },
-    {
-     "rank": 18,
-     "title": "Big Brother Suomi",
-     "project": "fi.wikipedia",
-     "views": 1600,
-     "is_new": false
-    },
-    {
-     "rank": 19,
-     "title": "Maris Gothóni",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": true
-    },
-    {
-     "rank": 20,
-     "title": "Matias Vanhanen",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": false
-    },
-    {
-     "rank": 21,
-     "title": "Paul Newman",
-     "project": "fi.wikipedia",
-     "views": 1500,
-     "is_new": true
-    },
-    {
-     "rank": 22,
-     "title": "Harry Potter (TV series)",
-     "project": "en.wikipedia",
-     "views": 1400,
-     "is_new": false
-    },
-    {
-     "rank": 23,
-     "title": "Veeti Ruotsalainen",
-     "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 24,
-     "title": "Ville Mäntymaa",
-     "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 25,
-     "title": "Alexi Laiho",
-     "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 26,
-     "title": "Jesse Pärssinen",
-     "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 27,
-     "title": "Michael Penttilä",
-     "project": "fi.wikipedia",
-     "views": 1400,
-     "is_new": true
-    },
-    {
-     "rank": 28,
-     "title": "H-101",
-     "project": "fi.wikipedia",
-     "views": 1300,
-     "is_new": false
-    },
-    {
-     "rank": 29,
-     "title": "Beau Greaves",
-     "project": "en.wikipedia",
-     "views": 1300,
-     "is_new": true
-    },
-    {
-     "rank": 30,
-     "title": "Elina Pohjanpää",
-     "project": "fi.wikipedia",
-     "views": 1200,
-     "is_new": true
-    },
-    {
-     "rank": 31,
-     "title": "Jere Somervuori",
-     "project": "fi.wikipedia",
-     "views": 1200,
-     "is_new": true
-    }
-   ],
-   "wiki_date": "2026-12-29"
-  },
-  "US": {
-   "trends": [
-    {
-     "rank": 1,
-     "term": "debt crisis",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
-       "source": "The Atlantic",
-       "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/"
-      },
-      {
-       "title": "Democrats waver on playing debt-limit hardball",
-       "source": "Politico",
-       "url": "https://www.politico.com/news/2026/12/28/democrats-debt-limit-default-01227727"
-      },
-      {
-       "title": "Debt Ceiling Fight Awaits Democrats and White House Next Year",
-       "source": "Bloomberg Government News",
-       "url": "https://news.bgov.com/bloomberg-government-news/debt-ceiling-fight-awaits-democrats-and-white-house-next-year"
-      }
-     ],
-     "news24": 17,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 2,
-     "term": "kering",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-       "source": "BBC",
-       "url": "https://www.bbc.com/news/articles/c68jj04n48meo"
-      },
-      {
-       "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
-      },
-      {
-       "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-       "source": "Financial Times",
-       "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1"
-      }
-     ],
-     "news24": 100,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 3,
-     "term": "collin gosselin disputes kate",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "Kate Gosselin Shares Rare Snap with 7 of Her 8 Kids as She Recaps How She Spent the Holidays",
-       "source": "People.com",
-       "url": "https://people.com/kate-gosselin-shares-rare-snap-with-her-children-12427514"
-      },
-      {
-       "title": "Furious Collin Gosselin accuses mom Kate of lying about Christmas reunion with siblings: ‘It’s damaging’",
-       "source": "Page Six",
-       "url": "https://pagesix.com/2026/12/29/celebrity-news/collin-gosselin-accuses-mom-kate-of-lying-about-christmas-reunion-with-siblings/"
-      },
-      {
-       "title": "Kate Gosselin Shares How She and 7 of Her 8 Kids Celebrated Christmas Without Son Collin Gosselin",
-       "source": "E! News",
-       "url": "https://www.eonline.com/news/1439142/kate-gosselin-shares-photo-of-christmas-without-son-collin-gosselin"
-      }
-     ],
-     "news24": null,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 4,
-     "term": "connections hint today mashable",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "Unofficial GTA 6 PC port mods are already spiraling out of control, literally",
-       "source": "Mashable",
-       "url": "https://mashable.com/entertainment/unofficial-gta-6-pc-port-mods-katamari-ai"
-      },
-      {
-       "title": "Ambitious GTA VI PC mod lets players roll up everything from hydrants to hotels",
-       "source": "Notebookcheck",
-       "url": "https://www.notebookcheck.net/Ambitious-GTA-VI-PC-mod-lets-players-roll-up-everything-from-hydrants-to-hotels.1490876.0.html"
-      },
-      {
-       "title": "GTAmari Mod Brings Katamari-Style Chaos to Leaked GTA VI Windows Build",
-       "source": "Windows Forum",
-       "url": "https://windowsforum.com/news/gtamari-mod-brings-katamari-style-chaos-to-leaked-gta-vi-windows-build.458959/"
-      }
-     ],
-     "news24": 0,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 5,
-     "term": "good morning america",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "Expert picks for your New Year's Eve outfit",
-       "source": "Good Morning America",
-       "url": "https://www.goodmorningamerica.com/shop/story/expert-picks-new-years-eve-outfit-139211460"
-      },
-      {
-       "title": "Still need a New Year's Eve outfit? A Free People stylist shares 3 easy styling tricks",
-       "source": "USA Today",
-       "url": "https://www.usatoday.com/story/shopping/style/apparel/2026/12/29/free-people-stylist-easy-styling-tricks-new-years-eve/93399552007/"
-      },
-      {
-       "title": "Eight easy New Year’s Eve style updates – for under £50",
-       "source": "The Telegraph",
-       "url": "https://www.telegraph.co.uk/fashion/style/new-years-eve-style-updates/"
-      }
-     ],
-     "news24": null,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 6,
-     "term": "winter storm warning",
-     "traffic": "5000+",
-     "news": [
-      {
-       "title": "NorCal storm live updates: Thousands lose power; Streets flood, Sierra snow piles up",
-       "source": "KCRA",
-       "url": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287"
-      },
-      {
-       "title": "California winter storm: chain controls, ski resort closures and flood watch",
+       "title": "‘The Price Is Right at Night’ to Host a Drew Carey Takeover",
        "source": "Yahoo",
-       "url": "https://www.yahoo.com/news/weather-news/articles/california-winter-storm-chain-controls-130148882.html"
+       "url": "https://www.yahoo.com/entertainment/tv/articles/price-night-host-drew-carey-192900405.html"
       },
       {
-       "title": "Operations Update: Wednesday, December 30 Mountain Closure",
-       "source": "Palisades Tahoe",
-       "url": "https://blog.palisadestahoe.com/operations/december-29-operations-update/"
+       "title": "Drew Carey wants to compete on 'The Price is Right': 'I'll see you at the showcase'",
+       "source": "WTOV",
+       "url": "https://wtov9.com/news/entertainment/drew-carey-wants-to-compete-on-the-price-is-right-ill-see-you-at-the-showcase"
       }
      ],
-     "news24": null,
+     "news24": 6,
      "is_new": true,
      "days7": 1
-    },
-    {
-     "rank": 7,
-     "term": "today show",
-     "traffic": "100+",
-     "news": [
-      {
-       "title": "Beloved NBC News star welcomes first child on Christmas Day",
-       "source": "Cleveland.com",
-       "url": "https://www.cleveland.com/entertainment/2026/12/beloved-nbc-news-star-welcomes-first-child-on-christmas-day.html"
-      },
-      {
-       "title": "‘Today’ Correspondent Emilie Ikeda Reveals She Welcomed Baby Girl with Husband Patrick McGuire on Christmas Day",
-       "source": "People.com",
-       "url": "https://people.com/today-correspondent-emilie-ikeda-welcomes-first-baby-with-husband-patrick-mcguire-12426812"
-      },
-      {
-       "title": "'Today' host Emilie Ikeda welcomes first baby after surprise pregnancy reveal",
-       "source": "USA Today",
-       "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/29/emilie-ikeda-welcomes-baby-today-show-husband-patrick-mcguire/93409009007/"
-      }
-     ],
-     "news24": null,
-     "is_new": false,
-     "days7": 2
     },
     {
      "rank": 8,
-     "term": "secretary of state",
-     "traffic": "200+",
-     "news": [
-      {
-       "title": "Jocelyn Benson leaves behind a secretary of state’s office that is much different than she found it",
-       "source": "Michigan Advance",
-       "url": "https://michiganadvance.com/2026/12/27/jocelyn-benson-leaves-behind-a-secretary-of-states-office-that-is-much-different-than-she-found-it/"
-      },
-      {
-       "title": "Michigan's next secretary of state names leadership team",
-       "source": "Spectrum News",
-       "url": "https://spectrumlocalnews.com/mi/michigan/news/2026/12/22/michigan-sos-chooses-leadership"
-      },
-      {
-       "title": "Caroleene Dobson will take aim at small business fees, red tape: 'Part of the problem is even figuring out what tape there is'",
-       "source": "Yellowhammer News",
-       "url": "https://yellowhammernews.com/caroleene-dobson-will-take-aim-at-small-business-fees-red-tape-part-of-the-problem-is-even-figuring-out-what-tape-there-is/"
-      }
-     ],
-     "news24": null,
-     "is_new": true,
-     "days7": 1
-    },
-    {
-     "rank": 9,
-     "term": "kelce swift first married christmas",
+     "term": "tsa precheck id",
      "traffic": "500+",
      "news": [
       {
-       "title": "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married",
-       "source": "People.com",
-       "url": "https://people.com/travis-kelce-shares-touching-gifts-he-and-taylor-swift-received-for-their-first-christmas-married-12430200"
+       "title": "TSA launches digital ID for PreCheck, eases Touchless ID access",
+       "source": "NewsNation",
+       "url": "https://www.newsnationnow.com/travel/tsa-digital-id-precheck-touchless-id/"
       },
       {
-       "title": "Taylor Swift and Travis Kelce's First Christmas as a Married Couple Comes With a Sweet Surprise",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-travis-kelce-first-christmas-married-couple-sweet-surprise"
+       "title": "TSA PreCheck launches new app for a faster security experience",
+       "source": "KBTX News 3",
+       "url": "https://www.kbtx.com/2026/12/30/tsa-precheck-launches-new-app-faster-security-experience/"
       },
       {
-       "title": "Taylor Swift’s dad won Christmas, giving Travis Kelce the ‘best’ gift",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nfl/articles/taylor-swift-dad-won-christmas-120543405.html"
+       "title": "TSA rolls out new way to get through airport security faster",
+       "source": "Cleveland.com",
+       "url": "https://www.cleveland.com/news/2026/12/tsa-rolls-out-new-way-to-get-through-airport-security-faster.html"
       }
      ],
-     "news24": 0,
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "jonathan bennett",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "General Hospital’s Jonathan Bennett Teases Joe’s Past and Feelings for Lucas",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/tv/articles/general-hospital-jonathan-bennett-teases-172310249.html"
+      },
+      {
+       "title": "General Hospital's Jonathan Bennett Says Joe Fitzpatrick Has \"Very Deep\" Reason For Moving To Port Charles",
+       "source": "TheThings",
+       "url": "https://www.thethings.com/general-hospital-jonathan-bennett-says-joe-fitzpatrick-has-very-deep-reason-for-moving-to-port-charles/"
+      },
+      {
+       "title": "Jonathan Bennett feels the 'responsibility' of being on 'General Hospital'",
+       "source": "thecanadianpressnews.ca",
+       "url": "https://www.thecanadianpressnews.ca/jonathan-bennett-feels-the-responsibility-of-being-on-general-hospital/video_f5a23679-9367-5868-bbc7-7f33e5345dfb.html"
+      }
+     ],
+     "news24": 9,
      "is_new": true,
      "days7": 1
     },
     {
      "rank": 10,
-     "term": "rob gronkowski",
-     "traffic": "5000+",
+     "term": "cyberattack",
+     "traffic": "200+",
      "news": [
       {
-       "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
-       "source": "ESPN",
-       "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
+       "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
       },
       {
-       "title": "13 players advance to final stage for Pro Football Hall of Fame Class of 2027",
-       "source": "Pro Football Hall of Fame",
-       "url": "https://www.profootballhof.com/news/13-players-advance-to-final-stage-for-pro-football-hall-of-fame-class-of-2027"
+       "title": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election",
+       "source": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election"
       },
       {
-       "title": "Eli Manning and Frank Gore miss out on final list for Pro Football Hall of Fame Class of 2027",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nfl/article/eli-manning-and-frank-gore-miss-out-on-final-list-for-pro-football-hall-of-fame-class-of-2027-234310416.html"
+       "title": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
+       "source": "The Defiant",
+       "url": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold"
       }
      ],
-     "news24": 51,
+     "news24": 100,
      "is_new": true,
      "days7": 1
     }
@@ -729,358 +678,355 @@
      "rank": 1,
      "title": "Werwulf",
      "project": "en.wikipedia",
-     "views": 124300,
+     "views": 127600,
      "is_new": false
     },
     {
      "rank": 2,
-     "title": "Clint Eastwood",
+     "title": "Avengers: Doomsday",
      "project": "en.wikipedia",
-     "views": 110400,
+     "views": 96900,
      "is_new": false
     },
     {
      "rank": 3,
-     "title": "Avengers: Doomsday",
+     "title": "Clint Eastwood",
      "project": "en.wikipedia",
-     "views": 98900,
+     "views": 68800,
      "is_new": false
     },
     {
      "rank": 4,
-     "title": "2026 United States attack on Cuba",
+     "title": "Deaths in 2026",
      "project": "en.wikipedia",
-     "views": 70400,
+     "views": 68400,
      "is_new": false
     },
     {
      "rank": 5,
-     "title": "Deaths in 2026",
+     "title": "Alexandr Wang",
      "project": "en.wikipedia",
-     "views": 69500,
-     "is_new": false
+     "views": 58200,
+     "is_new": true
     },
     {
      "rank": 6,
-     "title": "Fidel Castro",
+     "title": "Spider-Man: Brand New Day",
      "project": "en.wikipedia",
-     "views": 69400,
+     "views": 52400,
      "is_new": false
     },
     {
      "rank": 7,
-     "title": "Cuba",
+     "title": "Harry Potter (TV series)",
      "project": "en.wikipedia",
-     "views": 68600,
+     "views": 52100,
      "is_new": false
     },
     {
      "rank": 8,
-     "title": "Harry Potter (TV series)",
+     "title": "Gene Wilder",
      "project": "en.wikipedia",
-     "views": 67400,
-     "is_new": false
+     "views": 49400,
+     "is_new": true
     },
     {
      "rank": 9,
-     "title": "Kendra Scott",
+     "title": "The Further Mis-Adventures of Cliff Booth",
      "project": "en.wikipedia",
-     "views": 57300,
+     "views": 48800,
      "is_new": false
     },
     {
      "rank": 10,
-     "title": "The Further Mis-Adventures of Cliff Booth",
+     "title": "Dune: Part Three",
      "project": "en.wikipedia",
-     "views": 54200,
+     "views": 46600,
      "is_new": false
     },
     {
      "rank": 11,
-     "title": "Raúl Castro",
+     "title": "Fidel Castro",
      "project": "en.wikipedia",
-     "views": 47100,
+     "views": 45900,
      "is_new": false
     },
     {
      "rank": 12,
-     "title": "Eve Brenner",
+     "title": "Mazzy Star",
      "project": "en.wikipedia",
-     "views": 46200,
-     "is_new": true
+     "views": 38000,
+     "is_new": false
     },
     {
      "rank": 13,
-     "title": "Dune: Part Three",
+     "title": "Draymond Green",
      "project": "en.wikipedia",
-     "views": 45600,
+     "views": 37000,
      "is_new": false
     },
     {
      "rank": 14,
-     "title": "Mazzy Star",
-     "project": "en.wikipedia",
-     "views": 44200,
-     "is_new": true
-    },
-    {
-     "rank": 15,
-     "title": "Miguel Díaz-Canel",
-     "project": "en.wikipedia",
-     "views": 43700,
-     "is_new": false
-    },
-    {
-     "rank": 16,
-     "title": "Marco Rubio",
-     "project": "en.wikipedia",
-     "views": 43100,
-     "is_new": false
-    },
-    {
-     "rank": 17,
-     "title": "Zac Brown",
-     "project": "en.wikipedia",
-     "views": 42300,
-     "is_new": true
-    },
-    {
-     "rank": 18,
-     "title": "J. J. McCarthy",
-     "project": "en.wikipedia",
-     "views": 39600,
-     "is_new": true
-    },
-    {
-     "rank": 19,
-     "title": "Jahmyr Gibbs",
-     "project": "en.wikipedia",
-     "views": 36000,
-     "is_new": true
-    },
-    {
-     "rank": 20,
-     "title": "Robert Eggers",
+     "title": "Cuba",
      "project": "en.wikipedia",
      "views": 35400,
      "is_new": false
     },
     {
-     "rank": 21,
-     "title": "Draymond Green",
+     "rank": 15,
+     "title": "Robert Eggers",
      "project": "en.wikipedia",
-     "views": 34900,
-     "is_new": true
-    },
-    {
-     "rank": 22,
-     "title": "Elizabeth Holmes",
-     "project": "en.wikipedia",
-     "views": 32000,
-     "is_new": true
-    },
-    {
-     "rank": 23,
-     "title": "Elizabeth Debicki",
-     "project": "en.wikipedia",
-     "views": 31200,
+     "views": 33100,
      "is_new": false
     },
     {
-     "rank": 24,
+     "rank": 16,
+     "title": "2026 United States attack on Cuba",
+     "project": "en.wikipedia",
+     "views": 32900,
+     "is_new": false
+    },
+    {
+     "rank": 17,
      "title": "Hope Sandoval",
      "project": "en.wikipedia",
-     "views": 30000,
-     "is_new": true
+     "views": 30800,
+     "is_new": false
     },
     {
-     "rank": 25,
-     "title": "Anthony Davis",
+     "rank": 18,
+     "title": "Aaron Taylor-Johnson",
      "project": "en.wikipedia",
-     "views": 29400,
-     "is_new": true
+     "views": 29500,
+     "is_new": false
     },
     {
-     "rank": 26,
-     "title": "Killing of JonBenét Ramsey",
+     "rank": 19,
+     "title": "John Tuggle",
      "project": "en.wikipedia",
      "views": 28700,
      "is_new": false
     },
     {
-     "rank": 27,
-     "title": "Aaron Taylor-Johnson",
+     "rank": 20,
+     "title": "Elizabeth Debicki",
      "project": "en.wikipedia",
-     "views": 27600,
+     "views": 28300,
      "is_new": false
     },
     {
-     "rank": 28,
-     "title": "Jumanji: Open World",
+     "rank": 21,
+     "title": "Elizabeth Holmes",
      "project": "en.wikipedia",
-     "views": 27400,
+     "views": 27800,
      "is_new": false
     },
     {
-     "rank": 29,
-     "title": "Spider-Man: Brand New Day",
+     "rank": 22,
+     "title": "Goliath (TV series)",
      "project": "en.wikipedia",
-     "views": 27200,
-     "is_new": true
+     "views": 27700,
+     "is_new": false
     },
     {
-     "rank": 30,
-     "title": "Nick Cannon",
+     "rank": 23,
+     "title": "Raúl Castro",
      "project": "en.wikipedia",
      "views": 27000,
      "is_new": false
     },
     {
-     "rank": 31,
-     "title": "Goliath (TV series)",
+     "rank": 24,
+     "title": "Mckenna Grace",
      "project": "en.wikipedia",
-     "views": 26300,
+     "views": 26700,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Green",
+     "project": "en.wikipedia",
+     "views": 25800,
+     "is_new": true
+    },
+    {
+     "rank": 26,
+     "title": "Anthony Davis",
+     "project": "en.wikipedia",
+     "views": 25500,
+     "is_new": false
+    },
+    {
+     "rank": 27,
+     "title": "Killing of JonBenét Ramsey",
+     "project": "en.wikipedia",
+     "views": 25400,
+     "is_new": false
+    },
+    {
+     "rank": 28,
+     "title": "Ansel Adams",
+     "project": "en.wikipedia",
+     "views": 25300,
+     "is_new": false
+    },
+    {
+     "rank": 29,
+     "title": "Zendaya",
+     "project": "en.wikipedia",
+     "views": 25200,
+     "is_new": true
+    },
+    {
+     "rank": 30,
+     "title": "Marco Rubio",
+     "project": "en.wikipedia",
+     "views": 25100,
+     "is_new": false
+    },
+    {
+     "rank": 31,
+     "title": "Nick Cannon",
+     "project": "en.wikipedia",
+     "views": 24800,
      "is_new": false
     },
     {
      "rank": 32,
      "title": "Lily Collins",
      "project": "en.wikipedia",
-     "views": 26300,
+     "views": 23700,
      "is_new": false
     },
     {
      "rank": 33,
-     "title": "Fulgencio Batista",
+     "title": "Jumanji: Open World",
      "project": "en.wikipedia",
-     "views": 26300,
-     "is_new": true
+     "views": 23300,
+     "is_new": false
     },
     {
      "rank": 34,
-     "title": "John Tuggle",
+     "title": "The Hunger Games: Sunrise on the Reaping",
      "project": "en.wikipedia",
-     "views": 26000,
+     "views": 23200,
      "is_new": false
     },
     {
      "rank": 35,
-     "title": "Ansel Adams",
+     "title": "Verity (film)",
      "project": "en.wikipedia",
-     "views": 25600,
+     "views": 22500,
      "is_new": false
     },
     {
      "rank": 36,
-     "title": "Che Guevara",
+     "title": "Miguel Díaz-Canel",
      "project": "en.wikipedia",
-     "views": 25200,
-     "is_new": true
+     "views": 21900,
+     "is_new": false
     },
     {
      "rank": 37,
-     "title": "Julián Quiñones",
+     "title": "The Witch (2015 film)",
      "project": "en.wikipedia",
-     "views": 25000,
+     "views": 21500,
      "is_new": true
     },
     {
      "rank": 38,
-     "title": "Bay of Pigs Invasion",
+     "title": "Avengers: Secret Wars",
      "project": "en.wikipedia",
-     "views": 24800,
+     "views": 21300,
      "is_new": false
     },
     {
      "rank": 39,
-     "title": "Jared Goff",
+     "title": "Mr. Irrelevant (film)",
      "project": "en.wikipedia",
-     "views": 24200,
+     "views": 21200,
      "is_new": true
     },
     {
      "rank": 40,
-     "title": "Dominic McLaughlin",
+     "title": "Florence Pugh",
      "project": "en.wikipedia",
-     "views": 23400,
-     "is_new": false
-    },
-    {
-     "rank": 41,
-     "title": "Alina Fernández",
-     "project": "en.wikipedia",
-     "views": 23000,
+     "views": 20900,
      "is_new": true
     },
     {
-     "rank": 42,
-     "title": "Amon-Ra St. Brown",
+     "rank": 41,
+     "title": "Ray Gunn",
      "project": "en.wikipedia",
-     "views": 22800,
+     "views": 20500,
+     "is_new": false
+    },
+    {
+     "rank": 42,
+     "title": "Anya Taylor-Joy",
+     "project": "en.wikipedia",
+     "views": 20400,
      "is_new": true
     },
     {
      "rank": 43,
-     "title": "Cassadee Pope",
+     "title": "Che Guevara",
      "project": "en.wikipedia",
-     "views": 22600,
-     "is_new": true
+     "views": 20300,
+     "is_new": false
     },
     {
      "rank": 44,
-     "title": "Ray Gunn",
+     "title": "LeBron James",
      "project": "en.wikipedia",
-     "views": 22600,
-     "is_new": false
+     "views": 20200,
+     "is_new": true
     },
     {
      "rank": 45,
-     "title": "John Lithgow",
+     "title": "List of Marvel Cinematic Universe films",
      "project": "en.wikipedia",
-     "views": 22200,
-     "is_new": false
+     "views": 19900,
+     "is_new": true
     },
     {
      "rank": 46,
-     "title": "The Hunger Games: Sunrise on the Reaping",
+     "title": ".xyz",
      "project": "en.wikipedia",
-     "views": 22100,
+     "views": 19700,
      "is_new": true
     },
     {
      "rank": 47,
-     "title": "Verity (film)",
+     "title": "Sylvester Stallone",
      "project": "en.wikipedia",
-     "views": 22000,
-     "is_new": false
+     "views": 19200,
+     "is_new": true
     },
     {
      "rank": 48,
-     "title": "Avengers: Secret Wars",
+     "title": "Jeff Bezos",
      "project": "en.wikipedia",
-     "views": 21600,
-     "is_new": false
+     "views": 18500,
+     "is_new": true
     },
     {
      "rank": 49,
-     "title": "Personal life of Clint Eastwood",
+     "title": "Diógenes (footballer, born 2001)",
      "project": "en.wikipedia",
-     "views": 21300,
+     "views": 18300,
      "is_new": true
     },
     {
      "rank": 50,
-     "title": "Arabella Stanton",
+     "title": "Tom Holland",
      "project": "en.wikipedia",
-     "views": 21200,
-     "is_new": false
+     "views": 18200,
+     "is_new": true
     }
    ],
-   "wiki_date": "2026-12-29"
+   "wiki_date": "2026-12-30"
   }
  },
- "errors": [
-  "news24 FI: 3/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests",
-  "news24 US: 5/10 haku(a) epäonnistui: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
