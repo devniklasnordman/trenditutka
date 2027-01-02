@@ -1,0 +1,1221 @@
+{
+ "date": "2027-01-02",
+ "fetched_at": "2027-01-02T13:39:44+00:00",
+ "geos": {
+  "FI": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "hiihtäjä",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Hiihtäjä romahti maalissa – ”Hän makasi yksin”",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/talviurheilu/a/3b3273ec-0e6e-4d00-92b6-b08f9f54a519"
+      },
+      {
+       "title": "Johanna Matintalolla erikoinen vaate-episodi pettymyskisan jälkeen: ”Kukaan ei tuonut”",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264825"
+      },
+      {
+       "title": "Täysi fiasko! Suomen naisilta raakaa tekstiä Tour de Skillä",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/maastohiihto/art-2000012514624.html"
+      }
+     ],
+     "news24": 10,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "brighton vs man utd",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+       "source": "BBC",
+       "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+      },
+      {
+       "title": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+       "source": "Sky Sports",
+       "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups"
+      },
+      {
+       "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "john ford",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "5 John Wayne Western Movies That Are Genuine Masterpieces",
+       "source": "Collider",
+       "url": "https://collider.com/john-wayne-western-movie-masterpieces/"
+      },
+      {
+       "title": "5 Best John Wayne Movies Based On Books, Ranked",
+       "source": "Looper",
+       "url": "https://www.looper.com/2357508/best-john-wayne-western-movies-based-books-ranked/"
+      },
+      {
+       "title": "John Wayne's Darkest Role in 'The Searchers' Named Greatest Western Ever",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/movies/articles/john-waynes-darkest-role-searchers-171000060.html"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "iphone",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "We Watched Attackers Build d0wnp0ur, an iOS 27 Exploit Kit",
+       "source": "iVerify",
+       "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+      },
+      {
+       "title": "Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.",
+       "source": "CBS News",
+       "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/"
+      },
+      {
+       "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+      }
+     ],
+     "news24": 10,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "vilma nissinen",
+     "traffic": "2000+",
+     "news": [
+      {
+       "title": "Johanna Matintalolla erikoinen vaate-episodi pettymyskisan jälkeen: ”Kukaan ei tuonut”",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264825"
+      },
+      {
+       "title": "Täysi fiasko! Suomen naisilta raakaa tekstiä Tour de Skillä",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/maastohiihto/art-2000012514624.html"
+      },
+      {
+       "title": "Käsittämätön tilanne Tour de Skillä – Vilma Nissinen paljasti kaiken Viaplaylla",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/talviurheilu/a/fae329e8-ddc9-41c7-9b3b-3423177cd2f7"
+      }
+     ],
+     "news24": 9,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "jääkiekon sm-liiga",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "SM-liigassa jysähti iso siirto",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/sm-liiga/art-2000012514700.html"
+      },
+      {
+       "title": "IS: Jonne Virtasen Jukurit saavat tutun tähden takaisin",
+       "source": "Sportti.com",
+       "url": "https://www.sportti.com/jaakiekko/sm-liiga/is-jonne-virtasen-jukurit-saavat-tutun-tahden-takaisin/"
+      },
+      {
+       "title": "IS: Oskari Salminen vaihtaa maisemaa Liigassa – paluu tuttuun seuraan!",
+       "source": "Leijonat",
+       "url": "https://www.leijonat.com/2027/01/02/is-oskari-salminen-vaihtaa-maisemaa-liigassa-paluu-tuttuun-seuraan/"
+      }
+     ],
+     "news24": 4,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "chelsea fc",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "Alonso provides latest on Joao Pedro, Estevao and Welbeck after Ipswich | News | Official Site",
+       "source": "Chelsea Football Club",
+       "url": "https://www.chelseafc.com/en/news/article/alonso-provides-latest-on-joao-pedro-estevao-and-welbeck-after-ipswich"
+      },
+      {
+       "title": "Sunderland move for Danny Welbeck now looks realistic after Xabi Alonso’s Chelsea snub",
+       "source": "The Chelsea Chronicle",
+       "url": "https://www.thechelseachronicle.com/columnist/sunderland-move-for-danny-welbeck-now-looks-realistic-after-xabi-alonsos-chelsea-snub/"
+      },
+      {
+       "title": "Chelsea injury update: Welbeck, James, Palestra latest return dates",
+       "source": "London Evening Standard",
+       "url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-welbeck-james-palestra-latest-news-return-dates-b1310678.html"
+      }
+     ],
+     "news24": 2,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "savon sanomat",
+     "traffic": "10000+",
+     "news": [
+      {
+       "title": "Salainen tiedustelutieto julki: Iran suunnitteli iskua Suomen naapurimaahan",
+       "source": "Iltalehti",
+       "url": "https://www.iltalehti.fi/ulkomaat/a/8dee7959-2e6e-461f-82b0-f4394a90b594"
+      },
+      {
+       "title": "HS-analyysi | Trump on luopunut alkuperäisistä tavoitteistaan Iranissa",
+       "source": "HS.fi",
+       "url": "https://www.hs.fi/maailma/art-2000012514571.html"
+      },
+      {
+       "title": "Ulkoasiainvaliokunnan puheenjohtaja Koskinen iskuista Iraniin: Suomen esiinnyttävä yhtenäisenä EU:n kanssa",
+       "source": "Yle",
+       "url": "https://yle.fi/a/74-20264828"
+      }
+     ],
+     "news24": 59,
+     "is_new": false,
+     "days7": 2
+    },
+    {
+     "rank": 9,
+     "term": "lockheed martin f-35 lightning ii",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Which countries will operate the largest F-35 fleets in 2027?",
+       "source": "Aerospace Global News",
+       "url": "https://aerospaceglobalnews.com/news/largest-f35-fleets-by-country-2027/"
+      },
+      {
+       "title": "How Many F-35s Are There? Fleets by Country (2026)",
+       "source": "Envanter Medya",
+       "url": "https://envantermedya.com/en/en-how-many-f-35s-in-world-by-country/"
+      },
+      {
+       "title": "Turkey says its Russian S-400 defence systems have left the country",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/turkey-says-its-russian-s-400-defence-systems-have-left-country-2026-12-30/"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "digitoday",
+     "traffic": "1000+",
+     "news": [
+      {
+       "title": "Nuori mies osti kaksi iPhonea Gigantista ja palautti ne heti – totuus paljastui paketeista",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/digitoday/art-2000012486673.html"
+      },
+      {
+       "title": "Heikki laittoi neljä sormiparistoa taskuunsa – seuraavana päivänä alkoi tapahtua",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/digitoday/art-2000012486743.html"
+      },
+      {
+       "title": "60 000 euroa katosi pankkitililtä – kaikki alkoi Nettiauton kautta tulleesta viestistä",
+       "source": "Ilta-Sanomat",
+       "url": "https://www.is.fi/digitoday/art-2000012506264.html"
+      }
+     ],
+     "news24": 1,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Tugan Sohijev",
+     "project": "fi.wikipedia",
+     "views": 7800,
+     "is_new": true
+    },
+    {
+     "rank": 2,
+     "title": "Marie Fredriksson",
+     "project": "fi.wikipedia",
+     "views": 7200,
+     "is_new": true
+    },
+    {
+     "rank": 3,
+     "title": "Lapuan patruunatehtaan räjähdys",
+     "project": "fi.wikipedia",
+     "views": 6200,
+     "is_new": true
+    },
+    {
+     "rank": 4,
+     "title": "Depeche Mode",
+     "project": "fi.wikipedia",
+     "views": 6100,
+     "is_new": true
+    },
+    {
+     "rank": 5,
+     "title": "Roxette",
+     "project": "fi.wikipedia",
+     "views": 5400,
+     "is_new": true
+    },
+    {
+     "rank": 6,
+     "title": "Tähdet kertovat, komisario Palmu",
+     "project": "fi.wikipedia",
+     "views": 4900,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "Marie Curie",
+     "project": "fi.wikipedia",
+     "views": 4700,
+     "is_new": true
+    },
+    {
+     "rank": 8,
+     "title": "Kaasua, komisario Palmu!",
+     "project": "fi.wikipedia",
+     "views": 4600,
+     "is_new": true
+    },
+    {
+     "rank": 9,
+     "title": "Komisario Palmun erehdys (elokuva)",
+     "project": "fi.wikipedia",
+     "views": 4000,
+     "is_new": true
+    },
+    {
+     "rank": 10,
+     "title": "Lapua 1976",
+     "project": "fi.wikipedia",
+     "views": 3900,
+     "is_new": true
+    },
+    {
+     "rank": 11,
+     "title": "Emmi Parviainen",
+     "project": "fi.wikipedia",
+     "views": 3600,
+     "is_new": true
+    },
+    {
+     "rank": 12,
+     "title": "Jyrki Laukkanen",
+     "project": "fi.wikipedia",
+     "views": 2700,
+     "is_new": true
+    },
+    {
+     "rank": 13,
+     "title": "Suomisen Ollin tempaus",
+     "project": "fi.wikipedia",
+     "views": 2600,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "Joel Rinne",
+     "project": "fi.wikipedia",
+     "views": 2600,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Dave Gahan",
+     "project": "fi.wikipedia",
+     "views": 2500,
+     "is_new": true
+    },
+    {
+     "rank": 16,
+     "title": "2027 PDC World Darts Championship",
+     "project": "en.wikipedia",
+     "views": 2500,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "Marietta Blau",
+     "project": "fi.wikipedia",
+     "views": 2400,
+     "is_new": true
+    },
+    {
+     "rank": 18,
+     "title": "Aino Mantsas",
+     "project": "fi.wikipedia",
+     "views": 2300,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Niagara (elokuva)",
+     "project": "fi.wikipedia",
+     "views": 2300,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Isaac Newton",
+     "project": "fi.wikipedia",
+     "views": 2300,
+     "is_new": true
+    },
+    {
+     "rank": 21,
+     "title": "Leo Jokela",
+     "project": "fi.wikipedia",
+     "views": 2300,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Wienin filharmonikkojen uudenvuoden konsertti",
+     "project": "fi.wikipedia",
+     "views": 2300,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Komisario Palmu",
+     "project": "fi.wikipedia",
+     "views": 2200,
+     "is_new": true
+    },
+    {
+     "rank": 24,
+     "title": "Maire Suvanto",
+     "project": "fi.wikipedia",
+     "views": 2200,
+     "is_new": true
+    },
+    {
+     "rank": 25,
+     "title": "Matti Ranin",
+     "project": "fi.wikipedia",
+     "views": 2100,
+     "is_new": true
+    },
+    {
+     "rank": 26,
+     "title": "Max Jakobson",
+     "project": "fi.wikipedia",
+     "views": 2100,
+     "is_new": true
+    },
+    {
+     "rank": 27,
+     "title": "Albert Einstein",
+     "project": "fi.wikipedia",
+     "views": 2100,
+     "is_new": true
+    },
+    {
+     "rank": 28,
+     "title": "Sexmane",
+     "project": "fi.wikipedia",
+     "views": 2000,
+     "is_new": false
+    },
+    {
+     "rank": 29,
+     "title": "Elina Salo",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 30,
+     "title": "Maija-Leena Soinne",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 31,
+     "title": "Uudenvuodenpäivä",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 32,
+     "title": "Jussi Parviainen",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 33,
+     "title": "Antti Litja",
+     "project": "fi.wikipedia",
+     "views": 1900,
+     "is_new": true
+    },
+    {
+     "rank": 34,
+     "title": "Remu Aaltonen",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": false
+    },
+    {
+     "rank": 35,
+     "title": "Elizabeth Holmes",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": true
+    },
+    {
+     "rank": 36,
+     "title": "Sointu Angervo",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": true
+    },
+    {
+     "rank": 37,
+     "title": "Michael Jordan",
+     "project": "fi.wikipedia",
+     "views": 1800,
+     "is_new": true
+    },
+    {
+     "rank": 38,
+     "title": "Illallinen yhdelle",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 39,
+     "title": "Alexander Stubb",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 40,
+     "title": "Martin Gore",
+     "project": "fi.wikipedia",
+     "views": 1700,
+     "is_new": true
+    },
+    {
+     "rank": 41,
+     "title": "Leppymättömät",
+     "project": "fi.wikipedia",
+     "views": 1600,
+     "is_new": true
+    },
+    {
+     "rank": 42,
+     "title": "Pentti Siimes",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 43,
+     "title": "Christian Doppler",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 44,
+     "title": "Konsta Laakso",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 45,
+     "title": "Esko Salminen",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 46,
+     "title": "Ossi Ketola",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 47,
+     "title": "Elina Pohjanpää",
+     "project": "fi.wikipedia",
+     "views": 1500,
+     "is_new": true
+    },
+    {
+     "rank": 48,
+     "title": "Lasse Pöysti",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 49,
+     "title": "Perttu Pölönen",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    },
+    {
+     "rank": 50,
+     "title": "Ben Zyskowicz",
+     "project": "fi.wikipedia",
+     "views": 1400,
+     "is_new": true
+    }
+   ],
+   "wiki_date": "2027-01-01"
+  },
+  "US": {
+   "trends": [
+    {
+     "rank": 1,
+     "term": "foxnews",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
+       "source": "Fox News",
+       "url": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly"
+      },
+      {
+       "title": "Arrington says Texas needs term limits after Democrats’ midterm victories",
+       "source": "Periskopi",
+       "url": "https://periskopi.com/en/2027/1/arrington-says-texas-needs-term-limits-after-democrats-midterm-victories"
+      },
+      {
+       "title": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
+       "source": "DW.com",
+       "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 2,
+     "term": "submarine",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/world/china/solar-power-alleged-spying-trump-strikes-threaten-china-cuba-ties-2026-12-31/"
+      },
+      {
+       "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/news/us/articles/china-closest-spy-foothold-us-145401784.html"
+      },
+      {
+       "title": "China used Cuba to collect intelligence on U.S., new Pentagon report says",
+       "source": "The Washington Post",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/30/china-used-cuba-collect-intelligence-us-new-pentagon-report-says/"
+      }
+     ],
+     "news24": 39,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 3,
+     "term": "abc high potential character departure",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "‘High Potential’ Season 3 Cast Shakeup: 1 Star Is Exiting, Several to Return",
+       "source": "IMDb",
+       "url": "https://www.imdb.com/news/ni66173446/?ref_=int_nwr_1"
+      },
+      {
+       "title": "'High Potential's New Bosses Preview Season 3 Shake-Ups (Exclusive)",
+       "source": "TV Insider",
+       "url": "https://www.tvinsider.com/1345350/high-potential-wagner-alive-dead-morgan-season-3-preview/"
+      },
+      {
+       "title": "High Potential, The Rookie, The Rookie: North Get Disney+ Spotlight",
+       "source": "Bleeding Cool News",
+       "url": "https://bleedingcool.com/tv/high-potential-the-rookie-the-rookie-north-get-disney-spotlight/"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 4,
+     "term": "charalampos kostoulas",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Why Babis Kostoulas is the Real Deal",
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/why-babis-kostoulas-real-deal-143950169.html"
+      },
+      {
+       "title": "Brighton Player Stats & Form: Charalampos Kostoulas Leads the Line Before Man Utd Visit",
+       "source": "Dave.Sport",
+       "url": "https://dave.sport/news/brighton-player-stats-form-charalampos-kostoulas/"
+      },
+      {
+       "title": "Mail: 19-year-old Kostoulas has 10 goals this season, likened to young Rooney",
+       "source": "懂球帝",
+       "url": "https://m.dongqiudi.com/en/article/100114125"
+      }
+     ],
+     "news24": 23,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 5,
+     "term": "usa network",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "MeTV Surges in 2026 Primetime Ratings, Outperforming Major Broadcast and Cable Networks Like The CW, TNT, USA Network, & More",
+       "source": "| Cord Cutters News",
+       "url": "https://cordcuttersnews.com/metv-surges-in-2026-primetime-ratings-outperforming-major-broadcast-and-cable-networks-like-the-cw-tnt-usa-network-more/"
+      },
+      {
+       "title": "Former WWE On USA Social Media Employee Opens Up About Job Rules, Helpful Talent, & More",
+       "source": "Fightful",
+       "url": "https://www.fightful.com/wrestling/former-wwe-on-usa-social-media-employee-opens-up-about-job-rules-helpful-talent-more/"
+      },
+      {
+       "title": "Former USA Network Social Media Manager Gives Insight On Interactions And Specific Rules For WWE-Branded Accounts: “Liv Morgan Fans Don’t Play”",
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://www.newsbreak.com/bodyslam-net-313343312/5101961190603-former-usa-network-social-media-manager-gives-insight-on-interactions-and-specific-rules-for-wwe-branded-accounts-liv-morgan-fans-don-t-play"
+      }
+     ],
+     "news24": 29,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 6,
+     "term": "monica lewinsky",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Monica Lewinsky gets candid on ‘very dark moments’ nearly 30 years after Bill Clinton affair",
+       "source": "Fox News",
+       "url": "https://www.foxnews.com/entertainment/monica-lewinsky-gets-candid-very-dark-moments-nearly-30-years-after-bill-clinton-affair"
+      },
+      {
+       "title": "Monica Lewinsky Says She Was ‘Severely Impacted’ by People’s Thoughts of Her After Bill Clinton Scandal",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/monica-lewinsky-says-she-severely-200825245.html"
+      },
+      {
+       "title": "Monica Lewinsky Reflects on 28 Years Since Clinton Scandal and 'Very Dark Moments': 'I Don't Want to Sugarcoat It'",
+       "source": "International Business Times UK",
+       "url": "https://www.ibtimes.co.uk/monica-lewinsky-reflects-clinton-scandal-impact-1842073"
+      }
+     ],
+     "news24": 6,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 7,
+     "term": "ionq best case scenario 2027",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+       "source": "The Motley Fool",
+       "url": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/"
+      },
+      {
+       "title": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html"
+      },
+      {
+       "title": "Prediction: IonQ’s $1.2 Billion Backlog Could Change Its Growth Story",
+       "source": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/31/prediction-ionqs-1-2-billion-backlog-could-change-its-growth-story/"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 8,
+     "term": "argentina",
+     "traffic": "100+",
+     "news": [
+      {
+       "title": "Argentina’s Milei leans on Trump friendship in push to win Falklands from U.K.",
+       "source": "The Washington Post",
+       "url": "https://www.washingtonpost.com/world/2027/01/01/argentinas-milei-leans-trump-friendship-push-win-falklands-uk/"
+      },
+      {
+       "title": "Javier Milei Says Trump Will Help Take UK's Falkland Islands",
+       "source": "Newsweek",
+       "url": "https://www.newsweek.com/javier-milei-trump-falkland-islands-12867536"
+      },
+      {
+       "title": "Burnham hits back in Xmas message after Argentina vows to take Falklands",
+       "source": "The Sun",
+       "url": "https://www.the-sun.com/news/17491306/javier-milei-vows-falklands-grab-trump-help/"
+      }
+     ],
+     "news24": 100,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 9,
+     "term": "river deep river wide strands",
+     "traffic": "200+",
+     "news": [
+      {
+       "title": "NYT Strands Hints for January 2, 2027",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html"
+      },
+      {
+       "title": "NYT Strands hints, answers for January 2, 2027",
+       "source": "Mashable",
+       "url": "https://mashable.com/entertainment/strands-nyt-hint-january-2-2027"
+      },
+      {
+       "title": "NYT ‘Strands’ Hint And Answers For Saturday, January 2 (Go With The Flow)",
+       "source": "Forbes",
+       "url": "https://www.forbes.com/sites/krisholt/2027/01/01/nyt-strands-hint-today-saturday-january-2-clues-and-answers-go-with-the-flow/"
+      }
+     ],
+     "news24": 0,
+     "is_new": true,
+     "days7": 1
+    },
+    {
+     "rank": 10,
+     "term": "aaryn williams",
+     "traffic": "500+",
+     "news": [
+      {
+       "title": "Divisive Bravo show ‘Small Town Trouble: Texas’ mysteriously yanked from streaming platforms days after season finale",
+       "source": "Page Six",
+       "url": "https://pagesix.com/2027/01/01/entertainment/divisive-bravo-show-small-town-trouble-texas-pulled-from-streaming-platforms/"
+      },
+      {
+       "title": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+       "source": "Deadline",
+       "url": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/"
+      },
+      {
+       "title": "Small Town Trouble’s Aaryn Williams ‘blindsided’ as show vanishes: ‘That breaks my heart’",
+       "source": "PinkNews",
+       "url": "https://www.thepinknews.com/2027/01/02/aaryn-williams-small-town-trouble-blindsided/"
+      }
+     ],
+     "news24": 8,
+     "is_new": true,
+     "days7": 1
+    }
+   ],
+   "wiki": [
+    {
+     "rank": 1,
+     "title": "Journey (band)",
+     "project": "en.wikipedia",
+     "views": 128200,
+     "is_new": true
+    },
+    {
+     "rank": 2,
+     "title": "Steve Perry",
+     "project": "en.wikipedia",
+     "views": 124200,
+     "is_new": true
+    },
+    {
+     "rank": 3,
+     "title": "Bear Bachmeier",
+     "project": "en.wikipedia",
+     "views": 122200,
+     "is_new": true
+    },
+    {
+     "rank": 4,
+     "title": "Arnel Pineda",
+     "project": "en.wikipedia",
+     "views": 111100,
+     "is_new": true
+    },
+    {
+     "rank": 5,
+     "title": "Andy Cohen",
+     "project": "en.wikipedia",
+     "views": 109300,
+     "is_new": false
+    },
+    {
+     "rank": 6,
+     "title": "Anderson Cooper",
+     "project": "en.wikipedia",
+     "views": 100700,
+     "is_new": true
+    },
+    {
+     "rank": 7,
+     "title": "Chaka Khan",
+     "project": "en.wikipedia",
+     "views": 95500,
+     "is_new": true
+    },
+    {
+     "rank": 8,
+     "title": "Raye",
+     "project": "en.wikipedia",
+     "views": 80900,
+     "is_new": true
+    },
+    {
+     "rank": 9,
+     "title": "Werwulf",
+     "project": "en.wikipedia",
+     "views": 80100,
+     "is_new": false
+    },
+    {
+     "rank": 10,
+     "title": "Avengers: Doomsday",
+     "project": "en.wikipedia",
+     "views": 79400,
+     "is_new": false
+    },
+    {
+     "rank": 11,
+     "title": "Auld Lang Syne",
+     "project": "en.wikipedia",
+     "views": 74300,
+     "is_new": false
+    },
+    {
+     "rank": 12,
+     "title": "Marcus Freeman",
+     "project": "en.wikipedia",
+     "views": 72100,
+     "is_new": true
+    },
+    {
+     "rank": 13,
+     "title": "Ryan Seacrest",
+     "project": "en.wikipedia",
+     "views": 66400,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "CJ Carr",
+     "project": "en.wikipedia",
+     "views": 56200,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "Lainey Wilson",
+     "project": "en.wikipedia",
+     "views": 54700,
+     "is_new": true
+    },
+    {
+     "rank": 16,
+     "title": "Ashe (singer)",
+     "project": "en.wikipedia",
+     "views": 50800,
+     "is_new": true
+    },
+    {
+     "rank": 17,
+     "title": "Spider-Man: Brand New Day",
+     "project": "en.wikipedia",
+     "views": 48300,
+     "is_new": false
+    },
+    {
+     "rank": 18,
+     "title": "Earth, Wind & Fire",
+     "project": "en.wikipedia",
+     "views": 47100,
+     "is_new": true
+    },
+    {
+     "rank": 19,
+     "title": "Dick Clark",
+     "project": "en.wikipedia",
+     "views": 46500,
+     "is_new": true
+    },
+    {
+     "rank": 20,
+     "title": "Deaths in 2026",
+     "project": "en.wikipedia",
+     "views": 45600,
+     "is_new": false
+    },
+    {
+     "rank": 21,
+     "title": "Ricky Martin",
+     "project": "en.wikipedia",
+     "views": 44400,
+     "is_new": true
+    },
+    {
+     "rank": 22,
+     "title": "Deaths in 2027",
+     "project": "en.wikipedia",
+     "views": 43900,
+     "is_new": true
+    },
+    {
+     "rank": 23,
+     "title": "Kirk Ferentz",
+     "project": "en.wikipedia",
+     "views": 42700,
+     "is_new": true
+    },
+    {
+     "rank": 24,
+     "title": "Harry Potter (TV series)",
+     "project": "en.wikipedia",
+     "views": 42400,
+     "is_new": false
+    },
+    {
+     "rank": 25,
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "project": "en.wikipedia",
+     "views": 42100,
+     "is_new": false
+    },
+    {
+     "rank": 26,
+     "title": "Mary Bell",
+     "project": "en.wikipedia",
+     "views": 38600,
+     "is_new": true
+    },
+    {
+     "rank": 27,
+     "title": "Pat Monahan",
+     "project": "en.wikipedia",
+     "views": 37300,
+     "is_new": true
+    },
+    {
+     "rank": 28,
+     "title": "Boyz II Men",
+     "project": "en.wikipedia",
+     "views": 36700,
+     "is_new": true
+    },
+    {
+     "rank": 29,
+     "title": "Clint Eastwood",
+     "project": "en.wikipedia",
+     "views": 36400,
+     "is_new": false
+    },
+    {
+     "rank": 30,
+     "title": "Train (band)",
+     "project": "en.wikipedia",
+     "views": 36000,
+     "is_new": true
+    },
+    {
+     "rank": 31,
+     "title": "Billy Corgan",
+     "project": "en.wikipedia",
+     "views": 35400,
+     "is_new": true
+    },
+    {
+     "rank": 32,
+     "title": "Dune: Part Three",
+     "project": "en.wikipedia",
+     "views": 35200,
+     "is_new": false
+    },
+    {
+     "rank": 33,
+     "title": "The Smashing Pumpkins",
+     "project": "en.wikipedia",
+     "views": 35100,
+     "is_new": true
+    },
+    {
+     "rank": 34,
+     "title": "Gloria Vanderbilt",
+     "project": "en.wikipedia",
+     "views": 34800,
+     "is_new": true
+    },
+    {
+     "rank": 35,
+     "title": "Kalani Sitake",
+     "project": "en.wikipedia",
+     "views": 34700,
+     "is_new": true
+    },
+    {
+     "rank": 36,
+     "title": "Joe Burrow",
+     "project": "en.wikipedia",
+     "views": 33600,
+     "is_new": true
+    },
+    {
+     "rank": 37,
+     "title": "2027",
+     "project": "en.wikipedia",
+     "views": 33200,
+     "is_new": true
+    },
+    {
+     "rank": 38,
+     "title": "Neal Schon",
+     "project": "en.wikipedia",
+     "views": 32800,
+     "is_new": true
+    },
+    {
+     "rank": 39,
+     "title": "Hilary Duff",
+     "project": "en.wikipedia",
+     "views": 32000,
+     "is_new": true
+    },
+    {
+     "rank": 40,
+     "title": "Rita Ora",
+     "project": "en.wikipedia",
+     "views": 31900,
+     "is_new": true
+    },
+    {
+     "rank": 41,
+     "title": "Barbra Streisand",
+     "project": "en.wikipedia",
+     "views": 30700,
+     "is_new": true
+    },
+    {
+     "rank": 42,
+     "title": "John Tuggle",
+     "project": "en.wikipedia",
+     "views": 30500,
+     "is_new": false
+    },
+    {
+     "rank": 43,
+     "title": "Dick Clark's New Year's Rockin' Eve",
+     "project": "en.wikipedia",
+     "views": 30500,
+     "is_new": true
+    },
+    {
+     "rank": 44,
+     "title": "Hank Bachmeier",
+     "project": "en.wikipedia",
+     "views": 29900,
+     "is_new": true
+    },
+    {
+     "rank": 45,
+     "title": "Times Square Ball",
+     "project": "en.wikipedia",
+     "views": 29600,
+     "is_new": true
+    },
+    {
+     "rank": 46,
+     "title": "Jesse Palmer",
+     "project": "en.wikipedia",
+     "views": 29500,
+     "is_new": true
+    },
+    {
+     "rank": 47,
+     "title": "Zendaya",
+     "project": "en.wikipedia",
+     "views": 29400,
+     "is_new": false
+    },
+    {
+     "rank": 48,
+     "title": "Shaboozey",
+     "project": "en.wikipedia",
+     "views": 29100,
+     "is_new": true
+    },
+    {
+     "rank": 49,
+     "title": "Twelve Grapes",
+     "project": "en.wikipedia",
+     "views": 28800,
+     "is_new": true
+    },
+    {
+     "rank": 50,
+     "title": "James Pearce Jr.",
+     "project": "en.wikipedia",
+     "views": 28600,
+     "is_new": false
+    }
+   ],
+   "wiki_date": "2027-01-01"
+  }
+ },
+ "errors": []
+}
